@@ -1,7 +1,7 @@
-import { CSSResult, LitElement, PropertyValues, css, html } from 'lit';
+import { css, CSSResult, html, LitElement, PropertyValues } from 'lit';
 import { property, state } from 'lit/decorators.js';
 
-import { hasTemplate, renderTemplate } from 'ha-nunjucks';
+import { hasTemplate, REGISTRY_UPDATED, renderTemplate } from 'ha-nunjucks';
 import { Action, HapticType, HomeAssistant } from '../models/interfaces';
 
 import { load } from 'js-yaml';
@@ -25,7 +25,8 @@ export class BaseRemoteElement extends LitElement {
 	@state() value?: string | number | boolean = 0;
 	entityId?: string;
 	valueAttribute?: string;
-	getValueFromHass: boolean = true;
+
+	@state() getValueFromHass: boolean = true;
 	getValueFromHassTimer?: ReturnType<typeof setTimeout>;
 	valueUpdateInterval?: ReturnType<typeof setInterval>;
 
@@ -54,6 +55,7 @@ export class BaseRemoteElement extends LitElement {
 	tabIndex: number = 0;
 	firefox: boolean = /firefox|fxios/i.test(navigator.userAgent);
 	rtl: boolean = false;
+	winAbort?: AbortController;
 
 	fireHapticEvent(haptic: HapticType) {
 		if (
@@ -757,7 +759,6 @@ export class BaseRemoteElement extends LitElement {
 		) as number;
 		this.getValueFromHassTimer = setTimeout(() => {
 			this.getValueFromHass = true;
-			this.requestUpdate();
 		}, valueFromHassDelay);
 	}
 
@@ -865,7 +866,11 @@ export class BaseRemoteElement extends LitElement {
 	}
 
 	shouldUpdate(changedProperties: PropertyValues) {
-		if (changedProperties.has('hass') || changedProperties.has('value')) {
+		if (
+			changedProperties.has('hass') ||
+			changedProperties.has('value') ||
+			changedProperties.size == 0
+		) {
 			const value = changedProperties.get('value') || this.value;
 			this.setValue();
 
@@ -903,11 +908,7 @@ export class BaseRemoteElement extends LitElement {
 			return true;
 		}
 
-		return (
-			changedProperties.size == 0 || // Explicitly request update
-			changedProperties.has('value') ||
-			changedProperties.has('pressed')
-		);
+		return changedProperties.has('value') || changedProperties.has('pressed');
 	}
 
 	firstUpdated() {
@@ -933,11 +934,16 @@ export class BaseRemoteElement extends LitElement {
 
 	connectedCallback() {
 		super.connectedCallback();
+		this.winAbort = new AbortController();
+		window.addEventListener(REGISTRY_UPDATED, () => this.requestUpdate(), {
+			signal: this.winAbort.signal,
+		});
 		this.endAction();
 	}
 
 	disconnectedCallback() {
 		super.disconnectedCallback();
+		this.winAbort?.abort();
 		this.endAction();
 	}
 

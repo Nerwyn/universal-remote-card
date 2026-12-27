@@ -1,9 +1,9 @@
 import packageInfo from '../package.json';
 
-import { LitElement, PropertyValues, TemplateResult, css, html } from 'lit';
+import { css, html, LitElement, PropertyValues, TemplateResult } from 'lit';
 import { property, state } from 'lit/decorators.js';
 
-import { hasTemplate, renderTemplate } from 'ha-nunjucks';
+import { hasTemplate, REGISTRY_UPDATED, renderTemplate } from 'ha-nunjucks';
 import { load } from 'js-yaml';
 import {
 	HomeAssistant,
@@ -61,6 +61,8 @@ class UniversalRemoteCard extends LitElement {
 	@state() loading: boolean = false;
 	customActionsFile: string = '';
 	customActionsFromFile?: IElementConfig[];
+
+	winAbort?: AbortController;
 
 	static getConfigElement() {
 		return document.createElement('universal-remote-card-editor');
@@ -572,7 +574,7 @@ class UniversalRemoteCard extends LitElement {
 	}
 
 	shouldUpdate(changedProperties: PropertyValues) {
-		if (changedProperties.has('hass')) {
+		if (changedProperties.has('hass') || changedProperties.size == 0) {
 			const context = this.getContext();
 
 			const platform = this.renderTemplate(
@@ -616,8 +618,7 @@ class UniversalRemoteCard extends LitElement {
 			(changedProperties.has('config') &&
 				JSON.stringify(this.config) !=
 					JSON.stringify(changedProperties.get('config'))) ||
-			changedProperties.has('loading') ||
-			changedProperties.size == 0
+			changedProperties.has('loading')
 		) {
 			return true;
 		}
@@ -636,6 +637,19 @@ class UniversalRemoteCard extends LitElement {
 	firstUpdated() {
 		this.addEventListener('dialog-show', this.showDialog);
 		this.addEventListener('urc-attributes', this.onAttributeEvent);
+	}
+
+	connectedCallback() {
+		super.connectedCallback();
+		this.winAbort = new AbortController();
+		window.addEventListener(REGISTRY_UPDATED, () => this.requestUpdate(), {
+			signal: this.winAbort.signal,
+		});
+	}
+
+	disconnectedCallback() {
+		super.disconnectedCallback();
+		this.winAbort?.abort();
 	}
 
 	async onKey(e: KeyboardEvent) {
