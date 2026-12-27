@@ -33,6 +33,7 @@ import {
 	Platforms,
 	RemoteElementTypes,
 } from './models/interfaces';
+import { EntityRegistryEntry } from './models/interfaces/Registries';
 import { defaultIcons } from './models/maps';
 import { PlatformConfig } from './models/platforms';
 import {
@@ -226,21 +227,31 @@ export class UniversalRemoteCardEditor extends LitElement {
 		this.setActionsTab(this.entryIndex);
 	}
 
-	handleSelectorChange(e: Event) {
+	async handleSelectorChange(e: Event) {
 		const key = (e.target as HTMLElement).id;
 		let value = e.detail.value;
-		if (key == 'config_entry_id' && this.baseTabIndex == 0) {
-			const entities =
-				window.haNunjucks.entityRegistry.configEntryId2EntityIds[value];
+		if (key == 'config_entry_id' && value && this.baseTabIndex == 0) {
+			let entities = await this.hass.connection.sendMessagePromise<
+				EntityRegistryEntry[]
+			>({
+				type: 'config/entity_registry/list',
+			});
+			entities = entities.filter((entity) => entity.config_entry_id == value);
+
+			const remoteId =
+				this.config.remote_id ??
+				entities.find((entity) => entity.entity_id.startsWith('remote.'))
+					?.entity_id;
+			const mediaPlayerId =
+				this.config.media_player_id ??
+				entities.find((entity) => entity.entity_id.startsWith('media_player.'))
+					?.entity_id;
+
 			this.configChanged({
 				...this.config,
 				[key]: value,
-				remote_id:
-					this.config.remote_id ??
-					entities.find((entity) => entity.startsWith('remote.')),
-				media_player_id:
-					this.config.media_player_id ??
-					entities.find((entity) => entity.startsWith('media_player.')),
+				remote_id: remoteId,
+				media_player_id: mediaPlayerId,
 			});
 			return;
 		} else if (key.endsWith('.confirmation.exemptions')) {
