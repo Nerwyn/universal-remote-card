@@ -11,9 +11,11 @@ import {
 	appleTVDefaultSources,
 	braviaTVDefaultKeys,
 	braviaTVDefaultSources,
+	defaultIcons,
 	denonAVRDefaultKeys,
 	fireTVDefaultKeys,
 	fireTVDefaultSources,
+	genericMediaPlayerDefaultKeys,
 	genericRemoteDefaultKeys,
 	jellyfinTVDefaultKeys,
 	kodiDefaultKeys,
@@ -72,6 +74,10 @@ export function getDefaultActions(platform: Platform) {
 			}
 			break;
 		}
+		case 'Generic Media Player':
+			defaultKeys = genericMediaPlayerDefaultKeys;
+			defaultSources = [];
+			break;
 		case 'Yamaha YNCA':
 			defaultKeys = yamahaYNCADefaultKeys;
 			defaultSources = yamahaYNCADefaultSources;
@@ -130,7 +136,38 @@ export function getDefaultActions(platform: Platform) {
 			defaultSources = androidTVDefaultSources;
 			break;
 	}
+	for (let config of defaultKeys) {
+		config = getDefaultIcons(config);
+	}
 	return [defaultKeys, defaultSources];
+}
+
+function getDefaultIcons(config: IElementConfig) {
+	config.icon ||= defaultIcons[config.name];
+
+	if (config.type == 'circlepad') {
+		config.up ||= {};
+		config.down ||= {};
+		config.left ||= {};
+		config.right ||= {};
+		switch (config.name) {
+			case 'clickwheel':
+				config.up.icon ||= 'mdi:chevron-up';
+				config.down.icon ||= 'mdi:chevron-down';
+				config.left.icon ||= 'mdi:chevron-left';
+				config.right.icon ||= 'mdi:chevron-right';
+				break;
+			case 'circlepad':
+			default:
+				config.up.label ||= 'MENU';
+				config.down.icon ||= 'mdi:play-pause';
+				config.left.icon ||= 'mdi:skip-backward';
+				config.right.icon ||= 'mdi:skip-forward';
+				break;
+		}
+	}
+
+	return config;
 }
 
 export function autofillActionTargets(config: IElementConfig) {

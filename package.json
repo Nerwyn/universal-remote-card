@@ -1,12 +1,13 @@
 {
 	"name": "universal-remote-card",
-	"version": "4.12.7",
+	"version": "4.13.0",
 	"description": "Universal Remote Card",
 	"main": "./dist/universal-remote-card.min.js",
 	"type": "module",
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1",
 		"build": "npx rspack && gzip -fk dist/universal-remote-card.min.js",
+		"deploy": "scp -r ./dist/. root@homeassistant.local:/config/www/community/universal-remote-card",
 		"prelint": "tsc --noemit",
 		"lint": "eslint --fix --config ./eslint.config.js",
 		"build-css": "tcm src",

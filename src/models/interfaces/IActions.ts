@@ -14,6 +14,7 @@ export const Platforms = [
 	'Jellyfin',
 	'Unfolded Circle',
 	'Generic Remote',
+	'Generic Media Player',
 ] as const;
 export type Platform = (typeof Platforms)[number];
 

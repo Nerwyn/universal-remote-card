@@ -75,4 +75,7 @@ export const PlatformConfig: Record<Platform, IPlatformFeatures> = {
 		remote_id: true,
 		device: true,
 	},
+	'Generic Media Player': {
+		media_player_id: true,
+	},
 };

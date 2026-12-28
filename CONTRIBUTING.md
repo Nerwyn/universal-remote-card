@@ -28,7 +28,7 @@ All remote elements inherit from the `BaseRemoteElement` class found in `src/cla
 
 Platforms default keys and sources are found in the `src/models/maps` folder, with a different folder for each platform. In order for any new platforms added here to be detected, they must also be added to the `getDefaultActions` function found in `src/utils/defaulAtActions.ts`. They should also be added to the platforms array and types in `src/models/interfaces/IActions.ts` and object found in `src/models/platforms.ts`.
 
-If the Home Assistant default MDI icon set does not have an icon for a default source, its SVG path can be added to the `src/models/maps/defaultIcons.ts` file. Icons added to this file can then be referenced by name in default sources files. Default keys should always use Home Assistant default MDI icons.
+If the Home Assistant default MDI icon set does not have an icon for a default source, its SVG path can be added to the `src/models/maps/sourceIcons.ts` file. Icons added to this file can then be referenced by name in default sources files. Default keys should always use Home Assistant default MDI icons.
 
 ## Building and testing
 

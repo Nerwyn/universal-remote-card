@@ -34,7 +34,7 @@ import {
 	RemoteElementTypes,
 } from './models/interfaces';
 import { EntityRegistryEntry } from './models/interfaces/Registries';
-import { defaultIcons } from './models/maps';
+import { sourceIcons } from './models/maps';
 import { PlatformConfig } from './models/platforms';
 import {
 	autofillActionTargets,
@@ -526,9 +526,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 				(this.config.custom_icons ?? []).find(
 					(customIcon: IIconConfig) => customIcon.name == icon,
 				) ??
-				defaultIcons.find(
-					(defaultIcon: IIconConfig) => defaultIcon.name == icon,
-				);
+				sourceIcons.find((sourceIcon: IIconConfig) => sourceIcon.name == icon);
 			icon = iconConfig?.path ?? icon;
 		}
 
@@ -901,9 +899,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 				(this.config.custom_icons ?? []).find(
 					(customIcon: IIconConfig) => customIcon.name == icon,
 				) ??
-				defaultIcons.find(
-					(defaultIcon: IIconConfig) => defaultIcon.name == icon,
-				);
+				sourceIcons.find((sourceIcon: IIconConfig) => sourceIcon.name == icon);
 			icon = iconConfig?.path ?? icon;
 			customIcon = html`<ha-svg-icon
 				.path=${icon}

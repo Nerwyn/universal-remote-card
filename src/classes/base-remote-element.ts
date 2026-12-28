@@ -2,7 +2,12 @@ import { css, CSSResult, html, LitElement, PropertyValues } from 'lit';
 import { property, state } from 'lit/decorators.js';
 
 import { hasTemplate, REGISTRY_UPDATED, renderTemplate } from 'ha-nunjucks';
-import { Action, HapticType, HomeAssistant } from '../models/interfaces';
+import {
+	Action,
+	HapticType,
+	HomeAssistant,
+	Platform,
+} from '../models/interfaces';
 
 import { load } from 'js-yaml';
 import { HAPTICS, UPDATE_AFTER_ACTION_DELAY } from '../models/constants';
@@ -14,7 +19,7 @@ import {
 	IElementConfig,
 	IIconConfig,
 } from '../models/interfaces';
-import { defaultIcons } from '../models/maps';
+import { sourceIcons } from '../models/maps';
 import { deepGet, deepSet, getDeepKeys, handleConfirmation } from '../utils';
 
 export class BaseRemoteElement extends LitElement {
@@ -205,9 +210,8 @@ export class BaseRemoteElement extends LitElement {
 	}
 
 	key(action: IAction, actionType: ActionType) {
-		const platform =
-			action.platform ||
-			this.renderTemplate(this.config.card?.platform as string);
+		const platform = (action.platform ||
+			this.renderTemplate(this.config.card?.platform as string)) as Platform;
 		const remoteId =
 			action.remote_id ||
 			this.renderTemplate(this.config.card?.remote_id as string);
@@ -243,6 +247,8 @@ export class BaseRemoteElement extends LitElement {
 					entity_id: mediaPlayerId,
 					button: action.key,
 				});
+				break;
+			case 'Generic Media Player':
 				break;
 			case 'Android TV':
 			case 'Apple TV':
@@ -292,6 +298,7 @@ export class BaseRemoteElement extends LitElement {
 			case 'Jellyfin':
 			case 'Philips TV':
 			case 'Denon AVR':
+			case 'Generic Media Player':
 				break;
 			case 'Kodi':
 				this.hass.callService('kodi', 'call_method', {
@@ -772,8 +779,8 @@ export class BaseRemoteElement extends LitElement {
 					(this.icons ?? []).find(
 						(customIcon: IIconConfig) => customIcon.name == icon,
 					) ??
-					defaultIcons.find(
-						(defaultIcon: IIconConfig) => defaultIcon.name == icon,
+					sourceIcons.find(
+						(sourceIcon: IIconConfig) => sourceIcon.name == icon,
 					);
 				iconElement = html`
 					<ha-svg-icon .path=${iconConfig?.path ?? icon}></ha-svg-icon>
