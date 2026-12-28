@@ -36,7 +36,7 @@
 	},
 	"homepage": "https://github.com/Nerwyn/universal-remote-card#readme",
 	"dependencies": {
-		"ha-nunjucks": "github:nerwyn/ha-nunjucks#dev",
+		"ha-nunjucks": "^1.8.0",
 		"js-yaml": "^5.6.1",
 		"lit": "^3.3.3"
 	},
