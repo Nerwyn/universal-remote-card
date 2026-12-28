@@ -152,17 +152,17 @@ function getDefaultIcons(config: IElementConfig) {
 		config.right ||= {};
 		switch (config.name) {
 			case 'clickwheel':
-				config.up.icon ||= 'mdi:chevron-up';
-				config.down.icon ||= 'mdi:chevron-down';
-				config.left.icon ||= 'mdi:chevron-left';
-				config.right.icon ||= 'mdi:chevron-right';
-				break;
-			case 'circlepad':
-			default:
 				config.up.label ||= 'MENU';
 				config.down.icon ||= 'mdi:play-pause';
 				config.left.icon ||= 'mdi:skip-backward';
 				config.right.icon ||= 'mdi:skip-forward';
+				break;
+			case 'circlepad':
+			default:
+				config.up.icon ||= 'mdi:chevron-up';
+				config.down.icon ||= 'mdi:chevron-down';
+				config.left.icon ||= 'mdi:chevron-left';
+				config.right.icon ||= 'mdi:chevron-right';
 				break;
 		}
 	}
