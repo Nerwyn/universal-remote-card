@@ -552,6 +552,91 @@ For Android TV sources you may find the [Android TV deep linking guide helpful](
 
 If you find keys or sources that are not part of the default lists that you wish to add, please make a feature or even a pull request to add them, especially if they are for a platform other than Android TV (Android TV default list improvements also welcome). Make sure to also include a default SVG icon for any new sources if one is not available in the Home Assistant default mdi icon pack or the default icons file in this repository.
 
+#### Setting Attributes for Styles
+
+You can use the Fire DOM event action to set attributes on the parent card, which can then be used to selectively display remote elements with CSS. set `event_type` to `urc-attributes` and then define the attributes object to set them and their value when called.
+
+```yaml
+custom_actions:
+  - type: button
+    name: show_slider
+    tap_action:
+      action: fire-dom-event
+      event_type: urc-attributes
+      attributes:
+        volume: 'slider'
+  - type: button
+    name: show_buttons
+    tap_action:
+      action: fire-dom-event
+      event_type: urc-attributes
+      attributes:
+        volume: 'buttons'
+```
+
+Then use CSS to selectively display remote elements.
+
+```css
+#slider {
+  display: none;
+}
+:host([volume='slider']) #slider {
+  display: flex;
+}
+:host([volume='slider']) #volume_up,
+:host([volume='slider']) #volume_down,
+:host([volume='slider']) #volume_mute {
+  display: none;
+}
+```
+
+Setting the attribute value to a string adds it but does not remove it when pressed again. To do so, you need to set the attribute value to an array. It will then cycle throught the values and remove the attribute key when it reaches the last one.
+
+```yaml
+action: fire-dom-event
+event_type: urc-attributes
+attributes:
+  volume:
+    - ''
+```
+
+```css
+#slider {
+  display: none;
+}
+:host([volume]) #slider {
+  display: flex;
+}
+```
+
+You can provide multiple attribute values to cycle through them. This is a good way to display different layouts in a single remote card.
+
+```yaml
+action: fire-dom-event
+event_type: urc-attributes
+attributes:
+  page:
+    - 2
+    - 3
+```
+
+```css
+/* Use :not([page]) for page 1 */
+:host(:not([page])) #row-2,
+:host(:not([page])) #row-3 {
+  display: flex;
+}
+
+:host([page='2']) #row-4,
+:host([page='2']) #row-5 {
+  display: flex;
+}
+
+:host([page='3']) #row-6 {
+  display: flex;
+}
+```
+
 ### Momentary Mode
 
 <img src="https://raw.githubusercontent.com/Nerwyn/universal-remote-card/main/assets/editor_actions_interactions_momentary.png" width="600"/>

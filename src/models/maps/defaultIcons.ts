@@ -17,4 +17,5 @@ export const defaultIcons: Record<string, string> = {
 	repeat:
 		'{%- set icons = { "off": "-off", "all": "", "one": "-once" } %}\nmdi:repeat{{- icons[value] }}',
 	shuffle: 'mdi:shuffle-{{ "variant" if value else "disabled" }}',
+	// TODO move all non-unique icons here
 };
