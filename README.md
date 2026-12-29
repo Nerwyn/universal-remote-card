@@ -1708,11 +1708,10 @@ A Spotify app influenced music controller, with album art, album colored backgro
 
 ```yaml
 type: custom:universal-remote-card
-media_player_id: media_player.spotify
 rows:
   - - album_art
-    - volume
-  - - song_info
+    - slider
+  - - media_info
     - show_volume
   - - shuffle
     - previous
@@ -1721,85 +1720,6 @@ rows:
     - repeat
   - - media_position
 custom_actions:
-  - type: touchpad
-    name: album_art
-    tap_action:
-      action: more-info
-    styles: |-
-      :host {
-        display: flex;
-        pointer-events: all;
-        border-radius: 0;
-        --icon-size: 0;
-      }
-      toucharea {
-        content: url("{{ state_attr(config.entity, 'entity_picture') }}");
-        background: transparent;
-        height: fit-content;
-        width: fit-content;
-        max-width: 100%;
-        max-height: var(--max-album-height, 50vh);
-        border-radius: 8px;
-        --ha-ripple-hover-color: transparent;
-      }
-    down:
-      styles: ''
-    left:
-      styles: ''
-  - type: touchpad
-    name: song_info
-    styles: |-
-      toucharea {
-        background: none;
-        height: 50px;
-        border-radius: 0;
-        justify-content: center;
-        gap: 4px;
-        --ha-ripple-color: none;
-        --icon-size: 0px;
-      }
-      .toucharea-row {
-        justify-content: flex-start;
-      }
-      #left, #right {
-        display: none;
-      }
-      remote-icon-label {
-        width: -webkit-fill-available;
-        width: -moz-available;
-        align-items: flex-start;
-      }
-      .label {
-        font-size: 18px;
-        line-height: 18px;
-        height: 22px;
-        width: -webkit-fill-available;
-        width: -moz-available;
-        justify-content: flex-start;
-        font-weight: 900;
-        display: block;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        text-align: left;
-      }
-    value_attribute: media_title
-    label: '{{ value | safe }}'
-    down:
-      styles: |-
-        .label {
-          font-size: 16px;
-          line-height: 16px;
-          color: var(--icon-color);
-          font-weight: 500;
-          width: -webkit-fill-available;
-          width: -moz-available;
-          justify-content: flex-start;
-          display: block;
-          overflow: hidden;
-          text-overflow: ellipsis;
-          text-align: left;
-        }
-      label: '{{ state_attr(config.entity, "media_artist") | safe }}'
   - type: button
     name: show_volume
     icon: mdi:volume-high
@@ -1810,7 +1730,7 @@ custom_actions:
         volume:
           - ''
   - type: slider
-    name: volume
+    name: slider
     value_attribute: volume_level
     tap_action:
       action: perform-action
@@ -1829,55 +1749,23 @@ custom_actions:
         --tooltip-label: "{{ (100 * value) | int }}%";
         --icon-color: var(--background-color);
         transition: all 0.1s ease-out;
-        opacity: 0;
       }
-
       .background {
         opacity: 0.5;
       }
-  - type: button
-    name: shuffle
-    tap_action:
-      action: perform-action
-      perform_action: media_player.shuffle_set
-      target: {}
-      data:
-        shuffle: '{{ not value }}'
-    styles: |-
-      :host {
-        --icon-size: 24px;
-      }
-      {% if value %}
-      :host {
-        --icon-color: var(--active-color);
-      }
-      {% endif %}
-    value_attribute: shuffle
-    icon: |-
-      {% if value %}
-      mdi:shuffle-variant
-      {% else %}
-      mdi:shuffle-disabled
-      {% endif %}
-  - type: button
-    name: previous
-    tap_action:
-      action: perform-action
-      perform_action: media_player.media_previous_track
-      target: {}
-    icon: mdi:skip-previous
-  - type: button
-    name: play_pause
+    autofill_entity_id: true
+  - name: play_pause
     tap_action:
       action: perform-action
       perform_action: media_player.media_play_pause
       target: {}
     icon: |-
-      {% if is_state(config.entity, "playing") %}
+      {% if value == 'playing' %}
       mdi:pause
       {% else %}
       mdi:play
       {% endif %}
+    type: button
     styles: |
       .icon {
         color: black;
@@ -1888,65 +1776,29 @@ custom_actions:
         width: var(--button_size);
         --button_size: 48px;
       }
-  - type: button
-    name: next
-    tap_action:
-      action: perform-action
-      perform_action: media_player.media_next_track
-      target: {}
-    icon: mdi:skip-next
-  - type: button
-    name: repeat
-    tap_action:
-      action: perform-action
-      perform_action: media_player.repeat_set
-      target: {}
-      data:
-        repeat: |-
-          {% if value == 'off' %}
-          all
-          {% elif value == 'all' %}
-          one
-          {% else %}
-          off
-          {% endif %}
-    styles: |-
-      :host {
-        --icon-size: 24px;
-      }
-      {% if value in ['all', 'one'] %}
-      :host {
-        --icon-color: var(--active-color);
-      }
-      {% endif %}
-    value_attribute: repeat
-    icon: |-
-      {% if value == 'all' %}
-      mdi:repeat
-      {% elif value == 'one' %}
-      mdi:repeat-once
-      {% else %}
-      mdi:repeat-off
-      {% endif %}
+    entity_id: media_player.spotify
   - type: slider
     name: media_position
     value_attribute: media_position
+    value_from_hass_delay: 2000
     range:
       - 0
       - '{{ state_attr(config.entity, "media_duration") }}'
+    step: 1
     tap_action:
       action: perform-action
       perform_action: media_player.media_seek
       data:
-        seek_position: '{{ value }}'
-    step: 1
+        seek_position: '{{ value | float }}'
+      target:
+        entity_id: '{{ render(config.card.media_player_id) }}'
     styles: |-
       :host {
         height: calc(2.5 * var(--height));
         justify-content: flex-start;
         font-size: 12px;
         font-weight: 300;
-        
+
         --height: 10px;
         --tooltip-display: none;
       }
@@ -1964,9 +1816,6 @@ custom_actions:
         height: 4px;
         top: 33%;
       }
-      .slider {
-        margin: 0;
-      }
       @media (hover: hover) {
         :hover {
           --color: var(--active-color);
@@ -1980,6 +1829,7 @@ custom_actions:
         height: 24px;
         top: -66%;
       }
+
       .thumb .active {
         mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='610 1101 1220 75'%3E%3Cpath fill='%23D0BCFF' d='M1870.425 1173.746c-29.448 0-58.665-7.477-84.493-21.622-.03-.016-.061-.032-.09-.049-43.555-23.82-95.546-23.809-139.091.039a4.079 4.079 0 0 1-.113.062c-25.803 14.109-54.984 21.567-84.394 21.568-29.449 0-58.667-7.478-84.495-21.623-43.554-23.852-95.539-23.865-139.089-.052-.03.018-.062.034-.092.051-25.83 14.146-55.048 21.623-84.497 21.623-29.423 0-58.613-7.463-84.425-21.584l-.077-.042c-43.572-23.863-95.596-23.862-139.164-.001l-.085.046c-25.809 14.117-55.001 21.581-84.418 21.581h-.001c-29.45-.001-58.669-7.479-84.498-21.625-43.534-23.845-95.513-23.863-139.063-.058l-.108.06c-25.829 14.146-55.047 21.623-84.496 21.623-29.398 0-58.566-7.451-84.362-21.551-.048-.024-.095-.05-.142-.075-43.568-23.863-95.593-23.863-139.163 0l-.081.043c-25.811 14.12-55.001 21.583-84.421 21.583-29.45 0-58.668-7.478-84.497-21.624-7.521-4.118-10.278-13.554-6.159-21.074s13.554-10.277 21.074-6.158c43.57 23.862 95.593 23.864 139.163 0l.098-.053c25.807-14.114 54.991-21.573 84.406-21.573 29.398 0 58.567 7.451 84.364 21.55l.14.076c43.534 23.843 95.508 23.864 139.056.059l.113-.063c25.828-14.145 55.049-21.622 84.496-21.622h.002c29.449 0 58.668 7.478 84.497 21.625 43.57 23.863 95.595 23.862 139.165.001.021-.013.043-.024.065-.036 25.813-14.124 55.011-21.591 84.438-21.591 29.42 0 58.61 7.463 84.421 21.582l.082.045c43.539 23.847 95.521 23.862 139.074.049l.096-.053c25.829-14.146 55.047-21.623 84.496-21.623s58.667 7.477 84.496 21.623c43.58 23.867 95.604 23.866 139.172.005l.118-.064c25.803-14.108 54.98-21.564 84.389-21.564 29.448-.001 58.666 7.476 84.494 21.62l.114.063c43.549 23.807 95.528 23.791 139.063-.051 7.52-4.121 16.955-1.361 21.073 6.159 4.119 7.521 1.361 16.955-6.159 21.073-25.828 14.146-55.045 21.622-84.492 21.622z'%3E%3CanimateTransform attributeName='transform' calcMode='linear' dur='1s' from='0 0' repeatCount='indefinite' to='312.5 0' type='translate'/%3E%3C/path%3E%3C/svg%3E");
         mask-position: 0 50%;
@@ -1991,6 +1841,67 @@ custom_actions:
 
       :host::before {
         content: '{% set minutes = (value / 60) | int %}{% set seconds = (value - 60 * minutes)
+        | int %}{{ minutes }}:{{ 0 if seconds < 10 else "" }}{{ seconds | int }}';
+        position: absolute;
+        left: 0;
+        bottom: 8px;
+      }
+      :host::after {
+        content: '{% set duration = state_attr(config.entity, "media_duration") %}{% set minutes = (duration / 60) | int %}{% set seconds = (duration - 60 * minutes)
+        | int %}{{ minutes }}:{{ 0 if seconds < 10 else "" }}{{ seconds | int }}';
+        position: absolute;
+        right: 0;
+        bottom: 8px;
+      }
+    entity_id: media_player.spotify
+grid_options:
+  columns: 12
+  rows: auto
+styles: |-
+  ha-card {
+    overflow: hidden;
+
+    --album-art: url("{{ state_attr(config.entity, 'entity_picture') }}");
+    --icon-size: 32px;
+    --icon-color: #b3b3b3;
+    --active-color: #1cb955;
+  }
+  ha-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: var(--album-art);
+    background-size: cover;
+    filter: blur(80px) brightness(80%);
+    transform: scale(5);
+  }
+
+  #slider {
+    opacity: 0;
+    pointer-events: none;
+  }
+  :host([volume]) #slider {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+
+  remote-button:active {
+    filter: brightness(80%);
+  }
+  @media (hover: hover) {
+    remote-button:hover {
+      transform: scale(1.02);
+      --icon-color: white;
+    }
+  }
+haptics: false
+media_player_id: media_player.spotify
+platform: Generic Media Player
+%}{% set seconds = (value - 60 * minutes)
         | int %}{{ minutes }}:{{ 0 if seconds < 10 else "" }}{{ seconds | int }}';
         position: absolute;
         left: 0;
