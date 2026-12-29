@@ -1900,6 +1900,13 @@ styles: |-
       --icon-color: white;
     }
   }
+  #shuffle[value='true'] {
+  --icon-color: var(--active-color);
+  }
+  #repeat[value='all'],
+  #repeat[value='one'] {
+    --icon-color: var(--active-color);
+  }
 haptics: false
 media_player_id: media_player.spotify
 platform: Generic Media Player

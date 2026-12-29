@@ -132,7 +132,7 @@ export const genericMediaPlayerDefaultKeys: IElementConfig[] = [
 			action: 'more-info',
 		},
 		styles:
-			'toucharea {\n  content: url("{{ value }}");\n  display: flex;\n  background: transparent;\n  height: fit-content;\n  width: fit-content;\n  max-width: 100%;\n  max-height: var(--max-album-height, 50vh);\n  border-radius: 8px;\n  --ha-ripple-hover-color: transparent;\n}',
+			':host {\n  display: flex;\n}\ntoucharea {\n  content: url("{{ value }}");\n  display: flex;\n  background: transparent;\n  height: fit-content;\n  width: fit-content;\n  max-width: 100%;\n  max-height: var(--max-album-height, 50vh);\n  border-radius: 8px;\n  --ha-ripple-hover-color: transparent;\n}',
 	},
 	{
 		type: 'touchpad',
