@@ -123,16 +123,18 @@ class UniversalRemoteCard extends LitElement {
 			updatedElement.type || 'button',
 			context,
 		);
-		if (
-			elementType == 'slider' &&
-			this.renderTemplate(updatedElement.name, context) == 'slider'
-		) {
-			updatedElement.entity_id ??= this.config.media_player_id;
-		} else {
-			updatedElement.entity_id ??=
-				this.config.remote_id ??
-				this.config.media_player_id ??
-				this.config.keyboard_id;
+		if (!updatedElement.value_template) {
+			if (
+				elementType == 'slider' &&
+				this.renderTemplate(updatedElement.name, context) == 'slider'
+			) {
+				updatedElement.entity_id ??= this.config.media_player_id;
+			} else {
+				updatedElement.entity_id ??=
+					this.config.remote_id ??
+					this.config.media_player_id ??
+					this.config.keyboard_id;
+			}
 		}
 
 		// Update circlepad and touchpad directions

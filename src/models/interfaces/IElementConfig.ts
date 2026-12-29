@@ -31,7 +31,7 @@ interface IBaseElementConfig extends IDisplayConfig {
 
 	entity_id?: string;
 	value_attribute?: string;
-	value_from_hass_delay?: boolean;
+	value_from_hass_delay?: number;
 	value_template?: string;
 	keypress?: string;
 }
