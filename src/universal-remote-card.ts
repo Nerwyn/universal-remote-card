@@ -124,9 +124,10 @@ class UniversalRemoteCard extends LitElement {
 			context,
 		);
 		if (!updatedElement.value_template) {
+			// TODO - a cleaner way to detect this for generic media player keys when merged into other platforms
 			if (
-				elementType == 'slider' &&
-				this.renderTemplate(updatedElement.name, context) == 'slider'
+				elementType == 'slider' ||
+				updatedElement.tap_action?.perform_action?.startsWith('media_player.')
 			) {
 				updatedElement.entity_id ??= this.config.media_player_id;
 			} else {
