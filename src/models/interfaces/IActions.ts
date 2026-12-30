@@ -76,7 +76,14 @@ export interface ITarget {
 
 export interface IConfirmation {
 	text?: string;
-	exemptions?: [{ user: string }];
+	title?: string;
+	confirm_text?: string;
+	dismiss_text?: string;
+	exemptions?: RestrictionConfig[];
+}
+
+interface RestrictionConfig {
+	user: string;
 }
 
 export interface IBrowserMod {

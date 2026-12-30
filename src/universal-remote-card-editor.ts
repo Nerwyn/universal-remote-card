@@ -934,7 +934,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 		`;
 	}
 
-	buildActionOption(label: string, actionType: ActionType, selector: object) {
+	buildActionOptions(label: string, actionType: ActionType, selector: object) {
 		const context = this.getEntryContext(
 			(this.activeEntry as IElementConfig) ?? ({} as IElementConfig),
 		);
@@ -1006,41 +1006,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 						`
 					: ''
 			}
-			${
-				action != 'none'
-					? html`${this.buildSelector(
-							'Confirmation',
-							`${actionType}.confirmation`,
-							{
-								boolean: {},
-							},
-							false,
-						)}
-						${
-							(this.activeEntry as IElementConfig)?.[actionType]?.confirmation
-								? html`${this.buildSelector(
-										'Text',
-										`${actionType}.confirmation.text`,
-										{
-											text: {},
-										},
-									)}
-									${this.buildSelector(
-										'Exemptions',
-										`${actionType}.confirmation.exemptions`,
-										{
-											select: {
-												multiple: true,
-												mode: 'list',
-												options: this.people,
-												reorder: false,
-											},
-										},
-									)}`
-								: ''
-						}`
-					: ''
-			}
+			${action != 'none' ? this.buildConfirmationOptions(actionType) : ''}
 		</div>`;
 	}
 
@@ -1441,6 +1407,59 @@ export class UniversalRemoteCardEditor extends LitElement {
 			})}`;
 	}
 
+	buildConfirmationOptions(actionType: ActionType) {
+		return html`${this.buildSelector(
+			'Confirmation',
+			`${actionType}.confirmation`,
+			{
+				boolean: {},
+			},
+			false,
+		)}
+		${
+			(this.activeEntry as IElementConfig)?.[actionType]?.confirmation
+				? html`<div class="form">
+							${this.buildSelector(
+								'Title',
+								`${actionType}.confirmation.title`,
+								{
+									text: {},
+								},
+							)}
+							${this.buildSelector('Text', `${actionType}.confirmation.text`, {
+								text: {},
+							})}
+							${this.buildSelector(
+								'Confirm Text',
+								`${actionType}.confirmation.confirm_text`,
+								{
+									text: {},
+								},
+							)}
+							${this.buildSelector(
+								'Dismiss Text',
+								`${actionType}.confirmation.dismiss_text`,
+								{
+									text: {},
+								},
+							)}
+						</div>
+						${this.buildSelector(
+							'Exemptions',
+							`${actionType}.confirmation.exemptions`,
+							{
+								select: {
+									multiple: true,
+									mode: 'list',
+									options: this.people,
+									reorder: false,
+								},
+							},
+						)}`
+				: ''
+		}`;
+	}
+
 	buildTabBar(index: number, handler: (e: Event) => void, tabs: string[]) {
 		return html`
 			<ha-tab-group @wa-tab-show=${handler}>
@@ -1483,7 +1502,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 						${this.buildAlertBox(
 							"Use the 'clockwise' boolean variable in a template to change the clickwheel action.",
 						)}
-						${this.buildActionOption(
+						${this.buildActionOptions(
 							'Clickwheel behavior',
 							'drag_action',
 							defaultUiActions,
@@ -1498,7 +1517,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 						'Enabling momentary actions disables default actions.',
 						'warning',
 					)}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						'Start behavior',
 						'momentary_start_action',
 						defaultUiActions,
@@ -1506,12 +1525,12 @@ export class UniversalRemoteCardEditor extends LitElement {
 					${this.buildAlertBox(
 						"Use the 'hold_secs' numeric variable in a template to use the seconds the feature was held down in an action",
 					)}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						'Repeat behavior',
 						'momentary_repeat_action',
 						defaultUiActions,
 					)}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						'End behavior',
 						'momentary_end_action',
 						defaultUiActions,
@@ -1521,17 +1540,17 @@ export class UniversalRemoteCardEditor extends LitElement {
 			case 0:
 			default:
 				actionSelectors = html`
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						'Tap behavior',
 						'tap_action',
 						defaultUiActions,
 					)}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						'Double tap behavior',
 						'double_tap_action',
 						defaultUiActions,
 					)}
-					${this.buildActionOption('Hold behavior', 'hold_action', {
+					${this.buildActionOptions('Hold behavior', 'hold_action', {
 						ui_action: {
 							actions: Actions,
 						},
@@ -1658,7 +1677,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 				)}`,
 			)}
 			${this.buildInteractionsPanel(html`
-				${this.buildActionOption('Behavior', 'tap_action', {
+				${this.buildActionOptions('Behavior', 'tap_action', {
 					ui_action: {
 						actions: actionsNoRepeat,
 					},
@@ -1693,12 +1712,12 @@ export class UniversalRemoteCardEditor extends LitElement {
 						'Enabling drag actions disables directional swipe actions.',
 						'warning',
 					)}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						'Drag behavior',
 						'drag_action',
 						defaultUiActions,
 					)}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						'Multi-touch drag behavior',
 						'multi_drag_action',
 						defaultUiActions,
@@ -1725,7 +1744,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 								)
 							: ''
 					}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						`Multi-touch ${
 							this.directionTabIndex == 2 ? 'tap' : 'swipe'
 						} behavior`,
@@ -1734,14 +1753,14 @@ export class UniversalRemoteCardEditor extends LitElement {
 					)}
 					${
 						this.directionTabIndex == 2
-							? this.buildActionOption(
+							? this.buildActionOptions(
 									'Multi-touch double tap behavior',
 									'multi_double_tap_action',
 									defaultUiActions,
 								)
 							: ''
 					}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						'Multi-touch hold behavior',
 						'multi_hold_action',
 						{
@@ -1773,21 +1792,21 @@ export class UniversalRemoteCardEditor extends LitElement {
 								)
 							: ''
 					}
-					${this.buildActionOption(
+					${this.buildActionOptions(
 						`${this.directionTabIndex == 2 ? 'Tap' : 'Swipe'} behavior`,
 						'tap_action',
 						defaultUiActions,
 					)}
 					${
 						this.directionTabIndex == 2
-							? this.buildActionOption(
+							? this.buildActionOptions(
 									'Double tap behavior',
 									'double_tap_action',
 									defaultUiActions,
 								)
 							: ''
 					}
-					${this.buildActionOption('Hold behavior', 'hold_action', {
+					${this.buildActionOptions('Hold behavior', 'hold_action', {
 						ui_action: {
 							actions: Actions,
 						},

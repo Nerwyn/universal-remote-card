@@ -36,9 +36,7 @@ export async function handleConfirmation(
 			).split('.');
 			if (hass.services[domain]?.[service]) {
 				const localize = await hass.loadBackendTranslation('title');
-				serviceName = `${
-					localize(`component.${domain}.title`) || domain
-				}: ${
+				serviceName = `${localize(`component.${domain}.title`) || domain}: ${
 					localize(`component.${domain}.services.${service}.name`) ||
 					hass.services[domain][service].name ||
 					service
@@ -60,6 +58,9 @@ export async function handleConfirmation(
 
 		return await helpers.showConfirmationDialog(node, {
 			text,
+			title: (confirmation as IConfirmation).title,
+			dismissText: (confirmation as IConfirmation).dismiss_text,
+			confirmText: (confirmation as IConfirmation).confirm_text,
 			confirm: () => true,
 			cancel: () => false,
 		});
