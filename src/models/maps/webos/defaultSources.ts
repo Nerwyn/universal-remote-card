@@ -5,6 +5,14 @@ import { IElementConfig } from '../../interfaces';
  */
 export const webosDefaultSources: IElementConfig[] = [
 	{
+		name: 'Apple TV',
+		tap_action: {
+			action: 'source',
+			source: 'Apple TV+',
+		},
+		icon: 'appletv',
+	},
+	{
 		name: 'disney',
 		tap_action: {
 			action: 'source',
@@ -39,8 +47,8 @@ export const webosDefaultSources: IElementConfig[] = [
 	{
 		name: 'netflix',
 		tap_action: {
-			action: 'key',
-			key: 'NETFLIX',
+			action: 'source',
+			key: 'Netflix',
 		},
 		icon: 'mdi:netflix',
 	},
@@ -56,7 +64,7 @@ export const webosDefaultSources: IElementConfig[] = [
 		name: 'primevideo',
 		tap_action: {
 			action: 'key',
-			key: 'AMAZON',
+			key: 'Prime Video',
 		},
 		icon: 'primevideo',
 	},
