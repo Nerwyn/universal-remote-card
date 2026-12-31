@@ -10,48 +10,39 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'power',
 		tap_action: { action: 'key', key: 'TvPower' },
-		icon: 'mdi:power',
 	},
 	{
 		name: 'home',
 		tap_action: { action: 'key', key: 'Home' },
-		icon: 'mdi:home',
 	},
 	{
 		name: 'back',
 		tap_action: { action: 'key', key: 'Return' },
-		icon: 'mdi:keyboard-backspace',
 	},
 	{
 		name: 'menu',
 		tap_action: { action: 'key', key: 'ActionMenu' },
-		icon: 'mdi:menu',
 	},
 	{
 		name: 'source',
 		tap_action: { action: 'key', key: 'Input' },
-		icon: 'mdi:import',
 	},
 	{
 		name: 'volume_up',
 		tap_action: { action: 'key', key: 'VolumeUp' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-high',
 	},
 	{
 		name: 'volume_down',
 		tap_action: { action: 'key', key: 'VolumeDown' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-medium',
 	},
 	{
 		name: 'volume_mute',
 		tap_action: { action: 'key', key: 'Mute' },
-		icon: 'mdi:volume-low',
 	},
 	{
 		name: 'volume_buttons',
-		icon: 'mdi:volume-plus',
 	},
 	{
 		type: 'slider',
@@ -71,38 +62,31 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 		name: 'up',
 		tap_action: { action: 'key', key: 'Up' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
 		tap_action: { action: 'key', key: 'Down' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
 		tap_action: { action: 'key', key: 'Left' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
 		tap_action: { action: 'key', key: 'Right' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
 		tap_action: { action: 'key', key: 'Confirm' },
-		icon: 'mdi:checkbox-blank-circle',
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
@@ -112,22 +96,18 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 			key: 'Confirm',
 		},
 		up: {
-			icon: 'mdi:chevron-up',
 			tap_action: { action: 'key', key: 'Up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
 			tap_action: { action: 'key', key: 'Down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
 			tap_action: { action: 'key', key: 'Left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
 			tap_action: { action: 'key', key: 'Right' },
 			hold_action: { action: 'repeat' },
 		},
@@ -149,14 +129,12 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'media_player.media_play_pause',
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
@@ -165,7 +143,6 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
 				action: 'key',
@@ -226,7 +203,6 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
@@ -234,57 +210,46 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_play_pause',
 		},
-		icon: 'mdi:play-pause',
 	},
 	{
 		name: 'play',
 		tap_action: { action: 'key', key: 'Play' },
-		icon: 'mdi:play',
 	},
 	{
 		name: 'pause',
 		tap_action: { action: 'key', key: 'Pause' },
-		icon: 'mdi:pause',
 	},
 	{
 		name: 'rewind',
 		tap_action: { action: 'key', key: 'Rewind' },
-		icon: 'mdi:rewind',
 	},
 	{
 		name: 'fast_forward',
 		tap_action: { action: 'key', key: 'Forward' },
-		icon: 'mdi:fast-forward',
 	},
 	{
 		name: 'previous',
 		tap_action: { action: 'key', key: 'Prev' },
-		icon: 'mdi:skip-previous',
 	},
 	{
 		name: 'next',
 		tap_action: { action: 'key', key: 'Next' },
-		icon: 'mdi:skip-next',
 	},
 	{
 		name: 'stop',
 		tap_action: { action: 'key', key: 'Stop' },
-		icon: 'mdi:stop',
 	},
 	{
 		name: 'record',
 		tap_action: { action: 'key', key: 'Rec' },
-		icon: 'mdi:record',
 	},
 	{
 		name: 'keyboard',
 		tap_action: { action: 'keyboard' },
-		icon: 'mdi:keyboard',
 	},
 	{
 		name: 'textbox',
 		tap_action: { action: 'textbox' },
-		icon: 'mdi:text-box',
 	},
 	{
 		name: 'search',
@@ -295,7 +260,6 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 		name: 'delete',
 		tap_action: { action: 'key', key: 'input keyevent 67' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:backspace',
 	},
 	{
 		name: 'enter',
@@ -306,119 +270,99 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 				command: 'input keyevent 66',
 			},
 		},
-		icon: 'mdi:magnify',
 	},
 	{
 		name: 'channel_up',
 		tap_action: { action: 'key', key: 'ChannelUp' },
-		icon: 'mdi:arrow-up-circle',
 	},
 	{
 		name: 'channel_down',
 		tap_action: { action: 'key', key: 'ChannelDown' },
-		icon: 'mdi:arrow-down-circle',
 	},
 	{
 		name: 'red',
 		tap_action: { action: 'key', key: 'Red' },
-		icon: 'mdi:alpha-r-box',
+		styles: ':host {\n  --icon-color: var(--red-color);\n}',
 	},
 	{
 		name: 'green',
 		tap_action: { action: 'key', key: 'Green' },
-		icon: 'mdi:alpha-g-box',
+		styles: ':host {\n  --icon-color: var(--green-color);\n}',
 	},
 	{
 		name: 'yellow',
 		tap_action: { action: 'key', key: 'Yellow' },
-		icon: 'mdi:alpha-y-box',
+		styles: ':host {\n  --icon-color: var(--yellow-color);\n}',
 	},
 	{
 		name: 'blue',
 		tap_action: { action: 'key', key: 'Blue' },
-		icon: 'mdi:alpha-b-box',
+		styles: ':host {\n  --icon-color: var(--blue-color);\n}',
 	},
 	{
 		name: 'n0',
 		tap_action: { action: 'key', key: 'Num0' },
-		icon: 'mdi:numeric-0',
 	},
 	{
 		name: 'n1',
 		tap_action: { action: 'key', key: 'Num1' },
-		icon: 'mdi:numeric-1',
 	},
 	{
 		name: 'n2',
 		tap_action: { action: 'key', key: 'Num2' },
-		icon: 'mdi:numeric-2',
 	},
 	{
 		name: 'n3',
 		tap_action: { action: 'key', key: 'Num3' },
-		icon: 'mdi:numeric-3',
 	},
 	{
 		name: 'n4',
 		tap_action: { action: 'key', key: 'Num4' },
-		icon: 'mdi:numeric-4',
 	},
 	{
 		name: 'n5',
 		tap_action: { action: 'key', key: 'Num5' },
-		icon: 'mdi:numeric-5',
 	},
 	{
 		name: 'n6',
 		tap_action: { action: 'key', key: 'Num6' },
-		icon: 'mdi:numeric-6',
 	},
 	{
 		name: 'n7',
 		tap_action: { action: 'key', key: 'Num7' },
-		icon: 'mdi:numeric-7',
 	},
 	{
 		name: 'n8',
 		tap_action: { action: 'key', key: 'Num8' },
-		icon: 'mdi:numeric-8',
 	},
 	{
 		name: 'n9',
 		tap_action: { action: 'key', key: 'Num9' },
-		icon: 'mdi:numeric-9',
 	},
 	{
 		name: 'numpad',
-		icon: 'mdi:dialpad',
 	},
 	{
 		name: 'dialpad',
-		icon: 'mdi:dialpad',
 	},
 	{
 		name: 'captions',
 		tap_action: { action: 'key', key: 'SubTitle' },
-		icon: 'mdi:closed-caption',
 	},
 	{
 		name: 'explorer',
 		tap_action: { action: 'key', key: 'ApplicationLauncher' },
-		icon: 'mdi:folder-multiple',
 	},
 	{
 		name: 'teletext',
 		tap_action: { action: 'key', key: 'Teletext' },
-		icon: 'mdi:card-text',
 	},
 	{
 		name: 'tv',
 		tap_action: { action: 'key', key: 'Tv' },
-		icon: 'mdi:television-box',
 	},
 	{
 		name: 'audio_track',
 		tap_action: { action: 'key', key: 'MediaAudioTrack' },
-		icon: 'mdi:waveform',
 	},
 ];
