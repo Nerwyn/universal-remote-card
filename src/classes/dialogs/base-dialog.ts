@@ -7,7 +7,7 @@ import {
 	TemplateResult,
 } from 'lit';
 import { property } from 'lit/decorators.js';
-import { HomeAssistant } from '../../models/interfaces';
+import { HomeAssistant } from '../../models/interfaces/HomeAssistant';
 
 export class BaseDialog extends LitElement {
 	@property() hass!: HomeAssistant;

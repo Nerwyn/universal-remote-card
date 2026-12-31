@@ -1,4 +1,4 @@
-import { IElementConfig } from '../../interfaces';
+import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
  * https://www.home-assistant.io/integrations/androidtv#androidtvadb_command

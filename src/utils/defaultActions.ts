@@ -1,37 +1,35 @@
 import {
 	ActionTypes,
-	IElementConfig,
 	Platform,
 	Platforms,
-} from '../models/interfaces';
-import {
-	androidTVDefaultKeys,
-	androidTVDefaultSources,
-	appleTVDefaultKeys,
-	appleTVDefaultSources,
-	braviaTVDefaultKeys,
-	braviaTVDefaultSources,
-	defaultIcons,
-	denonAVRDefaultKeys,
-	fireTVDefaultKeys,
-	fireTVDefaultSources,
-	genericMediaPlayerDefaultKeys,
-	genericRemoteDefaultKeys,
-	jellyfinTVDefaultKeys,
-	kodiDefaultKeys,
-	kodiDefaultSources,
-	philipsTVDefaultKeys,
-	rokuDefaultKeys,
-	rokuDefaultSources,
-	samsungTVDefaultKeys,
-	samsungTVDefaultSources,
-	unfoldedCircleDefaultKeys,
-	unifiedRemoteDefaultKeys,
-	webosDefaultKeys,
-	webosDefaultSources,
-	yamahaYNCADefaultKeys,
-	yamahaYNCADefaultSources,
-} from '../models/maps';
+} from '../models/interfaces/IActions';
+import { IElementConfig } from '../models/interfaces/IElementConfig';
+import { androidTVDefaultKeys } from '../models/maps/android_tv/defaultKeys';
+import { androidTVDefaultSources } from '../models/maps/android_tv/defaultSources';
+import { appleTVDefaultKeys } from '../models/maps/apple_tv/defaultKeys';
+import { appleTVDefaultSources } from '../models/maps/apple_tv/defaultSources';
+import { braviaTVDefaultKeys } from '../models/maps/bravia/defaultKeys';
+import { braviaTVDefaultSources } from '../models/maps/bravia/defaultSources';
+import { denonAVRDefaultKeys } from '../models/maps/denon_avr/defaultKeys';
+import { fireTVDefaultKeys } from '../models/maps/fire_tv/defaultKeys';
+import { fireTVDefaultSources } from '../models/maps/fire_tv/defaultSources';
+import { genericMediaPlayerDefaultKeys } from '../models/maps/generic_media_player/defaultKeys';
+import { genericRemoteDefaultKeys } from '../models/maps/generic_remote/defaultKeys';
+import { defaultIcons } from '../models/maps/icons/defaultIcons';
+import { jellyfinTVDefaultKeys } from '../models/maps/jellyfin/defaultKeys';
+import { kodiDefaultKeys } from '../models/maps/kodi/defaultKeys';
+import { kodiDefaultSources } from '../models/maps/kodi/defaultSources';
+import { philipsTVDefaultKeys } from '../models/maps/philips_tv/defaultKeys';
+import { rokuDefaultKeys } from '../models/maps/roku/defaultKeys';
+import { rokuDefaultSources } from '../models/maps/roku/defaultSources';
+import { samsungTVDefaultKeys } from '../models/maps/samsung_tv/defaultKeys';
+import { samsungTVDefaultSources } from '../models/maps/samsung_tv/defaultSources';
+import { unfoldedCircleDefaultKeys } from '../models/maps/unfolded_circle/defaultKeys';
+import { unifiedRemoteDefaultKeys } from '../models/maps/unified_remote/defaultKeys';
+import { webosDefaultKeys } from '../models/maps/webos/defaultKeys';
+import { webosDefaultSources } from '../models/maps/webos/defaultSources';
+import { yamahaYNCADefaultKeys } from '../models/maps/yamaha_ynca/defaultKeys';
+import { yamahaYNCADefaultSources } from '../models/maps/yamaha_ynca/defaultSources';
 
 export function getDefaultActions(platform: Platform) {
 	let defaultKeys: IElementConfig[];

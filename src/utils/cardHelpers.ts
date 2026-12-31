@@ -1,9 +1,6 @@
-import {
-	CardHelpers,
-	HassElement,
-	IAction,
-	IConfirmation,
-} from '../models/interfaces';
+import { CardHelpers } from '../models/interfaces/CardHelpers';
+import { HassElement } from '../models/interfaces/HassElement';
+import { IAction, IConfirmation } from '../models/interfaces/IActions';
 
 let helpers: CardHelpers;
 

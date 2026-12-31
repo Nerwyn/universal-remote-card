@@ -9,7 +9,7 @@ import {
 	STEP,
 	STEP_COUNT,
 } from '../models/constants';
-import { ISliderConfig } from '../models/interfaces';
+import { ISliderConfig } from '../models/interfaces/IElementConfig';
 import { buildStyles } from '../utils/styles';
 import { BaseRemoteElement } from './base-remote-element';
 

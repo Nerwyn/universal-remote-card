@@ -1,7 +1,8 @@
 import { LitElement, PropertyValues, css, html } from 'lit';
 import { customElement, property, query, state } from 'lit/decorators.js';
-import { HomeAssistant, IAction } from '../models/interfaces';
 
+import { HomeAssistant } from '../models/interfaces/HomeAssistant';
+import { IAction } from '../models/interfaces/IActions';
 import './dialogs/keyboards/adb-keyboard';
 import './dialogs/keyboards/android-tv-keyboard';
 import './dialogs/keyboards/apple-tv-keyboard';

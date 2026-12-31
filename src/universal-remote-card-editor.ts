@@ -1,10 +1,9 @@
 import { hasTemplate, renderTemplate } from 'ha-nunjucks';
-import { LitElement, TemplateResult, css, html } from 'lit';
+import { css, html, LitElement, TemplateResult } from 'lit';
 import { property, state } from 'lit/decorators.js';
 import packageInfo from '../package.json';
 
 import { load } from 'js-yaml';
-import { Action, HomeAssistant } from './models/interfaces';
 
 import {
 	CLICKWHEEL_THRESHOLD,
@@ -21,27 +20,31 @@ import {
 	SWIPE_THRESHOLD,
 	UPDATE_AFTER_ACTION_DELAY,
 } from './models/constants';
+
+import { EntityRegistryEntry } from './models/interfaces/Registries';
+import { PlatformConfig } from './models/platforms';
+
+import { HomeAssistant } from './models/interfaces/HomeAssistant';
 import {
-	ActionType,
+	Action,
 	Actions,
-	DirectionAction,
-	DirectionActions,
-	IConfig,
-	IElementConfig,
-	IIconConfig,
+	ActionType,
 	Platform,
 	Platforms,
+} from './models/interfaces/IActions';
+import { IConfig, IIconConfig } from './models/interfaces/IConfig';
+import {
+	DirectionAction,
+	DirectionActions,
+	IElementConfig,
 	RemoteElementTypes,
-} from './models/interfaces';
-import { EntityRegistryEntry } from './models/interfaces/Registries';
-import { sourceIcons } from './models/maps';
-import { PlatformConfig } from './models/platforms';
+} from './models/interfaces/IElementConfig';
+import { sourceIcons } from './models/maps/icons/sourceIcons';
+import { deepGet, deepSet } from './utils/deepKeys';
 import {
 	autofillActionTargets,
-	deepGet,
-	deepSet,
 	getDefaultActions,
-} from './utils';
+} from './utils/defaultActions';
 import { capitalizeWords } from './utils/styles';
 
 export class UniversalRemoteCardEditor extends LitElement {

@@ -1,4 +1,4 @@
-import { IElementConfig } from '../../interfaces';
+import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
  * https://github.com/DaviPtrs/hass-unified-remote?tab=readme-ov-file#how-to-use

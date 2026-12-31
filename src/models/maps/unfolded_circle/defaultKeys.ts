@@ -1,4 +1,4 @@
-import { IElementConfig } from '../../interfaces';
+import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
  * https://github.com/JackJPowell/hass-unfoldedcircle

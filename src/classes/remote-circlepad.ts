@@ -1,7 +1,7 @@
 import { CSSResult, PropertyValues, css, html } from 'lit';
 import { customElement, property } from 'lit/decorators.js';
 import { CLICKWHEEL_THRESHOLD } from '../models/constants';
-import { ICirclepadConfig } from '../models/interfaces';
+import { ICirclepadConfig } from '../models/interfaces/IElementConfig';
 import { buildStyles } from '../utils/styles';
 import { BaseRemoteElement } from './base-remote-element';
 import './remote-button';

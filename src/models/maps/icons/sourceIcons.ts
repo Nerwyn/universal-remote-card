@@ -1,4 +1,4 @@
-import { IIconConfig } from '../interfaces';
+import { IIconConfig } from '../../interfaces/IConfig';
 
 export const sourceIcons: IIconConfig[] = [
 	{

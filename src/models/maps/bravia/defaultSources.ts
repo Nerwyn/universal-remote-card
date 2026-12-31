@@ -1,4 +1,4 @@
-import { IElementConfig } from '../../interfaces';
+import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
  * This list contains a subset of supported sources.

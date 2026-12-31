@@ -1,4 +1,4 @@
-import { IElementConfig } from '../../interfaces';
+import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
  * This is the list of most common commands from the Android TV Remote integration page.

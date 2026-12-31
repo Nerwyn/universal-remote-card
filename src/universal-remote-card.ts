@@ -5,24 +5,8 @@ import { property, state } from 'lit/decorators.js';
 
 import { hasTemplate, REGISTRY_UPDATED, renderTemplate } from 'ha-nunjucks';
 import { load } from 'js-yaml';
-import {
-	HomeAssistant,
-	IButtonConfig,
-	ICirclepadConfig,
-	ISliderConfig,
-	ITouchpadConfig,
-	Row,
-} from './models/interfaces';
-
-import {
-	DirectionActions,
-	IConfig,
-	IElementConfig,
-	Platform,
-} from './models/interfaces';
 
 import { UniversalRemoteCardEditor } from './universal-remote-card-editor';
-import { autofillActionTargets, getDefaultActions } from './utils';
 
 import { BaseRemoteElement } from './classes/base-remote-element';
 import './classes/remote-button';
@@ -33,7 +17,22 @@ import { RemoteDialog } from './classes/remote-dialog';
 import './classes/remote-slider';
 import './classes/remote-touchpad';
 import { NAVIGATION_KEYS } from './models/constants';
+import { HomeAssistant } from './models/interfaces/HomeAssistant';
+import { Platform } from './models/interfaces/IActions';
+import { IConfig, Row } from './models/interfaces/IConfig';
+import {
+	DirectionActions,
+	IButtonConfig,
+	ICirclepadConfig,
+	IElementConfig,
+	ISliderConfig,
+	ITouchpadConfig,
+} from './models/interfaces/IElementConfig';
 import { platforms } from './models/maps/platforms';
+import {
+	autofillActionTargets,
+	getDefaultActions,
+} from './utils/defaultActions';
 import { buildStyles, capitalizeWords } from './utils/styles';
 
 console.info(

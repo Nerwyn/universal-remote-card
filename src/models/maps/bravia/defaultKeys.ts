@@ -1,4 +1,4 @@
-import { IElementConfig } from '../../interfaces';
+import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
  * This list contains commands listed by the Sony BRAVIA KD-55X750H used during development.

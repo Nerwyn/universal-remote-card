@@ -6,7 +6,7 @@ import {
 	HOLD_TIME,
 	REPEAT_DELAY,
 } from '../models/constants';
-import { IButtonConfig } from '../models/interfaces';
+import { IButtonConfig } from '../models/interfaces/IElementConfig';
 import { buildStyles } from '../utils/styles';
 import { BaseRemoteElement } from './base-remote-element';
 

@@ -1,4 +1,5 @@
-import { IElementConfig, Platform } from '.';
+import { Platform } from './IActions';
+import { IElementConfig } from './IElementConfig';
 
 export type Row = string | Row[];
 

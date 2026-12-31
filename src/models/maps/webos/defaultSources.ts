@@ -1,11 +1,11 @@
-import { IElementConfig } from '../../interfaces';
+import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
  * https://www.home-assistant.io/integrations/webostv/#action-webostvbutton
  */
 export const webosDefaultSources: IElementConfig[] = [
 	{
-		name: 'Apple TV',
+		name: 'appletv',
 		tap_action: {
 			action: 'source',
 			source: 'Apple TV+',

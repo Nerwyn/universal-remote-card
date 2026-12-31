@@ -2,10 +2,10 @@ import {
 	IAction,
 	IActions,
 	IBasicActions,
-	IConfig,
 	IMomentaryActions,
 	IMultiActions,
-} from '.';
+} from './IActions';
+import { IConfig } from './IConfig';
 
 export const RemoteElementTypes = [
 	'button',

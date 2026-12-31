@@ -1,4 +1,4 @@
-import { Platform } from '../interfaces';
+import { Platform } from '../interfaces/IActions';
 
 export const platforms: Record<string, Platform> = {
 	androidtv_remote: 'Android TV',

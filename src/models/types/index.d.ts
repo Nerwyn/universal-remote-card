@@ -1,4 +1,6 @@
-import { CardHelpers, IConfig } from '../interfaces';
+import { CardHelpers } from '../interfaces/CardHelpers';
+import { HomeAssistant } from '../interfaces/HomeAssistant';
+import { IConfig } from '../interfaces/IConfig';
 
 export {};
 

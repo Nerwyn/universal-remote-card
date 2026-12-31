@@ -1,8 +1,8 @@
 import { CSSResult, PropertyValues, TemplateResult, css, html } from 'lit';
 import { property, state } from 'lit/decorators.js';
 
-import { IAction } from '../../../models/interfaces';
-import { querySelectorAsync } from '../../../utils';
+import { IAction } from '../../../models/interfaces/IActions';
+import { querySelectorAsync } from '../../../utils/querySelectorAsync';
 import { BaseDialog } from '../base-dialog';
 
 export class BaseKeyboard extends BaseDialog {

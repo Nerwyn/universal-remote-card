@@ -2,13 +2,6 @@ import { css, CSSResult, html, PropertyValues } from 'lit';
 import { customElement, property } from 'lit/decorators.js';
 
 import {
-	ActionType,
-	DirectionAction,
-	IActions,
-	ITouchpadConfig,
-} from '../models/interfaces';
-
-import {
 	DIRECTION_KEYS,
 	DOUBLE_TAP_WINDOW,
 	DRAG_THRESHOLD,
@@ -18,6 +11,11 @@ import {
 	SAMPLING_DELAY,
 	SWIPE_THRESHOLD,
 } from '../models/constants';
+import { ActionType, IActions } from '../models/interfaces/IActions';
+import {
+	DirectionAction,
+	ITouchpadConfig,
+} from '../models/interfaces/IElementConfig';
 import { buildStyles } from '../utils/styles';
 import { BaseRemoteElement } from './base-remote-element';
 

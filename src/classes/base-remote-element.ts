@@ -2,25 +2,23 @@ import { css, CSSResult, html, LitElement, PropertyValues } from 'lit';
 import { property, state } from 'lit/decorators.js';
 
 import { hasTemplate, REGISTRY_UPDATED, renderTemplate } from 'ha-nunjucks';
-import {
-	Action,
-	HapticType,
-	HomeAssistant,
-	Platform,
-} from '../models/interfaces';
 
 import { load } from 'js-yaml';
 import { HAPTICS, UPDATE_AFTER_ACTION_DELAY } from '../models/constants';
+import { HapticType, HomeAssistant } from '../models/interfaces/HomeAssistant';
 import {
+	Action,
 	ActionType,
 	IAction,
 	IActions,
 	IData,
-	IElementConfig,
-	IIconConfig,
-} from '../models/interfaces';
-import { sourceIcons } from '../models/maps';
-import { deepGet, deepSet, getDeepKeys, handleConfirmation } from '../utils';
+	Platform,
+} from '../models/interfaces/IActions';
+import { IIconConfig } from '../models/interfaces/IConfig';
+import { IElementConfig } from '../models/interfaces/IElementConfig';
+import { sourceIcons } from '../models/maps/icons/sourceIcons';
+import { handleConfirmation } from '../utils/cardHelpers';
+import { deepGet, deepSet, getDeepKeys } from '../utils/deepKeys';
 
 export class BaseRemoteElement extends LitElement {
 	@property() hass!: HomeAssistant;

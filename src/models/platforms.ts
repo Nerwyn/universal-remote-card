@@ -1,4 +1,4 @@
-import { IPlatformFeatures, Platform } from './interfaces';
+import { IPlatformFeatures, Platform } from './interfaces/IActions';
 
 export const PlatformConfig: Record<Platform, IPlatformFeatures> = {
 	'Android TV': {

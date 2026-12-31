@@ -1,4 +1,4 @@
-import { IElementConfig } from '../../interfaces';
+import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
  * https://github.com/mvdwetering/yamaha_ynca?tab=readme-ov-file#presets
