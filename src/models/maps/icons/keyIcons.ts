@@ -1,4 +1,4 @@
-export const defaultIcons: Record<string, string> = {
+export const keyIcons: Record<string, string> = {
 	power: 'mdi:power',
 	power_on: 'mdi:power-on',
 	power_off: 'mdi:power-off',

@@ -15,7 +15,8 @@ import { fireTVDefaultKeys } from '../models/maps/fire_tv/defaultKeys';
 import { fireTVDefaultSources } from '../models/maps/fire_tv/defaultSources';
 import { genericMediaPlayerDefaultKeys } from '../models/maps/generic_media_player/defaultKeys';
 import { genericRemoteDefaultKeys } from '../models/maps/generic_remote/defaultKeys';
-import { defaultIcons } from '../models/maps/icons/defaultIcons';
+import { keyIcons } from '../models/maps/icons/keyIcons';
+import { sourceIcons } from '../models/maps/icons/sourceIcons';
 import { jellyfinTVDefaultKeys } from '../models/maps/jellyfin/defaultKeys';
 import { kodiDefaultKeys } from '../models/maps/kodi/defaultKeys';
 import { kodiDefaultSources } from '../models/maps/kodi/defaultSources';
@@ -137,11 +138,14 @@ export function getDefaultActions(platform: Platform) {
 	for (let config of defaultKeys) {
 		config = getDefaultIcons(config);
 	}
+	for (const config of defaultSources) {
+		config.icon ||= sourceIcons[config.name];
+	}
 	return [defaultKeys, defaultSources];
 }
 
 function getDefaultIcons(config: IElementConfig) {
-	config.icon ||= defaultIcons[config.name];
+	config.icon ||= keyIcons[config.name];
 
 	if (config.type == 'circlepad') {
 		config.up ||= {};

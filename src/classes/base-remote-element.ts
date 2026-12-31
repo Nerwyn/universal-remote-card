@@ -773,16 +773,13 @@ export class BaseRemoteElement extends LitElement {
 			if (icon.includes(':')) {
 				iconElement = html` <ha-icon .icon="${icon}"></ha-icon> `;
 			} else {
-				const iconConfig =
+				icon =
 					(this.icons ?? []).find(
 						(customIcon: IIconConfig) => customIcon.name == icon,
-					) ??
-					sourceIcons.find(
-						(sourceIcon: IIconConfig) => sourceIcon.name == icon,
-					);
-				iconElement = html`
-					<ha-svg-icon .path=${iconConfig?.path ?? icon}></ha-svg-icon>
-				`;
+					)?.path ??
+					sourceIcons[icon] ??
+					icon;
+				iconElement = html` <ha-svg-icon .path=${icon}></ha-svg-icon> `;
 			}
 		}
 		return html`<div class="icon" part="icon">${iconElement}</div>`;

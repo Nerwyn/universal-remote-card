@@ -524,16 +524,16 @@ export class UniversalRemoteCardEditor extends LitElement {
 			(entry as IElementConfig).icon ?? (entry as IIconConfig).path ?? '',
 			context,
 		) as string;
-		if (!icon.includes(':')) {
-			const iconConfig =
+		if (icon && !icon.includes(':')) {
+			icon =
 				(this.config.custom_icons ?? []).find(
 					(customIcon: IIconConfig) => customIcon.name == icon,
-				) ??
-				sourceIcons.find((sourceIcon: IIconConfig) => sourceIcon.name == icon);
-			icon = iconConfig?.path ?? icon;
+				)?.path ??
+				sourceIcons[icon] ??
+				icon;
 		}
 
-		if (!icon.length) {
+		if (!icon) {
 			switch (
 				this.renderTemplate(
 					(entry as IElementConfig)?.type || 'button',
@@ -898,12 +898,12 @@ export class UniversalRemoteCardEditor extends LitElement {
 		) as string;
 		let customIcon;
 		if (icon && !icon.includes(':')) {
-			const iconConfig =
+			icon =
 				(this.config.custom_icons ?? []).find(
 					(customIcon: IIconConfig) => customIcon.name == icon,
-				) ??
-				sourceIcons.find((sourceIcon: IIconConfig) => sourceIcon.name == icon);
-			icon = iconConfig?.path ?? icon;
+				)?.path ??
+				sourceIcons[icon] ??
+				icon;
 			customIcon = html`<ha-svg-icon
 				.path=${icon}
 				class="custom-icon-picked"
