@@ -50,7 +50,7 @@ export const keyIcons: Record<string, string> = {
 	play: 'mdi:play',
 	pause: 'mdi:pause',
 	rewind: 'mdi:rewind',
-	fast_foward: 'mdi:fast-forward',
+	fast_forward: 'mdi:fast-forward',
 	previous: 'mdi:skip-previous',
 	next: 'mdi:skip-next',
 	stop: 'mdi:stop',
