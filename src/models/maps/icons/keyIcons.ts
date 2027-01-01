@@ -2,7 +2,7 @@ export const keyIcons: Record<string, string> = {
 	// Power
 	power: 'mdi:power',
 	power_on: 'mdi:power-on',
-	wake_up: 'mdi:power-on',
+	wakeup: 'mdi:power-on',
 	resume: 'mdi:power-on',
 	wake_on_lan: 'mdi:power-on',
 	power_off: 'mdi:power-off',
@@ -15,6 +15,7 @@ export const keyIcons: Record<string, string> = {
 	home: 'mdi:home',
 	move_home: 'mdi:home-import-outline',
 	end: 'mdi:arrow-collapse-right',
+	move_end: 'mdi:arrow-right',
 	back: 'mdi:keyboard-backspace',
 	exit: 'mdi:exit-to-app',
 	top: 'mdi:arrow-collapse-up',
@@ -53,6 +54,8 @@ export const keyIcons: Record<string, string> = {
 	fast_forward: 'mdi:fast-forward',
 	previous: 'mdi:skip-previous',
 	next: 'mdi:skip-next',
+	skip_forward: 'mdi:skip-forward',
+	skip_backward: 'mdi:skip-backward',
 	stop: 'mdi:stop',
 	record: 'mdi:record',
 	repeat:
