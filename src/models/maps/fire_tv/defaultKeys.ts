@@ -6,74 +6,73 @@ import { IElementConfig } from '../../interfaces/IElementConfig';
 export const fireTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'power',
-		tap_action: { action: 'key', key: 'POWER' },
-		icon: 'mdi:power',
+		tap_action: { key: 'POWER' },
 	},
 	{
 		name: 'sleep',
-		tap_action: { action: 'key', key: 'SLEEP' },
-		icon: 'mdi:power-sleep',
+		tap_action: { key: 'SLEEP' },
 	},
 	{
 		name: 'resume',
-		tap_action: { action: 'key', key: 'RESUME' },
-		icon: 'mdi:power-on',
+		tap_action: { key: 'RESUME' },
 	},
 	{
 		name: 'wakeup',
-		tap_action: { action: 'key', key: 'RESUME' },
-		icon: 'mdi:power-on',
+		tap_action: { key: 'RESUME' },
 	},
 	{
 		name: 'suspend',
-		tap_action: { action: 'key', key: 'SUSPEND' },
-		icon: 'mdi:power-off',
+		tap_action: { key: 'SUSPEND' },
 	},
 	{
 		name: 'home',
-		tap_action: { action: 'key', key: 'HOME' },
-		icon: 'mdi:home',
+		tap_action: { key: 'HOME' },
 	},
 	{
 		name: 'move_home',
-		tap_action: { action: 'key', key: 'MOVE_HOME' },
-		icon: 'mdi:home-import-outline',
+		tap_action: { key: 'MOVE_HOME' },
+	},
+	{
+		name: 'end',
+		tap_action: { key: 'END' },
 	},
 	{
 		name: 'back',
-		tap_action: { action: 'key', key: 'BACK' },
-		icon: 'mdi:keyboard-backspace',
+		tap_action: { key: 'BACK' },
+	},
+	{
+		name: 'exit',
+		tap_action: { key: 'ESCAPE' },
+	},
+	{
+		name: 'top',
+		tap_action: { key: 'TOP' },
+		icon: 'mdi:arrow-collapse-up',
 	},
 	{
 		name: 'menu',
-		tap_action: { action: 'key', key: 'MENU' },
-		icon: 'mdi:menu',
+		tap_action: { key: 'MENU' },
 	},
 	{
 		name: 'settings',
-		tap_action: { action: 'key', key: 'SETTINGS' },
-		icon: 'mdi:cog',
+		tap_action: { key: 'SETTINGS' },
 	},
 	{
 		name: 'volume_up',
-		tap_action: { action: 'key', key: 'VOLUME_UP' },
+		tap_action: { key: 'VOLUME_UP' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-high',
 	},
 	{
 		name: 'volume_down',
-		tap_action: { action: 'key', key: 'VOLUME_DOWN' },
+		tap_action: { key: 'VOLUME_DOWN' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-medium',
 	},
 	{
 		name: 'volume_mute',
-		tap_action: { action: 'key', key: 'MUTE' },
-		icon: 'mdi:volume-low',
+		tap_action: { key: 'MUTE' },
 	},
 	{
 		name: 'volume_buttons',
-		icon: 'mdi:volume-plus',
 	},
 	{
 		type: 'slider',
@@ -91,66 +90,74 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'up',
-		tap_action: { action: 'key', key: 'UP' },
+		tap_action: { key: 'UP' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
-		tap_action: { action: 'key', key: 'DOWN' },
+		tap_action: { key: 'DOWN' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
-		tap_action: { action: 'key', key: 'LEFT' },
+		tap_action: { key: 'LEFT' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
-		tap_action: { action: 'key', key: 'RIGHT' },
+		tap_action: { key: 'RIGHT' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
-		tap_action: { action: 'key', key: 'CENTER' },
-		icon: 'mdi:circle',
+		tap_action: { key: 'CENTER' },
+	},
+	{
+		name: 'sys_up',
+		tap_action: { key: 'SYSUP' },
+		hold_action: { action: 'repeat' },
+	},
+	{
+		name: 'sys_down',
+		tap_action: { key: 'SYSDOWN' },
+		hold_action: { action: 'repeat' },
+	},
+	{
+		name: 'sys_left',
+		tap_action: { key: 'SYSLEFT' },
+		hold_action: { action: 'repeat' },
+	},
+	{
+		name: 'sys_right',
+		tap_action: { key: 'SYSRIGHT' },
+		hold_action: { action: 'repeat' },
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
 		name: 'circlepad',
 		tap_action: {
-			action: 'key',
 			key: 'CENTER',
 		},
 		up: {
-			icon: 'mdi:chevron-up',
-			tap_action: { action: 'key', key: 'UP' },
+			tap_action: { key: 'UP' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
-			tap_action: { action: 'key', key: 'DOWN' },
+			tap_action: { key: 'DOWN' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
-			tap_action: { action: 'key', key: 'LEFT' },
+			tap_action: { key: 'LEFT' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
-			tap_action: { action: 'key', key: 'RIGHT' },
+			tap_action: { key: 'RIGHT' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -164,42 +171,34 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 				'.label {\n  font-size: min(18px, 6vw);\n  translate: var(--icon-offset) calc(-1 * var(--icon-offset));\n}',
 			label: 'MENU',
 			tap_action: {
-				action: 'key',
 				key: 'MENU',
 			},
 		},
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'media_player.media_play_pause',
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
-				action: 'key',
 				key: 'REWIND',
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
-				action: 'key',
 				key: 'FAST_FORWARD',
 			},
 		},
 		drag_action: {
-			action: 'key',
 			key: 'VOLUME_{{"UP" if clockwise else "DOWN"}}',
 		},
 		tap_action: {
-			action: 'key',
 			key: 'CENTER',
 		},
 	},
@@ -207,23 +206,22 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'touchpad',
 		tap_action: {
-			action: 'key',
 			key: 'CENTER',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'UP' },
+			tap_action: { key: 'UP' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'DOWN' },
+			tap_action: { key: 'DOWN' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'LEFT' },
+			tap_action: { key: 'LEFT' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'RIGHT' },
+			tap_action: { key: 'RIGHT' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -231,16 +229,13 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'dragpad',
 		tap_action: {
-			action: 'key',
 			key: 'CENTER',
 		},
 		drag_action: {
-			action: 'key',
 			key: '{{ ("RIGHT" if deltaX > 0 else "LEFT") if (deltaX | abs) > (deltaY | abs) else ("DOWN" if deltaY > 0 else "UP") }}',
 			repeat_delay: 100,
 		},
 		multi_drag_action: {
-			action: 'key',
 			key: '{{ ("RIGHT" if deltaX > 0 else "LEFT") if (deltaX | abs) > (deltaY | abs) else ("DOWN" if deltaY > 0 else "UP") }}',
 			repeat_delay: 50,
 		},
@@ -248,7 +243,6 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
@@ -256,7 +250,6 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_play_pause',
 		},
-		icon: 'mdi:play-pause',
 	},
 	{
 		name: 'play',
@@ -264,7 +257,6 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_play',
 		},
-		icon: 'mdi:play',
 	},
 	{
 		name: 'pause',
@@ -272,166 +264,114 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_pause',
 		},
-		icon: 'mdi:pause',
 	},
 	{
 		name: 'rewind',
-		tap_action: { action: 'key', key: 'REWIND' },
-		icon: 'mdi:rewind',
+		tap_action: { key: 'REWIND' },
 	},
 	{
 		name: 'fast_forward',
-		tap_action: { action: 'key', key: 'FAST_FORWARD' },
-		icon: 'mdi:fast-forward',
+		tap_action: { key: 'FAST_FORWARD' },
 	},
 	{
 		name: 'keyboard',
 		tap_action: { action: 'keyboard' },
-		icon: 'mdi:keyboard',
 	},
 	{
 		name: 'textbox',
 		tap_action: { action: 'textbox' },
-		icon: 'mdi:text-box',
 	},
 	{
 		name: 'search',
 		tap_action: { action: 'search' },
-		icon: 'mdi:search-web',
 	},
 	{
 		name: 'delete',
-		tap_action: { action: 'key', key: 'input keyevent 67' },
+		tap_action: { key: 'input keyevent 67' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:backspace',
 	},
 	{
 		name: 'enter',
-		tap_action: { action: 'key', key: 'ENTER' },
-		icon: 'mdi:magnify',
-	},
-	{
-		name: 'red',
-		tap_action: { action: 'key', key: 'RED' },
-		icon: 'mdi:alpha-r-box',
-	},
-	{
-		name: 'green',
-		tap_action: { action: 'key', key: 'GREEN' },
-		icon: 'mdi:alpha-g-box',
-	},
-	{
-		name: 'yellow',
-		tap_action: { action: 'key', key: 'YELLOW' },
-		icon: 'mdi:alpha-y-box',
-	},
-	{
-		name: 'blue',
-		tap_action: { action: 'key', key: 'BLUE' },
-		icon: 'mdi:alpha-b-box',
-	},
-	{
-		name: 'component_1',
-		tap_action: { action: 'key', key: 'COMPONENT1' },
-		icon: 'mdi:video-input-component',
-	},
-	{
-		name: 'component_2',
-		tap_action: { action: 'key', key: 'COMPONENT2' },
-		icon: 'mdi:video-input-component',
-	},
-	{
-		name: 'composite_1',
-		tap_action: { action: 'key', key: 'COMPOSITE1' },
-		icon: 'mdi:video-input-component',
-	},
-	{
-		name: 'composite_2',
-		tap_action: { action: 'key', key: 'COMPOSITE2' },
-		icon: 'mdi:video-input-component',
-	},
-	{
-		name: 'hdmi_1',
-		tap_action: { action: 'key', key: 'HDMI1' },
-		icon: 'mdi:video-input-hdmi',
-	},
-	{
-		name: 'hdmi_2',
-		tap_action: { action: 'key', key: 'HDMI2' },
-		icon: 'mdi:video-input-hdmi',
-	},
-	{
-		name: 'hdmi_3',
-		tap_action: { action: 'key', key: 'HDMI3' },
-		icon: 'mdi:video-input-hdmi',
-	},
-	{
-		name: 'hdmi_4',
-		tap_action: { action: 'key', key: 'HDMI4' },
-		icon: 'mdi:video-input-hdmi',
-	},
-	{
-		name: 'source',
-		tap_action: { action: 'key', key: 'INPUT' },
-		icon: 'mdi:import',
-	},
-	{
-		name: 'vga',
-		tap_action: { action: 'key', key: 'VGA' },
-		icon: 'mdi:serial-port',
-	},
-	{
-		name: 'end',
-		tap_action: { action: 'key', key: 'END' },
-		icon: 'mdi:arrow-collapse-right',
-	},
-	{
-		name: 'escape',
-		tap_action: { action: 'key', key: 'ESCAPE' },
-		icon: 'mdi:exit-to-app',
-	},
-	{
-		name: 'pairing',
-		tap_action: { action: 'key', key: 'PAIRING' },
-		icon: 'mdi:bluetooth-audio',
-	},
-	{
-		name: 'home',
-		tap_action: { action: 'key', key: 'HOME' },
-		icon: 'mdi:home',
-	},
-	{
-		name: 'sys_up',
-		tap_action: { action: 'key', key: 'SYSUP' },
-		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up-circle',
-	},
-	{
-		name: 'sys_down',
-		tap_action: { action: 'key', key: 'SYSDOWN' },
-		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down-circle',
-	},
-	{
-		name: 'sys_left',
-		tap_action: { action: 'key', key: 'SYSLEFT' },
-		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left-circle',
-	},
-	{
-		name: 'sys_right',
-		tap_action: { action: 'key', key: 'SYSRIGHT' },
-		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right-circle',
+		tap_action: { key: 'ENTER' },
 	},
 	{
 		name: 'text',
-		tap_action: { action: 'key', key: 'TEXT' },
-		icon: 'mdi:text',
+		tap_action: { key: 'TEXT' },
 	},
 	{
-		name: 'top',
-		tap_action: { action: 'key', key: 'TOP' },
-		icon: 'mdi:arrow-collapse-up',
+		name: 'red',
+		tap_action: { key: 'RED' },
+
+		styles: ':host {\n  --icon-color: var(--red-color);\n}',
+	},
+	{
+		name: 'green',
+		tap_action: { key: 'GREEN' },
+
+		styles: ':host {\n  --icon-color: var(--green-color);\n}',
+	},
+	{
+		name: 'yellow',
+		tap_action: { key: 'YELLOW' },
+
+		styles: ':host {\n  --icon-color: var(--yellow-color);\n}',
+	},
+	{
+		name: 'blue',
+		tap_action: { key: 'BLUE' },
+
+		styles: ':host {\n  --icon-color: var(--blue-color);\n}',
+	},
+	{
+		name: 'source',
+		tap_action: { key: 'INPUT' },
+	},
+	{
+		name: 'pairing',
+		tap_action: { key: 'PAIRING' },
+	},
+	{
+		name: 'component_1',
+		tap_action: { key: 'COMPONENT1' },
+		icon: 'component',
+	},
+	{
+		name: 'component_2',
+		tap_action: { key: 'COMPONENT2' },
+		icon: 'component',
+	},
+	{
+		name: 'composite_1',
+		tap_action: { key: 'COMPOSITE1' },
+		icon: 'component',
+	},
+	{
+		name: 'composite_2',
+		tap_action: { key: 'COMPOSITE2' },
+		icon: 'component',
+	},
+	{
+		name: 'hdmi_1',
+		tap_action: { key: 'HDMI1' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_2',
+		tap_action: { key: 'HDMI2' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_3',
+		tap_action: { key: 'HDMI3' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_4',
+		tap_action: { key: 'HDMI4' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'vga',
+		tap_action: { key: 'VGA' },
 	},
 ];

@@ -111,7 +111,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-backspace',
 	},
 	{
 		name: 'close',
@@ -146,7 +145,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-high',
 	},
 	{
 		name: 'volume_down',
@@ -159,7 +157,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-medium',
 	},
 	{
 		name: 'volume_mute',
@@ -171,11 +168,9 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				action: 'volume_mute',
 			},
 		},
-		icon: 'mdi:volume-low',
 	},
 	{
 		name: 'volume_buttons',
-		icon: 'mdi:volume-plus',
 	},
 	{
 		type: 'touchpad',
@@ -266,7 +261,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
@@ -286,7 +280,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
@@ -306,7 +299,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
@@ -326,7 +318,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
@@ -345,15 +336,12 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:checkbox-blank-circle',
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
@@ -374,7 +362,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		up: {
-			icon: 'mdi:chevron-up',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'unified_remote.call',
@@ -393,7 +380,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'unified_remote.call',
@@ -412,7 +398,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'unified_remote.call',
@@ -431,7 +416,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'unified_remote.call',
@@ -478,7 +462,7 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
+
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'unified_remote.call',
@@ -489,7 +473,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
@@ -502,7 +485,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
 				action: 'perform-action',
@@ -684,7 +666,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
@@ -696,7 +677,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				action: 'play_pause',
 			},
 		},
-		icon: 'mdi:play-pause',
 	},
 	{
 		name: 'stop',
@@ -708,7 +688,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				action: 'stop',
 			},
 		},
-		icon: 'mdi:stop',
 	},
 	{
 		name: 'previous',
@@ -720,7 +699,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				action: 'previous',
 			},
 		},
-		icon: 'mdi:skip-previous',
 	},
 	{
 		name: 'next',
@@ -732,17 +710,14 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				action: 'next',
 			},
 		},
-		icon: 'mdi:skip-next',
 	},
 	{
 		name: 'keyboard',
 		tap_action: { action: 'keyboard' },
-		icon: 'mdi:keyboard',
 	},
 	{
 		name: 'textbox',
 		tap_action: { action: 'textbox' },
-		icon: 'mdi:text-box',
 	},
 	{
 		name: 'delete',
@@ -762,7 +737,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:backspace',
 	},
 	{
 		name: 'forward_delete',
@@ -782,7 +756,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:backspace-reverse',
 	},
 	{
 		name: 'enter',
@@ -801,7 +774,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:magnify',
 	},
 	{
 		name: 'n0',
@@ -820,7 +792,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-0',
 	},
 	{
 		name: 'n1',
@@ -839,7 +810,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-1',
 	},
 	{
 		name: 'n2',
@@ -858,7 +828,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-2',
 	},
 	{
 		name: 'n3',
@@ -877,7 +846,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-3',
 	},
 	{
 		name: 'n4',
@@ -896,7 +864,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-4',
 	},
 	{
 		name: 'n5',
@@ -915,7 +882,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-5',
 	},
 	{
 		name: 'n6',
@@ -934,7 +900,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-6',
 	},
 	{
 		name: 'n7',
@@ -953,7 +918,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-7',
 	},
 	{
 		name: 'n8',
@@ -972,7 +936,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-8',
 	},
 	{
 		name: 'n9',
@@ -991,15 +954,12 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:numeric-9',
 	},
 	{
 		name: 'numpad',
-		icon: 'mdi:dialpad',
 	},
 	{
 		name: 'dialpad',
-		icon: 'mdi:dialpad',
 	},
 	{
 		name: 'f1',
@@ -1018,7 +978,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f1',
 	},
 	{
 		name: 'f2',
@@ -1037,7 +996,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f2',
 	},
 	{
 		name: 'f3',
@@ -1056,7 +1014,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f3',
 	},
 	{
 		name: 'f4',
@@ -1075,7 +1032,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f4',
 	},
 	{
 		name: 'f5',
@@ -1094,7 +1050,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f5',
 	},
 	{
 		name: 'f6',
@@ -1113,7 +1068,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f6',
 	},
 	{
 		name: 'f7',
@@ -1132,7 +1086,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f7',
 	},
 	{
 		name: 'f8',
@@ -1151,7 +1104,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f8',
 	},
 	{
 		name: 'f9',
@@ -1170,7 +1122,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f9',
 	},
 	{
 		name: 'f10',
@@ -1189,7 +1140,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f10',
 	},
 	{
 		name: 'f11',
@@ -1208,7 +1158,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f11',
 	},
 	{
 		name: 'f12',
@@ -1227,7 +1176,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				},
 			},
 		},
-		icon: 'mdi:keyboard-f12',
 	},
 	{
 		name: 'dock-top',
@@ -1327,7 +1275,6 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				action: 'ZoomIn',
 			},
 		},
-		icon: 'mdi:magnify-plus',
 	},
 	{
 		name: 'zoom_out',
@@ -1339,6 +1286,5 @@ export const unifiedRemoteDefaultKeys: IElementConfig[] = [
 				action: 'ZoomOut',
 			},
 		},
-		icon: 'mdi:magnify-minus',
 	},
 ];

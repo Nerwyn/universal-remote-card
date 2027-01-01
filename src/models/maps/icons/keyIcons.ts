@@ -1,25 +1,51 @@
 export const keyIcons: Record<string, string> = {
+	// Power
 	power: 'mdi:power',
 	power_on: 'mdi:power-on',
+	wake_up: 'mdi:power-on',
+	resume: 'mdi:power-on',
+	wake_on_lan: 'mdi:power-on',
 	power_off: 'mdi:power-off',
+	suspend: 'mdi:power-off',
+	standby: 'mdi:power-standby',
 	tv_power: 'mdi:power-cycle',
+	sleep: 'mdi:power-sleep',
+
+	// Menus
 	home: 'mdi:home',
+	move_home: 'mdi:home-import-outline',
+	end: 'mdi:arrow-collapse-right',
 	back: 'mdi:keyboard-backspace',
+	exit: 'mdi:exit-to-app',
+	top: 'mdi:arrow-collapse-up',
 	menu: 'mdi:menu',
+	menu_on: 'mdi:menu-open',
+	menu_off: 'mdi:menu-close',
 	top_menu: 'mdi:backburger',
 	settings: 'mdi:cog',
+	option: 'mdi:dots-vertical',
+
+	// Volume
 	volume_up: 'mdi:volume-high',
 	volume_down: 'mdi:volume-medium',
 	volume_mute: 'mdi:volume-low',
 	volume_buttons: 'mdi:volume-plus',
+
+	// Navigation
 	up: 'mdi:chevron-up',
 	down: 'mdi:chevron-down',
 	left: 'mdi:chevron-left',
 	right: 'mdi:chevron-right',
 	center: 'mdi:circle',
+	sys_up: 'mdi:chevron-up-circle',
+	sys_down: 'mdi:chevron-down-circle',
+	sys_left: 'mdi:chevron-left-circle',
+	sys_right: 'mdi:chevron-right-circle',
 	navigation_buttons: 'mdi:gamepad',
 	dpad: 'mdi:gamepad',
 	dragpad: 'mdi:drag-variant',
+
+	// Media control
 	play_pause: 'mdi:play-pause',
 	play: 'mdi:play',
 	pause: 'mdi:pause',
@@ -32,16 +58,27 @@ export const keyIcons: Record<string, string> = {
 	repeat:
 		'{%- set icons = { "off": "-off", "all": "", "one": "-once" } %}\nmdi:repeat{{- icons[value] }}',
 	shuffle: 'mdi:shuffle-{{ "variant" if value else "disabled" }}',
+	clear_playlist: 'mdi:playlist-remove',
+	replay: 'mdi:replay',
+
+	// Keyboard
 	keyboard: 'mdi:keyboard',
 	textbox: 'mdi:text-box',
 	search: 'mdi:magnify',
 	delete: 'mdi:backspace',
 	forward_delete: 'mdi:backspace-reverse',
 	enter: 'mdi:keyboard-return',
+	text: 'mdi:text',
+
+	// Scroll
 	page_up: 'mdi:arrow-up',
 	page_down: 'mdi:arrow-down',
 	channel_up: 'mdi:arrow-up-circle',
 	channel_down: 'mdi:arrow-down-circle',
+	channel_previous: 'mdi:arrow-left-circle',
+	// channel_next: 'mdi:arrow-right-circle', // unused
+
+	// Game
 	red: 'mdi:alpha-r-box',
 	green: 'mdi:alpha-g-box',
 	yellow: 'mdi:alpha-y-box',
@@ -64,6 +101,8 @@ export const keyIcons: Record<string, string> = {
 	select: 'mdi:rectangle-outline',
 	xpad: 'mdi:gamepad-circle',
 	npad: 'mdi:gamepad-circle',
+
+	// Numeric
 	n0: 'mdi:numeric-0',
 	n1: 'mdi:numeric-1',
 	n2: 'mdi:numeric-2',
@@ -74,6 +113,7 @@ export const keyIcons: Record<string, string> = {
 	n7: 'mdi:numeric-7',
 	n8: 'mdi:numeric-8',
 	n9: 'mdi:numeric-9',
+	n10: 'mdi:numeric-10', // not a typo
 	numpad: 'mdi:dialpad',
 	dialpad: 'mdi:dialpad',
 	f1: 'mdi:keyboard-f1',
@@ -88,25 +128,56 @@ export const keyIcons: Record<string, string> = {
 	f10: 'mdi:keyboard-f10',
 	f11: 'mdi:keyboard-f11',
 	f12: 'mdi:keyboard-f12',
+
+	// Information
 	info: 'mdi:information',
 	window: 'mdi:picture-in-picture-top-right',
 	guide: 'mdi:television-box',
+	osd: 'mdi:television-guide',
 	captions: 'mdi:closed-caption',
+	teletext: 'mdi:card-text',
+	subtitle: 'mdi:subtitles',
+	audio_track: 'mdi:waveform',
 	button_mode: 'mdi:gesture-tap-button',
 	explorer: 'mdi:apps',
-	teletext: 'mdi:card-text',
-	tv: 'mdi:television-box',
+	ambient: 'mdi:television-ambient-light',
+	aspect_ratio: 'mdi:aspect-ratio',
+	aspect_ratio_4_3: 'mdi:image',
+	aspect_ratio_16_9: 'mdi:image-area',
+	zoom_in: 'mdi:magnify-plus',
+	zoom_out: 'mdi:magnify-minus',
+
+	// Video source
 	source: 'mdi:import',
-	dvr: 'mdi:audio-video',
+	tv: 'mdi:television-box',
+	sat_cbl: 'mdi:satellite',
+	antenna: 'mdi:video-input-antenna',
+	media_player: 'mdi:multimedia',
+	game: 'mdi:controller',
+	pc: 'mdi:desktop-tower',
+	pairing: 'mdi:bluetooth-audio',
+	dvr: 'mdi:set-top-box',
+	stb: 'mdi:set-top-box',
 	stb_power: 'mdi:power-settings',
-	stb_input: 'mdi:set-top-box',
+	avr: 'mdi:audio-video',
 	avr_power: 'mdi:audio-video-off',
-	avr_input: 'mdi:audio-video',
-	hdmi_1: 'mdi:video-input-hdmi',
-	hdmi_2: 'mdi:video-input-hdmi',
-	hdmi_3: 'mdi:video-input-hdmi',
-	hdmi_4: 'mdi:video-input-hdmi',
-	composite_1: 'mdi:video-input-component',
-	composite_2: 'mdi:video-input-component',
-	audio_track: 'mdi:waveform',
+	vcr: 'mdi:vhs',
+	dvd: 'mdi:disc',
+	blu_ray: 'mdi:disc-player',
+	hdmi: 'mdi:video-input-hdmi',
+	component: 'mdi:video-input-component',
+	vga: 'mdi:serial-port',
+	dvi: 'mdi:serial-port',
+	svideo: 'mdi:video-input-svideo',
+
+	// Audio source
+	net: 'mdi:web',
+	bluetooth: 'mdi:bluetooth',
+	ipod: 'mdi:ipod',
+	usb: 'mdi:usb',
+	aux: 'mdi:audio-input-stereo-minijack',
+	cd: 'mdi:disc',
+	hd_radio: 'mdi:antenna',
+	tuner: 'mdi:radio',
+	fm: 'mdi:radio-fm',
 };

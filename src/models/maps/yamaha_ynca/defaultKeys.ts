@@ -1,48 +1,42 @@
 import { IElementConfig } from '../../interfaces/IElementConfig';
 
 /**
- * https://github.com/mvdwetering/yamaha_ynca?tab=readme-ov-file#remote-entity
+ * https://github.com/mvdwetering/yamaha_ynca?tab=readme-ov-file#remote
  */
 export const yamahaYNCADefaultKeys: IElementConfig[] = [
 	{
 		name: 'power',
-		tap_action: { action: 'key', key: 'receiver_power_toggle' },
-		icon: 'mdi:power',
+		tap_action: { key: 'receiver_power_toggle' },
 	},
 	{
 		name: 'power_on',
-		tap_action: { action: 'key', key: 'on' },
-		icon: 'mdi:power-on',
+		tap_action: { key: 'on' },
 	},
 	{
 		name: 'power_off',
-		tap_action: { action: 'key', key: 'standby' },
-		icon: 'mdi:power-off',
+		tap_action: { key: 'standby' },
 	},
 	{
 		name: 'power_source',
-		tap_action: { action: 'key', key: 'source_power_toggle' },
+		tap_action: { key: 'source_power_toggle' },
 		icon: 'mdi:power-cycle',
 	},
 	{
 		name: 'back',
-		tap_action: { action: 'key', key: 'return' },
-		icon: 'mdi:keyboard-backspace',
+		tap_action: { key: 'return' },
 	},
 	{
 		name: 'menu',
-		tap_action: { action: 'key', key: 'menu' },
-		icon: 'mdi:menu',
+		tap_action: { key: 'menu' },
 	},
 	{
 		name: 'popup_menu',
-		tap_action: { action: 'key', key: 'popup_menu' },
+		tap_action: { key: 'popup_menu' },
 		icon: 'mdi:dots-horizontal',
 	},
 	{
 		name: 'option',
-		tap_action: { action: 'key', key: 'option' },
-		icon: 'mdi:dots-vertical',
+		tap_action: { key: 'option' },
 	},
 	{
 		name: 'volume_up',
@@ -51,7 +45,6 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 			perform_action: 'media_player.volume_up',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-high',
 	},
 	{
 		name: 'volume_down',
@@ -60,7 +53,6 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 			perform_action: 'media_player.volume_down',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-medium',
 	},
 	{
 		name: 'volume_mute',
@@ -72,11 +64,9 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 					'{{ not state_attr(config.media_player, "is_volume_muted") }}',
 			},
 		},
-		icon: 'mdi:volume-low',
 	},
 	{
 		name: 'volume_buttons',
-		icon: 'mdi:volume-plus',
 	},
 	{
 		type: 'slider',
@@ -94,66 +84,54 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'up',
-		tap_action: { action: 'key', key: 'up' },
+		tap_action: { key: 'up' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
-		tap_action: { action: 'key', key: 'down' },
+		tap_action: { key: 'down' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
-		tap_action: { action: 'key', key: 'left' },
+		tap_action: { key: 'left' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
-		tap_action: { action: 'key', key: 'right' },
+		tap_action: { key: 'right' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
-		tap_action: { action: 'key', key: 'enter' },
-		icon: 'mdi:checkbox-blank-circle',
+		tap_action: { key: 'enter' },
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
 		name: 'circlepad',
 		tap_action: {
-			action: 'key',
 			key: 'enter',
 		},
 		up: {
-			icon: 'mdi:chevron-up',
-			tap_action: { action: 'key', key: 'up' },
+			tap_action: { key: 'up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
-			tap_action: { action: 'key', key: 'down' },
+			tap_action: { key: 'down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
-			tap_action: { action: 'key', key: 'left' },
+			tap_action: { key: 'left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
-			tap_action: { action: 'key', key: 'right' },
+			tap_action: { key: 'right' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -167,33 +145,28 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 				'.label {\n  font-size: min(18px, 6vw);\n  translate: var(--icon-offset) calc(-1 * var(--icon-offset));\n}',
 			label: 'menu',
 			tap_action: {
-				action: 'key',
 				key: 'top_menu',
 			},
 		},
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
+
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'media_player.media_play_pause',
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
-				action: 'key',
 				key: 'rewind',
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
-				action: 'key',
 				key: 'fast_forward',
 			},
 		},
@@ -202,7 +175,6 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 			perform_action: 'media_player.volume_{{ "up" if clockwise else "down" }}',
 		},
 		tap_action: {
-			action: 'key',
 			key: 'enter',
 		},
 	},
@@ -210,23 +182,22 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'touchpad',
 		tap_action: {
-			action: 'key',
 			key: 'enter',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'up' },
+			tap_action: { key: 'up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'down' },
+			tap_action: { key: 'down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'left' },
+			tap_action: { key: 'left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'right' },
+			tap_action: { key: 'right' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -234,16 +205,13 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'dragpad',
 		tap_action: {
-			action: 'key',
 			key: 'enter',
 		},
 		drag_action: {
-			action: 'key',
 			key: '{{ ("right" if deltaX > 0 else "left") if (deltaX | abs) > (deltaY | abs) else ("down" if deltaY > 0 else "up") }}',
 			repeat_delay: 100,
 		},
 		multi_drag_action: {
-			action: 'key',
 			key: '{{ ("right" if deltaX > 0 else "left") if (deltaX | abs) > (deltaY | abs) else ("down" if deltaY > 0 else "up") }}',
 			repeat_delay: 50,
 		},
@@ -251,7 +219,6 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
@@ -259,136 +226,259 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_play_pause',
 		},
-		icon: 'mdi:play-pause',
 	},
 	{
 		name: 'play',
-		tap_action: { action: 'key', key: 'play' },
-		icon: 'mdi:play',
+		tap_action: { key: 'play' },
 	},
 	{
 		name: 'pause',
-		tap_action: { action: 'key', key: 'pause' },
-		icon: 'mdi:pause',
+		tap_action: { key: 'pause' },
 	},
 	{
 		name: 'rewind',
-		tap_action: { action: 'key', key: 'rewind' },
-		icon: 'mdi:rewind',
+		tap_action: { key: 'rewind' },
 	},
 	{
 		name: 'fast_forward',
-		tap_action: { action: 'key', key: 'fast_forward' },
-		icon: 'mdi:fast-forward',
+		tap_action: { key: 'fast_forward' },
 	},
 	{
 		name: 'previous',
-		tap_action: { action: 'key', key: 'previous' },
-		icon: 'mdi:skip-previous',
+		tap_action: { key: 'previous' },
 	},
 	{
 		name: 'next',
-		tap_action: { action: 'key', key: 'next' },
-		icon: 'mdi:skip-next',
+		tap_action: { key: 'next' },
 	},
 	{
 		name: 'stop',
-		tap_action: { action: 'key', key: 'stop' },
-		icon: 'mdi:stop',
+		tap_action: { key: 'stop' },
 	},
 	{
 		name: 'n0',
-		tap_action: { action: 'key', key: '0' },
-		icon: 'mdi:numeric-0',
+		tap_action: { key: '0' },
 	},
 	{
 		name: 'n1',
-		tap_action: { action: 'key', key: '1' },
-		icon: 'mdi:numeric-1',
+		tap_action: { key: '1' },
 	},
 	{
 		name: 'n2',
-		tap_action: { action: 'key', key: '2' },
-		icon: 'mdi:numeric-2',
+		tap_action: { key: '2' },
 	},
 	{
 		name: 'n3',
-		tap_action: { action: 'key', key: '3' },
-		icon: 'mdi:numeric-3',
+		tap_action: { key: '3' },
 	},
 	{
 		name: 'n4',
-		tap_action: { action: 'key', key: '4' },
-		icon: 'mdi:numeric-4',
+		tap_action: { key: '4' },
 	},
 	{
 		name: 'n5',
-		tap_action: { action: 'key', key: '5' },
-		icon: 'mdi:numeric-5',
+		tap_action: { key: '5' },
 	},
 	{
 		name: 'n6',
-		tap_action: { action: 'key', key: '6' },
-		icon: 'mdi:numeric-6',
+		tap_action: { key: '6' },
 	},
 	{
 		name: 'n7',
-		tap_action: { action: 'key', key: '7' },
-		icon: 'mdi:numeric-7',
+		tap_action: { key: '7' },
 	},
 	{
 		name: 'n8',
-		tap_action: { action: 'key', key: '8' },
-		icon: 'mdi:numeric-8',
+		tap_action: { key: '8' },
 	},
 	{
 		name: 'n9',
-		tap_action: { action: 'key', key: '9' },
-		icon: 'mdi:numeric-9',
+		tap_action: { key: '9' },
 	},
 	{
 		name: 'n10',
-		tap_action: { action: 'key', key: '+10' },
-		icon: 'mdi:numeric-10',
+		tap_action: { key: '+10' },
 	},
 	{
 		name: 'info',
-		tap_action: { action: 'key', key: 'info' },
-		icon: 'mdi:information',
+		tap_action: { key: 'info' },
 	},
 	{
 		name: 'osd',
-		tap_action: { action: 'key', key: 'on_screen' },
-		icon: 'mdi:television-guide',
+		tap_action: { key: 'on_screen' },
 	},
 	{
 		name: 'display',
-		tap_action: { action: 'key', key: 'display' },
+		tap_action: { key: 'display' },
 		icon: 'mdi:television',
 	},
 	{
 		name: 'scene_1',
-		tap_action: { action: 'key', key: 'scene_1' },
+		tap_action: { key: 'scene_1' },
 		icon: 'mdi:numeric-1-box',
 	},
 	{
 		name: 'scene_2',
-		tap_action: { action: 'key', key: 'scene_2' },
+		tap_action: { key: 'scene_2' },
 		icon: 'mdi:numeric-2-box',
 	},
 	{
 		name: 'scene_3',
-		tap_action: { action: 'key', key: 'scene_3' },
+		tap_action: { key: 'scene_3' },
 		icon: 'mdi:numeric-3-box',
 	},
 	{
 		name: 'scene_4',
-		tap_action: { action: 'key', key: 'scene_4' },
+		tap_action: { key: 'scene_4' },
 		icon: 'mdi:numeric-4-box',
 	},
 	{
 		name: 'ent',
-		tap_action: { action: 'key', key: 'ent' },
+		tap_action: { key: 'ent' },
 		icon: 'mdi:pine-tree',
+	},
+	{
+		name: 'hdmi_1',
+		tap_action: { key: 'hdmi1' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_2',
+		tap_action: { key: 'hdmi2' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_3',
+		tap_action: { key: 'hdmi3' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_4',
+		tap_action: { key: 'hdmi4' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_5',
+		tap_action: { key: 'hdmi5' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_6',
+		tap_action: { key: 'hdmi6' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'hdmi_7',
+		tap_action: { key: 'hdmi7' },
+		icon: 'hdmi',
+	},
+	{
+		name: 'av_1',
+		tap_action: { key: 'av1' },
+		icon: 'avr',
+	},
+	{
+		name: 'av_2',
+		tap_action: { key: 'av2' },
+		icon: 'avr',
+	},
+	{
+		name: 'av_3',
+		tap_action: { key: 'av3' },
+		icon: 'avr',
+	},
+	{
+		name: 'av_4',
+		tap_action: { key: 'av4' },
+		icon: 'avr',
+	},
+	{
+		name: 'av_5',
+		tap_action: { key: 'av5' },
+		icon: 'avr',
+	},
+	{
+		name: 'av_6',
+		tap_action: { key: 'av6' },
+		icon: 'avr',
+	},
+	{
+		name: 'av_7',
+		tap_action: { key: 'av7' },
+		icon: 'avr',
+	},
+	{
+		name: 'audio_1',
+		tap_action: { key: 'audio1' },
+		icon: 'aux',
+	},
+	{
+		name: 'audio_2',
+		tap_action: { key: 'audio2' },
+		icon: 'aux',
+	},
+	{
+		name: 'audio_3',
+		tap_action: { key: 'audio3' },
+		icon: 'aux',
+	},
+	{
+		name: 'audio_4',
+		tap_action: { key: 'audio4' },
+		icon: 'aux',
+	},
+	{
+		name: 'audio_5',
+		tap_action: { key: 'audio5' },
+		icon: 'aux',
+	},
+	{
+		name: 'record_player',
+		tap_action: { key: 'phono' },
+	},
+	{
+		name: 'movie',
+		tap_action: { key: 'movie' },
+		icon: 'mdi:movie',
+	},
+	{
+		name: 'music',
+		tap_action: { key: 'music' },
+		icon: 'mdi:music',
+	},
+	{
+		name: 'classical',
+		tap_action: { key: 'classical' },
+		icon: 'mdi:violin',
+	},
+	{
+		name: 'live_club',
+		tap_action: { key: 'live_club' },
+		icon: 'mdi:saxophone',
+	},
+	{
+		name: 'entertainment',
+		tap_action: { key: 'entertainment' },
+		icon: 'mdi:theater',
+	},
+	{
+		name: 'surround_decode',
+		tap_action: { key: 'surround_decode' },
+		icon: 'mdi:surround-sound',
+	},
+	{
+		name: 'stereo',
+		tap_action: { key: 'stereo' },
+		icon: 'mdi:surround-sound-2-0',
+	},
+	{
+		name: 'pure_direct',
+		tap_action: { key: 'pure_direct' },
+		icon: 'mdi:surround-sound-5-1-2',
+	},
+	{
+		name: 'enhancer',
+		tap_action: { key: 'enhancer' },
+		icon: 'mdi:quality-high',
 	},
 ];

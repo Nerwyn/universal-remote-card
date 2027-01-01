@@ -222,6 +222,5 @@ export const genericMediaPlayerDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.clear_playlist',
 		},
-		icon: 'mdi:playlist-remove',
 	},
 ];

@@ -6,41 +6,36 @@ import { IElementConfig } from '../../interfaces/IElementConfig';
 export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'power',
-		tap_action: { action: 'key', key: 'wakeup' },
-		hold_action: { action: 'key', key: 'suspend' },
+		tap_action: { key: 'wakeup' },
+		hold_action: { key: 'suspend' },
 	},
 	{
 		name: 'wakeup',
 		tap_action: {
-			action: 'key',
 			key: 'wakeup',
 		},
 	},
 	{
 		name: 'suspend',
 		tap_action: {
-			action: 'key',
 			key: 'suspend',
 		},
 	},
 	{
 		name: 'home',
 		tap_action: {
-			action: 'key',
 			key: 'home',
 		},
 	},
 	{
 		name: 'menu',
 		tap_action: {
-			action: 'key',
 			key: 'menu',
 		},
 	},
 	{
 		name: 'top_menu',
 		tap_action: {
-			action: 'key',
 			key: 'top_menu',
 		},
 		icon: 'mdi:apple',
@@ -48,7 +43,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'volume_up',
 		tap_action: {
-			action: 'key',
 			key: 'volume_up',
 		},
 		hold_action: { action: 'repeat' },
@@ -56,7 +50,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'volume_down',
 		tap_action: {
-			action: 'key',
 			key: 'volume_down',
 		},
 		hold_action: { action: 'repeat' },
@@ -78,7 +71,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'up',
 		tap_action: {
-			action: 'key',
 			key: 'up',
 		},
 		hold_action: { action: 'repeat' },
@@ -86,7 +78,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'down',
 		tap_action: {
-			action: 'key',
 			key: 'down',
 		},
 		hold_action: { action: 'repeat' },
@@ -94,7 +85,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'left',
 		tap_action: {
-			action: 'key',
 			key: 'left',
 		},
 		hold_action: { action: 'repeat' },
@@ -102,7 +92,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'right',
 		tap_action: {
-			action: 'key',
 			key: 'right',
 		},
 		hold_action: { action: 'repeat' },
@@ -110,7 +99,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'center',
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 	},
@@ -124,23 +112,22 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 		type: 'circlepad',
 		name: 'circlepad',
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'up' },
+			tap_action: { key: 'up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'down' },
+			tap_action: { key: 'down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'left' },
+			tap_action: { key: 'left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'right' },
+			tap_action: { key: 'right' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -154,7 +141,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 				'.label {\n  font-size: min(18px, 6vw);\n  translate: var(--icon-offset) calc(-1 * var(--icon-offset));\n}',
 			label: 'MENU',
 			tap_action: {
-				action: 'key',
 				key: 'menu',
 			},
 		},
@@ -170,23 +156,19 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
-				action: 'key',
 				key: 'previous',
 			},
 		},
 		right: {
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
-				action: 'key',
 				key: 'next',
 			},
 		},
 		drag_action: {
-			action: 'key',
 			key: 'volume_{{"up" if clockwise else "down"}}',
 		},
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 	},
@@ -194,23 +176,22 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'touchpad',
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'up' },
+			tap_action: { key: 'up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'down' },
+			tap_action: { key: 'down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'left' },
+			tap_action: { key: 'left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'right' },
+			tap_action: { key: 'right' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -218,16 +199,13 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'dragpad',
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 		drag_action: {
-			action: 'key',
 			key: '{{ ("right" if deltaX > 0 else "left") if (deltaX | abs) > (deltaY | abs) else ("down" if deltaY > 0 else "up") }}',
 			repeat_delay: 100,
 		},
 		multi_drag_action: {
-			action: 'key',
 			key: '{{ ("right" if deltaX > 0 else "left") if (deltaX | abs) > (deltaY | abs) else ("down" if deltaY > 0 else "up") }}',
 			repeat_delay: 50,
 		},
@@ -246,42 +224,36 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'play',
 		tap_action: {
-			action: 'key',
 			key: 'play',
 		},
 	},
 	{
 		name: 'pause',
 		tap_action: {
-			action: 'key',
 			key: 'pause',
 		},
 	},
 	{
 		name: 'skip_backward',
 		tap_action: {
-			action: 'key',
 			key: 'skip_backward',
 		},
 	},
 	{
 		name: 'skip_forward',
 		tap_action: {
-			action: 'key',
 			key: 'skip_forward',
 		},
 	},
 	{
 		name: 'previous',
 		tap_action: {
-			action: 'key',
 			key: 'previous',
 		},
 	},
 	{
 		name: 'next',
 		tap_action: {
-			action: 'key',
 			key: 'next',
 		},
 	},

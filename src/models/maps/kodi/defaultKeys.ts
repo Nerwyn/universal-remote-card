@@ -15,7 +15,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				window: 'shutdownmenu',
 			},
 		},
-		icon: 'mdi:power',
 	},
 	{
 		name: 'wake_on_lan',
@@ -23,31 +22,24 @@ export const kodiDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'wake_on_lan.send_magic_packet',
 		},
-		icon: 'mdi:power-on',
 	},
 	{
 		name: 'home',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Home',
 		},
-		icon: 'mdi:home',
 	},
 	{
 		name: 'back',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Back',
 		},
-		icon: 'mdi:keyboard-backspace',
 	},
 	{
 		name: 'menu',
 		tap_action: {
-			action: 'key',
 			key: 'Input.ContextMenu',
 		},
-		icon: 'mdi:menu',
 	},
 	{
 		name: 'volume_up',
@@ -60,7 +52,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-high',
 	},
 	{
 		name: 'volume_down',
@@ -73,7 +64,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 			},
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-medium',
 	},
 	{
 		name: 'volume_mute',
@@ -85,11 +75,9 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				mute: 'toggle',
 			},
 		},
-		icon: 'mdi:volume-low',
 	},
 	{
 		name: 'volume_buttons',
-		icon: 'mdi:volume-plus',
 	},
 	{
 		type: 'slider',
@@ -108,90 +96,69 @@ export const kodiDefaultKeys: IElementConfig[] = [
 	{
 		name: 'up',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Up',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Down',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Left',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Right',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Select',
 		},
-		icon: 'mdi:circle',
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
 		name: 'circlepad',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Select',
 		},
 		up: {
-			icon: 'mdi:chevron-up',
 			tap_action: {
-				action: 'key',
 				key: 'Input.Up',
 			},
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
 			tap_action: {
-				action: 'key',
 				key: 'Input.Down',
 			},
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
 			tap_action: {
-				action: 'key',
 				key: 'Input.Left',
 			},
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
 			tap_action: {
-				action: 'key',
 				key: 'Input.Right',
 			},
 			hold_action: { action: 'repeat' },
@@ -207,14 +174,12 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				'.label {\n  font-size: min(18px, 6vw);\n  translate: var(--icon-offset) calc(-1 * var(--icon-offset));\n}',
 			label: 'MENU',
 			tap_action: {
-				action: 'key',
 				key: 'Input.ContextMenu',
 			},
 		},
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'kodi.call_method',
@@ -225,7 +190,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
@@ -238,7 +202,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
 				action: 'perform-action',
@@ -258,7 +221,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 			},
 		},
 		tap_action: {
-			action: 'key',
 			key: 'Input.Select',
 		},
 	},
@@ -266,33 +228,28 @@ export const kodiDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'touchpad',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Select',
 		},
 		up: {
 			tap_action: {
-				action: 'key',
 				key: 'Input.Up',
 			},
 			hold_action: { action: 'repeat' },
 		},
 		down: {
 			tap_action: {
-				action: 'key',
 				key: 'Input.Down',
 			},
 			hold_action: { action: 'repeat' },
 		},
 		left: {
 			tap_action: {
-				action: 'key',
 				key: 'Input.Left',
 			},
 			hold_action: { action: 'repeat' },
 		},
 		right: {
 			tap_action: {
-				action: 'key',
 				key: 'Input.Right',
 			},
 			hold_action: { action: 'repeat' },
@@ -302,16 +259,13 @@ export const kodiDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'dragpad',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Select',
 		},
 		drag_action: {
-			action: 'key',
 			key: 'Input.{{ ("Right" if deltaX > 0 else "Left") if (deltaX | abs) > (deltaY | abs) else ("Down" if deltaY > 0 else "Up") }}',
 			repeat_delay: 100,
 		},
 		multi_drag_action: {
-			action: 'key',
 			key: 'Input.{{ ("Right" if deltaX > 0 else "Left") if (deltaX | abs) > (deltaY | abs) else ("Down" if deltaY > 0 else "Up") }}',
 			repeat_delay: 50,
 		},
@@ -319,7 +273,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
@@ -331,7 +284,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				playerid: 1,
 			},
 		},
-		icon: 'mdi:play-pause',
 	},
 	{
 		name: 'play',
@@ -344,7 +296,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				play: true,
 			},
 		},
-		icon: 'mdi:play',
 	},
 	{
 		name: 'pause',
@@ -357,7 +308,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				play: false,
 			},
 		},
-		icon: 'mdi:pause',
 	},
 	{
 		name: 'music_play_pause',
@@ -393,7 +343,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				action: 'rewind',
 			},
 		},
-		icon: 'mdi:rewind',
 	},
 	{
 		name: 'fast_forward',
@@ -405,17 +354,14 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				action: 'fastforward',
 			},
 		},
-		icon: 'mdi:fast-forward',
 	},
 	{
 		name: 'keyboard',
 		tap_action: { action: 'keyboard' },
-		icon: 'mdi:keyboard',
 	},
 	{
 		name: 'textbox',
 		tap_action: { action: 'textbox' },
-		icon: 'mdi:text-box',
 	},
 	{
 		name: 'search',
@@ -432,7 +378,6 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				action: 'channelup',
 			},
 		},
-		icon: 'mdi:arrow-up-bold-circle',
 	},
 	{
 		name: 'channel_down',
@@ -444,39 +389,19 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				action: 'channeldown',
 			},
 		},
-		icon: 'mdi:arrow-down-bold-circle',
 	},
 	{
 		name: 'info',
 		tap_action: {
-			action: 'key',
 			key: 'Input.Info',
 		},
-		icon: 'mdi:information',
 	},
 	{
 		name: 'codec',
 		tap_action: {
-			action: 'key',
 			key: 'Input.ShowCodec',
 		},
 		icon: 'mdi:information-box',
-	},
-	{
-		name: 'osd',
-		tap_action: {
-			action: 'key',
-			key: 'Input.ShowOSD',
-		},
-		icon: 'mdi:television-guide',
-	},
-	{
-		name: 'process_info',
-		tap_action: {
-			action: 'key',
-			key: 'Input.ShowPlayerProcessInfo',
-		},
-		icon: 'mdi:information-variant-circle',
 	},
 	{
 		name: 'guide',
@@ -488,6 +413,18 @@ export const kodiDefaultKeys: IElementConfig[] = [
 				window: 'tvguide',
 			},
 		},
-		icon: 'mdi:television-box',
+	},
+	{
+		name: 'osd',
+		tap_action: {
+			key: 'Input.ShowOSD',
+		},
+	},
+	{
+		name: 'process_info',
+		tap_action: {
+			key: 'Input.ShowPlayerProcessInfo',
+		},
+		icon: 'mdi:information-variant-circle',
 	},
 ];

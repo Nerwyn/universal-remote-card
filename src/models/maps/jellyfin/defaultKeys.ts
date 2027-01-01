@@ -6,44 +6,36 @@ import { IElementConfig } from '../../interfaces/IElementConfig';
 export const jellyfinTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'home',
-		tap_action: { action: 'key', key: 'GoHome' },
-		icon: 'mdi:home',
+		tap_action: { key: 'GoHome' },
 	},
 	{
 		name: 'back',
-		tap_action: { action: 'key', key: 'Back' },
-		icon: 'mdi:keyboard-backspace',
+		tap_action: { key: 'Back' },
 	},
 	{
 		name: 'menu',
-		tap_action: { action: 'key', key: 'ToggleContextMenu' },
-		icon: 'mdi:menu',
+		tap_action: { key: 'ToggleContextMenu' },
 	},
 	{
 		name: 'settings',
-		tap_action: { action: 'key', key: 'GoToSettings' },
-		icon: 'mdi:cog',
+		tap_action: { key: 'GoToSettings' },
 	},
 	{
 		name: 'volume_up',
-		tap_action: { action: 'key', key: 'VolumeUp' },
+		tap_action: { key: 'VolumeUp' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-high',
 	},
 	{
 		name: 'volume_down',
-		tap_action: { action: 'key', key: 'VolumeDown' },
+		tap_action: { key: 'VolumeDown' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-medium',
 	},
 	{
 		name: 'volume_mute',
-		tap_action: { action: 'key', key: 'ToggleMute' },
-		icon: 'mdi:volume-low',
+		tap_action: { key: 'ToggleMute' },
 	},
 	{
 		name: 'volume_buttons',
-		icon: 'mdi:volume-plus',
 	},
 	{
 		type: 'slider',
@@ -61,66 +53,54 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'up',
-		tap_action: { action: 'key', key: 'MoveUp' },
+		tap_action: { key: 'MoveUp' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
-		tap_action: { action: 'key', key: 'MoveDown' },
+		tap_action: { key: 'MoveDown' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
-		tap_action: { action: 'key', key: 'MoveLeft' },
+		tap_action: { key: 'MoveLeft' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
-		tap_action: { action: 'key', key: 'MoveRight' },
+		tap_action: { key: 'MoveRight' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
-		tap_action: { action: 'key', key: 'Select' },
-		icon: 'mdi:checkbox-blank-circle',
+		tap_action: { key: 'Select' },
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
 		name: 'circlepad',
 		tap_action: {
-			action: 'key',
 			key: 'Select',
 		},
 		up: {
-			icon: 'mdi:chevron-up',
-			tap_action: { action: 'key', key: 'MoveUp' },
+			tap_action: { key: 'MoveUp' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
-			tap_action: { action: 'key', key: 'MoveDown' },
+			tap_action: { key: 'MoveDown' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
-			tap_action: { action: 'key', key: 'MoveLeft' },
+			tap_action: { key: 'MoveLeft' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
-			tap_action: { action: 'key', key: 'MoveRight' },
+			tap_action: { key: 'MoveRight' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -134,21 +114,18 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 				'.label {\n  font-size: min(18px, 6vw);\n  translate: var(--icon-offset) calc(-1 * var(--icon-offset));\n}',
 			label: 'MENU',
 			tap_action: {
-				action: 'key',
 				key: 'ToggleContextMenu',
 			},
 		},
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'media_player.media_play_pause',
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
@@ -157,19 +134,15 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
-				action: 'key',
 				key: 'PlayNext',
 			},
 		},
 		drag_action: {
-			action: 'key',
 			key: 'Volume{{"Up" if clockwise else "Down"}}',
 		},
 		tap_action: {
-			action: 'key',
 			key: 'Select',
 		},
 	},
@@ -177,23 +150,22 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'touchpad',
 		tap_action: {
-			action: 'key',
 			key: 'Select',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'MoveUp' },
+			tap_action: { key: 'MoveUp' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'MoveDown' },
+			tap_action: { key: 'MoveDown' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'MoveLeft' },
+			tap_action: { key: 'MoveLeft' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'MoveRight' },
+			tap_action: { key: 'MoveRight' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -201,16 +173,13 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'dragpad',
 		tap_action: {
-			action: 'key',
 			key: 'Select',
 		},
 		drag_action: {
-			action: 'key',
 			key: '{{ ("MoveRight" if deltaX > 0 else "MoveLeft") if (deltaX | abs) > (deltaY | abs) else ("MoveDown" if deltaY > 0 else "MoveUp") }}',
 			repeat_delay: 100,
 		},
 		multi_drag_action: {
-			action: 'key',
 			key: '{{ ("MoveRight" if deltaX > 0 else "MoveLeft") if (deltaX | abs) > (deltaY | abs) else ("MoveDown" if deltaY > 0 else "MoveUp") }}',
 			repeat_delay: 50,
 		},
@@ -218,7 +187,6 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
@@ -226,7 +194,6 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_play_pause',
 		},
-		icon: 'mdi:play-pause',
 	},
 	{
 		name: 'play',
@@ -234,7 +201,6 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_play',
 		},
-		icon: 'mdi:play',
 	},
 	{
 		name: 'pause',
@@ -242,7 +208,6 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_pause',
 		},
-		icon: 'mdi:pause',
 	},
 	{
 		name: 'previous',
@@ -250,103 +215,93 @@ export const jellyfinTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_previous_track',
 		},
-		icon: 'mdi:skip-previous',
 	},
 	{
 		name: 'next',
-		tap_action: { action: 'key', key: 'PlayNext' },
-		icon: 'mdi:skip-next',
+		tap_action: { key: 'PlayNext' },
 	},
 	{
 		name: 'page_up',
-		tap_action: { action: 'key', key: 'PageUp' },
+		tap_action: { key: 'PageUp' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:arrow-up',
 	},
 	{
 		name: 'page_down',
-		tap_action: { action: 'key', key: 'PageDown' },
+		tap_action: { key: 'PageDown' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:arrow-down',
 	},
 	{
 		name: 'search',
-		tap_action: { action: 'key', key: 'GoToSearch' },
-		icon: 'mdi:search-web',
+		tap_action: { key: 'GoToSearch' },
 	},
 	{
 		name: 'previous_letter',
-		tap_action: { action: 'key', key: 'PreviousLetter' },
+		tap_action: { key: 'PreviousLetter' },
 		icon: 'mdi:page-previous',
 	},
 	{
 		name: 'next_letter',
-		tap_action: { action: 'key', key: 'NextLetter' },
+		tap_action: { key: 'NextLetter' },
 		icon: 'mdi:page-next',
 	},
 	{
 		name: 'channel_up',
-		tap_action: { action: 'key', key: 'ChannelUp' },
-		icon: 'mdi:arrow-up-circle',
+		tap_action: { key: 'ChannelUp' },
 	},
 	{
 		name: 'channel_down',
-		tap_action: { action: 'key', key: 'ChannelDown' },
-		icon: 'mdi:arrow-down-circle',
+		tap_action: { key: 'ChannelDown' },
 	},
 	{
 		name: 'guide',
-		tap_action: { action: 'key', key: 'Guide' },
-		icon: 'mdi:television-box',
+		tap_action: { key: 'Guide' },
 	},
 	{
 		name: 'osd',
-		tap_action: { action: 'key', key: 'ToggleOsd' },
-		icon: 'mdi:television-guide',
+		tap_action: { key: 'ToggleOsd' },
 	},
 	{
 		name: 'osd_menu',
-		tap_action: { action: 'key', key: 'ToggleOsdMenu' },
-		icon: 'mdi:television-guide',
+		tap_action: { key: 'ToggleOsdMenu' },
+		icon: 'osd',
 	},
 	{
 		name: 'screenshot',
-		tap_action: { action: 'key', key: 'TakeScreenshot' },
+		tap_action: { key: 'TakeScreenshot' },
 		icon: 'mdi:monitor-screenshot',
 	},
 	{
 		name: 'fullscreen',
-		tap_action: { action: 'key', key: 'ToggleFullscreen' },
+		tap_action: { key: 'ToggleFullscreen' },
 		icon: 'mdi:fullscreen',
 	},
 	{
 		name: 'display_content',
-		tap_action: { action: 'key', key: 'DisplayContent' },
+		tap_action: { key: 'DisplayContent' },
 		icon: 'mdi:content-duplicate',
 	},
 	{
 		name: 'display_message',
-		tap_action: { action: 'key', key: 'DisplayMessage' },
+		tap_action: { key: 'DisplayMessage' },
 		icon: 'mdi:message',
 	},
 	{
 		name: 'stats',
-		tap_action: { action: 'key', key: 'ToggleStats' },
+		tap_action: { key: 'ToggleStats' },
 		icon: 'mdi:list-status',
 	},
 	{
 		name: 'source',
-		tap_action: { action: 'key', key: 'PlayMediaSource' },
-		icon: 'mdi:import',
+		tap_action: { key: 'PlayMediaSource' },
 	},
 	{
 		name: 'trailers',
-		tap_action: { action: 'key', key: 'PlayTrailers' },
+		tap_action: { key: 'PlayTrailers' },
 		icon: 'mdi:truck-trailer',
 	},
 	{
 		name: 'state',
-		tap_action: { action: 'key', key: 'PlayState' },
+		tap_action: { key: 'PlayState' },
 		icon: 'mdi:play-box-multiple',
 	},
 ];

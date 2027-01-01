@@ -9,37 +9,37 @@ import { IElementConfig } from '../../interfaces/IElementConfig';
 export const braviaTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'power',
-		tap_action: { action: 'key', key: 'TvPower' },
+		tap_action: { key: 'TvPower' },
 	},
 	{
 		name: 'home',
-		tap_action: { action: 'key', key: 'Home' },
+		tap_action: { key: 'Home' },
 	},
 	{
 		name: 'back',
-		tap_action: { action: 'key', key: 'Return' },
+		tap_action: { key: 'Return' },
 	},
 	{
 		name: 'menu',
-		tap_action: { action: 'key', key: 'ActionMenu' },
+		tap_action: { key: 'ActionMenu' },
 	},
 	{
 		name: 'source',
-		tap_action: { action: 'key', key: 'Input' },
+		tap_action: { key: 'Input' },
 	},
 	{
 		name: 'volume_up',
-		tap_action: { action: 'key', key: 'VolumeUp' },
+		tap_action: { key: 'VolumeUp' },
 		hold_action: { action: 'repeat' },
 	},
 	{
 		name: 'volume_down',
-		tap_action: { action: 'key', key: 'VolumeDown' },
+		tap_action: { key: 'VolumeDown' },
 		hold_action: { action: 'repeat' },
 	},
 	{
 		name: 'volume_mute',
-		tap_action: { action: 'key', key: 'Mute' },
+		tap_action: { key: 'Mute' },
 	},
 	{
 		name: 'volume_buttons',
@@ -60,27 +60,27 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'up',
-		tap_action: { action: 'key', key: 'Up' },
+		tap_action: { key: 'Up' },
 		hold_action: { action: 'repeat' },
 	},
 	{
 		name: 'down',
-		tap_action: { action: 'key', key: 'Down' },
+		tap_action: { key: 'Down' },
 		hold_action: { action: 'repeat' },
 	},
 	{
 		name: 'left',
-		tap_action: { action: 'key', key: 'Left' },
+		tap_action: { key: 'Left' },
 		hold_action: { action: 'repeat' },
 	},
 	{
 		name: 'right',
-		tap_action: { action: 'key', key: 'Right' },
+		tap_action: { key: 'Right' },
 		hold_action: { action: 'repeat' },
 	},
 	{
 		name: 'center',
-		tap_action: { action: 'key', key: 'Confirm' },
+		tap_action: { key: 'Confirm' },
 	},
 	{
 		name: 'navigation_buttons',
@@ -92,23 +92,22 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 		type: 'circlepad',
 		name: 'circlepad',
 		tap_action: {
-			action: 'key',
 			key: 'Confirm',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'Up' },
+			tap_action: { key: 'Up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'Down' },
+			tap_action: { key: 'Down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'Left' },
+			tap_action: { key: 'Left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'Right' },
+			tap_action: { key: 'Right' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -122,7 +121,6 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 				'.label {\n  font-size: min(18px, 6vw);\n  translate: var(--icon-offset) calc(-1 * var(--icon-offset));\n}',
 			label: 'MENU',
 			tap_action: {
-				action: 'key',
 				key: 'ActionMenu',
 			},
 		},
@@ -138,23 +136,19 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
-				action: 'key',
 				key: 'Prev',
 			},
 		},
 		right: {
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
-				action: 'key',
 				key: 'Next',
 			},
 		},
 		drag_action: {
-			action: 'key',
 			key: 'Volume{{"Up" if clockwise else "Down"}}',
 		},
 		tap_action: {
-			action: 'key',
 			key: 'Confirm',
 		},
 	},
@@ -162,23 +156,22 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'touchpad',
 		tap_action: {
-			action: 'key',
 			key: 'Confirm',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'Up' },
+			tap_action: { key: 'Up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'Down' },
+			tap_action: { key: 'Down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'Left' },
+			tap_action: { key: 'Left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'Right' },
+			tap_action: { key: 'Right' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -186,16 +179,13 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'dragpad',
 		tap_action: {
-			action: 'key',
 			key: 'Confirm',
 		},
 		drag_action: {
-			action: 'key',
 			key: '{{ ("Right" if deltaX > 0 else "Left") if (deltaX | abs) > (deltaY | abs) else ("Down" if deltaY > 0 else "Up") }}',
 			repeat_delay: 100,
 		},
 		multi_drag_action: {
-			action: 'key',
 			key: '{{ ("Right" if deltaX > 0 else "Left") if (deltaX | abs) > (deltaY | abs) else ("Down" if deltaY > 0 else "Up") }}',
 			repeat_delay: 50,
 		},
@@ -213,35 +203,35 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'play',
-		tap_action: { action: 'key', key: 'Play' },
+		tap_action: { key: 'Play' },
 	},
 	{
 		name: 'pause',
-		tap_action: { action: 'key', key: 'Pause' },
+		tap_action: { key: 'Pause' },
 	},
 	{
 		name: 'rewind',
-		tap_action: { action: 'key', key: 'Rewind' },
+		tap_action: { key: 'Rewind' },
 	},
 	{
 		name: 'fast_forward',
-		tap_action: { action: 'key', key: 'Forward' },
+		tap_action: { key: 'Forward' },
 	},
 	{
 		name: 'previous',
-		tap_action: { action: 'key', key: 'Prev' },
+		tap_action: { key: 'Prev' },
 	},
 	{
 		name: 'next',
-		tap_action: { action: 'key', key: 'Next' },
+		tap_action: { key: 'Next' },
 	},
 	{
 		name: 'stop',
-		tap_action: { action: 'key', key: 'Stop' },
+		tap_action: { key: 'Stop' },
 	},
 	{
 		name: 'record',
-		tap_action: { action: 'key', key: 'Rec' },
+		tap_action: { key: 'Rec' },
 	},
 	{
 		name: 'keyboard',
@@ -258,7 +248,7 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'delete',
-		tap_action: { action: 'key', key: 'input keyevent 67' },
+		tap_action: { key: 'input keyevent 67' },
 		hold_action: { action: 'repeat' },
 	},
 	{
@@ -273,71 +263,71 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'channel_up',
-		tap_action: { action: 'key', key: 'ChannelUp' },
+		tap_action: { key: 'ChannelUp' },
 	},
 	{
 		name: 'channel_down',
-		tap_action: { action: 'key', key: 'ChannelDown' },
+		tap_action: { key: 'ChannelDown' },
 	},
 	{
 		name: 'red',
-		tap_action: { action: 'key', key: 'Red' },
+		tap_action: { key: 'Red' },
 		styles: ':host {\n  --icon-color: var(--red-color);\n}',
 	},
 	{
 		name: 'green',
-		tap_action: { action: 'key', key: 'Green' },
+		tap_action: { key: 'Green' },
 		styles: ':host {\n  --icon-color: var(--green-color);\n}',
 	},
 	{
 		name: 'yellow',
-		tap_action: { action: 'key', key: 'Yellow' },
+		tap_action: { key: 'Yellow' },
 		styles: ':host {\n  --icon-color: var(--yellow-color);\n}',
 	},
 	{
 		name: 'blue',
-		tap_action: { action: 'key', key: 'Blue' },
+		tap_action: { key: 'Blue' },
 		styles: ':host {\n  --icon-color: var(--blue-color);\n}',
 	},
 	{
 		name: 'n0',
-		tap_action: { action: 'key', key: 'Num0' },
+		tap_action: { key: 'Num0' },
 	},
 	{
 		name: 'n1',
-		tap_action: { action: 'key', key: 'Num1' },
+		tap_action: { key: 'Num1' },
 	},
 	{
 		name: 'n2',
-		tap_action: { action: 'key', key: 'Num2' },
+		tap_action: { key: 'Num2' },
 	},
 	{
 		name: 'n3',
-		tap_action: { action: 'key', key: 'Num3' },
+		tap_action: { key: 'Num3' },
 	},
 	{
 		name: 'n4',
-		tap_action: { action: 'key', key: 'Num4' },
+		tap_action: { key: 'Num4' },
 	},
 	{
 		name: 'n5',
-		tap_action: { action: 'key', key: 'Num5' },
+		tap_action: { key: 'Num5' },
 	},
 	{
 		name: 'n6',
-		tap_action: { action: 'key', key: 'Num6' },
+		tap_action: { key: 'Num6' },
 	},
 	{
 		name: 'n7',
-		tap_action: { action: 'key', key: 'Num7' },
+		tap_action: { key: 'Num7' },
 	},
 	{
 		name: 'n8',
-		tap_action: { action: 'key', key: 'Num8' },
+		tap_action: { key: 'Num8' },
 	},
 	{
 		name: 'n9',
-		tap_action: { action: 'key', key: 'Num9' },
+		tap_action: { key: 'Num9' },
 	},
 	{
 		name: 'numpad',
@@ -347,22 +337,22 @@ export const braviaTVDefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'captions',
-		tap_action: { action: 'key', key: 'SubTitle' },
+		tap_action: { key: 'SubTitle' },
 	},
 	{
 		name: 'explorer',
-		tap_action: { action: 'key', key: 'ApplicationLauncher' },
+		tap_action: { key: 'ApplicationLauncher' },
 	},
 	{
 		name: 'teletext',
-		tap_action: { action: 'key', key: 'Teletext' },
+		tap_action: { key: 'Teletext' },
 	},
 	{
 		name: 'tv',
-		tap_action: { action: 'key', key: 'Tv' },
+		tap_action: { key: 'Tv' },
 	},
 	{
 		name: 'audio_track',
-		tap_action: { action: 'key', key: 'MediaAudioTrack' },
+		tap_action: { key: 'MediaAudioTrack' },
 	},
 ];

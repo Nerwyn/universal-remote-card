@@ -8,291 +8,276 @@ import { IElementConfig } from '../../interfaces/IElementConfig';
 export const androidTVDefaultSources: IElementConfig[] = [
 	{
 		name: 'abciview',
-		tap_action: { action: 'source', source: 'iview://' },
+		tap_action: { source: 'iview://' },
 	},
 	{
 		name: 'acorntv',
-		tap_action: { action: 'source', source: 'com.acorn.tv' },
+		tap_action: { source: 'com.acorn.tv' },
 	},
 	{
 		name: 'appletv',
-		tap_action: { action: 'source', source: 'https://tv.apple.com' },
+		tap_action: { source: 'https://tv.apple.com' },
 	},
 	{
 		name: 'britbox',
-		tap_action: { action: 'source', source: 'com.britbox.tv' },
+		tap_action: { source: 'com.britbox.tv' },
 	},
 	{
 		name: 'crunchyroll',
-		tap_action: { action: 'source', source: 'crunchyroll://' },
+		tap_action: { source: 'crunchyroll://' },
 	},
 	{
 		name: 'dazn',
-		tap_action: { action: 'source', source: 'https://open.dazn.com/' },
+		tap_action: { source: 'https://open.dazn.com/' },
 	},
 	{
 		name: 'discoveryplus',
-		tap_action: { action: 'source', source: 'discoveryplus://' },
+		tap_action: { source: 'discoveryplus://' },
 	},
 	{
 		name: 'disney',
-		tap_action: { action: 'source', source: 'https://www.disneyplus.com' },
+		tap_action: { source: 'https://www.disneyplus.com' },
 	},
 	{
 		name: 'dropout',
-		tap_action: { action: 'source', source: 'vhxdropout://' },
+		tap_action: { source: 'vhxdropout://' },
 	},
 	{
 		name: 'emby',
 		tap_action: {
-			action: 'source',
 			source: 'embyatv://tv.emby.embyatv/startapp',
 		},
 	},
 	{
 		name: 'f1tv',
 		tap_action: {
-			action: 'source',
 			source: 'com.formulaone.production',
 		},
 	},
 	{
 		name: 'filmplus',
 		tap_action: {
-			action: 'source',
 			source: 'com.guideplus.co',
 		},
 	},
 	{
 		name: 'foxsports',
-		tap_action: { action: 'source', source: 'foxsports://live' },
+		tap_action: { source: 'foxsports://live' },
 	},
 	{
 		name: 'globoplay',
 		tap_action: {
-			action: 'source',
 			source: 'https://globoplay.globo.com/',
 		},
 	},
 	{
 		name: 'hulu',
-		tap_action: { action: 'source', source: 'com.hulu.livingroomplus' },
+		tap_action: { source: 'com.hulu.livingroomplus' },
 	},
 	{
 		name: 'jellyfin',
-		tap_action: { action: 'source', source: 'org.jellyfin.androidtv' },
+		tap_action: { source: 'org.jellyfin.androidtv' },
 	},
 	{
 		name: 'kijk',
 		tap_action: {
-			action: 'source',
 			source: 'com.talpa.kijk',
 		},
 	},
 	{
 		name: 'kodi',
 		tap_action: {
-			action: 'source',
 			source: 'org.xbmc.kodi',
 		},
 	},
 	{
 		name: 'max',
 		tap_action: {
-			action: 'source',
 			source: 'https://play.max.com',
 		},
 	},
 	{
 		name: 'mlbtv',
-		tap_action: { action: 'source', source: 'mlbatbat://' },
+		tap_action: { source: 'mlbatbat://' },
 	},
 	{
 		name: 'nba',
-		tap_action: { action: 'source', source: 'gametime://' },
+		tap_action: { source: 'gametime://' },
 	},
 	{
 		name: 'nebula',
-		tap_action: { action: 'source', source: 'https://nebula.tv' },
+		tap_action: { source: 'https://nebula.tv' },
 	},
 	{
 		name: 'netflix',
-		tap_action: { action: 'source', source: 'netflix://' },
+		tap_action: { source: 'netflix://' },
 	},
 	{
 		name: 'ninenow',
-		tap_action: { action: 'source', source: 'ninenow://' },
+		tap_action: { source: 'ninenow://' },
 	},
 	{
 		name: 'nlziet',
 		tap_action: {
-			action: 'source',
 			source: 'nlziet://',
 		},
 	},
 	{
 		name: 'npostart',
 		tap_action: {
-			action: 'source',
 			source: 'nl.uitzendinggemist',
 		},
 	},
 	{
 		name: 'nrktv',
 		tap_action: {
-			action: 'source',
 			source: 'nrktv://',
 		},
 	},
 	{
 		name: 'nuvio',
 		tap_action: {
-			action: 'source',
 			source: 'com.nuvio.tv',
 		},
 	},
 	{
 		name: 'pandora',
-		tap_action: { action: 'source', source: 'com.pandora.android.atv' },
+		tap_action: { source: 'com.pandora.android.atv' },
 	},
 	{
 		name: 'paramount',
-		tap_action: { action: 'source', source: 'com.cbs.ca' },
+		tap_action: { source: 'com.cbs.ca' },
 	},
 	{
 		name: 'pbs',
-		tap_action: { action: 'source', source: 'com.pbs.video' },
+		tap_action: { source: 'com.pbs.video' },
 	},
 	{
 		name: 'peacock',
 		tap_action: {
-			action: 'source',
 			source: 'com.peacocktv.peacockandroid',
 		},
 	},
 	{
 		name: 'pia',
-		tap_action: { action: 'source', source: 'piavpn://' },
+		tap_action: { source: 'piavpn://' },
 	},
 	{
 		name: 'plex',
-		tap_action: { action: 'source', source: 'plex://' },
+		tap_action: { source: 'plex://' },
 	},
 	{
 		name: 'primevideo',
-		tap_action: { action: 'source', source: 'https://app.primevideo.com' },
+		tap_action: { source: 'https://app.primevideo.com' },
 	},
 	{
 		name: 'rakutentv',
-		tap_action: { action: 'source', source: 'https://rakutentv.page.link' },
+		tap_action: { source: 'https://rakutentv.page.link' },
 	},
 	{
 		name: 'rakutenviki',
-		tap_action: { action: 'source', source: 'viki://home' },
+		tap_action: { source: 'viki://home' },
 	},
 	{
 		name: 'reshet13',
-		tap_action: { action: 'source', source: 'com.applicaster.iReshet' },
+		tap_action: { source: 'com.applicaster.iReshet' },
 	},
 	{
 		name: 'rtlplus',
-		tap_action: { action: 'source', source: 'https://plus.rtl.de' },
+		tap_action: { source: 'https://plus.rtl.de' },
 	},
 	{
 		name: 's0undtv',
-		tap_action: { action: 'source', source: 'com.s0und.s0undtv' },
+		tap_action: { source: 'com.s0und.s0undtv' },
 	},
 	{
 		name: 'sbsondemand',
-		tap_action: { action: 'source', source: 'com.sbs.ondemand.tv' },
+		tap_action: { source: 'com.sbs.ondemand.tv' },
 	},
 	{
 		name: 'sevenplus',
-		tap_action: { action: 'source', source: 'seven://' },
+		tap_action: { source: 'seven://' },
 	},
 	{
 		name: 'skyshowtime',
 		tap_action: {
-			action: 'source',
 			source: 'https://www.skyshowtime.com/deeplink',
 		},
 	},
 	{
 		name: 'spotify',
-		tap_action: { action: 'source', source: 'spotify://' },
+		tap_action: { source: 'spotify://' },
 	},
 	{
 		name: 'starplus',
-		tap_action: { action: 'source', source: 'https://www.starplus.com' },
+		tap_action: { source: 'https://www.starplus.com' },
 	},
 	{
 		name: 'steam',
-		tap_action: { action: 'source', source: 'com.valvesoftware.steamlink' },
+		tap_action: { source: 'com.valvesoftware.steamlink' },
 	},
 	{
 		name: 'stremio',
-		tap_action: { action: 'source', source: 'stremio://' },
+		tap_action: { source: 'stremio://' },
 	},
 	{
 		name: 'surfshark',
 		tap_action: {
-			action: 'source',
 			source: 'https://surfshark.com/locations-ul',
 		},
 	},
 	{
 		name: 'tenplay',
-		tap_action: { action: 'source', source: 'tenplay://' },
+		tap_action: { source: 'tenplay://' },
 	},
 	{
 		name: 'tubi',
-		tap_action: { action: 'source', source: 'tubitv://open' },
+		tap_action: { source: 'tubitv://open' },
 	},
 	{
 		name: 'tv2play',
 		tap_action: {
-			action: 'source',
 			source: 'dk.tv2.tv2playtv://*.tv2.dk/android/dk.tv2.tv2playtv/callback',
 		},
 	},
 	{
 		name: 'twitch',
-		tap_action: { action: 'source', source: 'tv.twitch.android.app' },
+		tap_action: { source: 'tv.twitch.android.app' },
 	},
 	{
 		name: 'viaplay',
-		tap_action: { action: 'source', source: 'viaplay://deeplink/film' },
+		tap_action: { source: 'viaplay://deeplink/film' },
 	},
 	{
 		name: 'videoland',
-		tap_action: { action: 'source', source: 'videoland-v2://' },
+		tap_action: { source: 'videoland-v2://' },
 	},
 	{
 		name: 'vlc',
-		tap_action: { action: 'source', source: 'org.videolan.vlc' },
+		tap_action: { source: 'org.videolan.vlc' },
 	},
 	{
 		name: 'vudu',
-		tap_action: { action: 'source', source: 'vuduapp://' },
+		tap_action: { source: 'vuduapp://' },
 	},
 	{
 		name: 'waiputv',
-		tap_action: { action: 'source', source: 'de.exaring.waipu' },
+		tap_action: { source: 'de.exaring.waipu' },
 	},
 	{
 		name: 'wow',
-		tap_action: { action: 'source', source: 'de.sky.online' },
+		tap_action: { source: 'de.sky.online' },
 	},
 	{
 		name: 'wuplay',
-		tap_action: { action: 'source', source: 'app.wuplay.androidtv' },
+		tap_action: { source: 'app.wuplay.androidtv' },
 	},
 	{
 		name: 'youtube',
-		tap_action: { action: 'source', source: 'vnd.youtube://' },
+		tap_action: { source: 'vnd.youtube://' },
 	},
 	{
 		name: 'youtubetv',
-		tap_action: { action: 'source', source: 'https://tv.youtube.com' },
+		tap_action: { source: 'https://tv.youtube.com' },
 	},
 ];

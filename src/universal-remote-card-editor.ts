@@ -952,8 +952,6 @@ export class UniversalRemoteCardEditor extends LitElement {
 			context,
 		) as Platform;
 
-		// TODO - touchpad swipe sensitivity location
-
 		return html`<div class="action-options">
 			${this.buildSelector(label, actionType, selector)}
 			<div class="actions-form">

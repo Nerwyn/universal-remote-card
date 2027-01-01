@@ -6,39 +6,32 @@ import { IElementConfig } from '../../interfaces/IElementConfig';
 export const rokuDefaultKeys: IElementConfig[] = [
 	{
 		name: 'power',
-		tap_action: { action: 'key', key: 'power' },
-		icon: 'mdi:power',
+		tap_action: { key: 'power' },
 	},
 	{
 		name: 'home',
-		tap_action: { action: 'key', key: 'home' },
-		icon: 'mdi:home',
+		tap_action: { key: 'home' },
 	},
 	{
 		name: 'back',
-		tap_action: { action: 'key', key: 'back' },
-		icon: 'mdi:keyboard-backspace',
+		tap_action: { key: 'back' },
 	},
 	{
 		name: 'volume_up',
-		tap_action: { action: 'key', key: 'volume_up' },
+		tap_action: { key: 'volume_up' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-high',
 	},
 	{
 		name: 'volume_down',
-		tap_action: { action: 'key', key: 'volume_down' },
+		tap_action: { key: 'volume_down' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-medium',
 	},
 	{
 		name: 'volume_mute',
-		tap_action: { action: 'key', key: 'volume_mute' },
-		icon: 'mdi:volume-low',
+		tap_action: { key: 'volume_mute' },
 	},
 	{
 		name: 'volume_buttons',
-		icon: 'mdi:volume-plus',
 	},
 	{
 		type: 'slider',
@@ -56,66 +49,54 @@ export const rokuDefaultKeys: IElementConfig[] = [
 	},
 	{
 		name: 'up',
-		tap_action: { action: 'key', key: 'up' },
+		tap_action: { key: 'up' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
-		tap_action: { action: 'key', key: 'down' },
+		tap_action: { key: 'down' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
-		tap_action: { action: 'key', key: 'left' },
+		tap_action: { key: 'left' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
-		tap_action: { action: 'key', key: 'right' },
+		tap_action: { key: 'right' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
-		tap_action: { action: 'key', key: 'select' },
-		icon: 'mdi:circle',
+		tap_action: { key: 'select' },
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
 		name: 'circlepad',
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 		up: {
-			icon: 'mdi:chevron-up',
-			tap_action: { action: 'key', key: 'up' },
+			tap_action: { key: 'up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
-			tap_action: { action: 'key', key: 'down' },
+			tap_action: { key: 'down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
-			tap_action: { action: 'key', key: 'left' },
+			tap_action: { key: 'left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
-			tap_action: { action: 'key', key: 'right' },
+			tap_action: { key: 'right' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -129,42 +110,34 @@ export const rokuDefaultKeys: IElementConfig[] = [
 				'.label {\n  font-size: min(18px, 6vw);\n  translate: var(--icon-offset) calc(-1 * var(--icon-offset));\n}',
 			label: 'MENU',
 			tap_action: {
-				action: 'key',
 				key: 'info',
 			},
 		},
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
+
 			tap_action: {
-				action: 'key',
 				key: 'play',
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
-				action: 'key',
 				key: 'reverse',
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
-				action: 'key',
 				key: 'forward',
 			},
 		},
 		drag_action: {
-			action: 'key',
 			key: 'volume_{{"up" if clockwise else "down"}}',
 		},
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 	},
@@ -172,23 +145,22 @@ export const rokuDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'touchpad',
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'up' },
+			tap_action: { key: 'up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'down' },
+			tap_action: { key: 'down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'left' },
+			tap_action: { key: 'left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'right' },
+			tap_action: { key: 'right' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -196,16 +168,13 @@ export const rokuDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'dragpad',
 		tap_action: {
-			action: 'key',
 			key: 'select',
 		},
 		drag_action: {
-			action: 'key',
 			key: '{{ ("right" if deltaX > 0 else "left") if (deltaX | abs) > (deltaY | abs) else ("down" if deltaY > 0 else "up") }}',
 			repeat_delay: 100,
 		},
 		multi_drag_action: {
-			action: 'key',
 			key: '{{ ("right" if deltaX > 0 else "left") if (deltaX | abs) > (deltaY | abs) else ("down" if deltaY > 0 else "up") }}',
 			repeat_delay: 50,
 		},
@@ -213,117 +182,102 @@ export const rokuDefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
-		tap_action: { action: 'key', key: 'play' },
-		icon: 'mdi:play-pause',
+		tap_action: { key: 'play' },
 	},
 	{
 		name: 'play',
-		tap_action: { action: 'key', key: 'play' },
-		icon: 'mdi:play',
+		tap_action: { key: 'play' },
 	},
 	{
 		name: 'pause',
-		tap_action: { action: 'key', key: 'play' },
-		icon: 'mdi:pause',
+		tap_action: { key: 'play' },
 	},
 	{
 		name: 'rewind',
-		tap_action: { action: 'key', key: 'reverse' },
-		icon: 'mdi:rewind',
+		tap_action: { key: 'reverse' },
 	},
 	{
 		name: 'fast_forward',
-		tap_action: { action: 'key', key: 'forward' },
-		icon: 'mdi:fast-forward',
+		tap_action: { key: 'forward' },
 	},
 	{
 		name: 'replay',
-		tap_action: { action: 'key', key: 'replay' },
-		icon: 'mdi:replay',
+		tap_action: { key: 'replay' },
 	},
 	{
 		name: 'keyboard',
 		tap_action: { action: 'keyboard' },
-		icon: 'mdi:keyboard',
 	},
 	{
 		name: 'textbox',
 		tap_action: { action: 'textbox' },
-		icon: 'mdi:text-box',
 	},
 	{
 		name: 'search',
 		tap_action: { action: 'search' },
-		icon: 'mdi:search-web',
 	},
 	{
 		name: 'delete',
-		tap_action: { action: 'key', key: 'backspace' },
+		tap_action: { key: 'backspace' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:backspace',
 	},
 	{
 		name: 'enter',
-		tap_action: { action: 'key', key: 'enter' },
-		icon: 'mdi:magnify',
+		tap_action: { key: 'enter' },
 	},
 	{
 		name: 'channel_up',
-		tap_action: { action: 'key', key: 'channel_up' },
-		icon: 'mdi:arrow-up-circle',
+		tap_action: { key: 'channel_up' },
 	},
 	{
 		name: 'channel_down',
-		tap_action: { action: 'key', key: 'channel_down' },
-		icon: 'mdi:arrow-down-circle',
+		tap_action: { key: 'channel_down' },
 	},
 	{
 		name: 'find_remote',
-		tap_action: { action: 'key', key: 'find_remote' },
+		tap_action: { key: 'find_remote' },
 		icon: 'mdi:remote-tv',
 	},
 	{
 		name: 'info',
-		tap_action: { action: 'key', key: 'info' },
+		tap_action: { key: 'info' },
 		icon: 'mdi:asterisk',
 	},
 	{
 		name: 'av_1',
-		tap_action: { action: 'key', key: 'input_av1' },
-		icon: 'mdi:import',
+		tap_action: { key: 'input_av1' },
+		icon: 'avr',
 	},
 	{
 		name: 'hdmi_1',
-		tap_action: { action: 'key', key: 'input_hdmi1' },
-		icon: 'mdi:video-input-hdmi',
+		tap_action: { key: 'input_hdmi1' },
+		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_2',
-		tap_action: { action: 'key', key: 'input_hdmi2' },
-		icon: 'mdi:video-input-hdmi',
+		tap_action: { key: 'input_hdmi2' },
+		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_3',
-		tap_action: { action: 'key', key: 'input_hdmi3' },
-		icon: 'mdi:video-input-hdmi',
+		tap_action: { key: 'input_hdmi3' },
+		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_4',
-		tap_action: { action: 'key', key: 'input_hdmi4' },
-		icon: 'mdi:video-input-hdmi',
+		tap_action: { key: 'input_hdmi4' },
+		icon: 'hdmi',
 	},
 	{
 		name: 'tuner',
-		tap_action: { action: 'key', key: 'input_tuner' },
-		icon: 'mdi:video-input-antenna',
+		tap_action: { key: 'input_tuner' },
 	},
 	{
 		name: 'literal',
-		tap_action: { action: 'key', key: 'literal' },
+		tap_action: { key: 'literal' },
 		icon: 'mdi:alphabetical',
 	},
 ];

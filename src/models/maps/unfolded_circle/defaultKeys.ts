@@ -6,100 +6,81 @@ import { IElementConfig } from '../../interfaces/IElementConfig';
 export const unfoldedCircleDefaultKeys: IElementConfig[] = [
 	{
 		name: 'power',
-		tap_action: { action: 'key', key: 'POWER' },
-		icon: 'mdi:power',
+		tap_action: { key: 'POWER' },
 	},
 	{
 		name: 'home',
-		tap_action: { action: 'key', key: 'HOME' },
-		icon: 'mdi:home',
+		tap_action: { key: 'HOME' },
 	},
 	{
 		name: 'back',
-		tap_action: { action: 'key', key: 'BACK' },
-		icon: 'mdi:keyboard-backspace',
+		tap_action: { key: 'BACK' },
 	},
 	{
 		name: 'volume_up',
-		tap_action: { action: 'key', key: 'VOLUME_UP' },
-		icon: 'mdi:volume-high',
+		tap_action: { key: 'VOLUME_UP' },
 	},
 	{
 		name: 'volume_down',
-		tap_action: { action: 'key', key: 'VOLUME_DOWN' },
-		icon: 'mdi:volume-low',
+		tap_action: { key: 'VOLUME_DOWN' },
 	},
 	{
 		name: 'volume_mute',
-		tap_action: { action: 'key', key: 'MUTE' },
-		icon: 'mdi:volume-low',
+		tap_action: { key: 'MUTE' },
 	},
 	{
 		name: 'volume_buttons',
-		icon: 'mdi:volume-plus',
 	},
 	{
 		name: 'up',
-		tap_action: { action: 'key', key: 'DPAD_UP' },
+		tap_action: { key: 'DPAD_UP' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
-		tap_action: { action: 'key', key: 'DPAD_DOWN' },
+		tap_action: { key: 'DPAD_DOWN' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
-		tap_action: { action: 'key', key: 'DPAD_LEFT' },
+		tap_action: { key: 'DPAD_LEFT' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
-		tap_action: { action: 'key', key: 'DPAD_RIGHT' },
+		tap_action: { key: 'DPAD_RIGHT' },
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
-		tap_action: { action: 'key', key: 'DPAD_MIDDLE' },
-		icon: 'mdi:checkbox-blank-circle',
+		tap_action: { key: 'DPAD_MIDDLE' },
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
 		name: 'circlepad',
 		tap_action: {
-			action: 'key',
 			key: 'DPAD_MIDDLE',
 		},
 		up: {
-			icon: 'mdi:chevron-up',
-			tap_action: { action: 'key', key: 'DPAD_UP' },
+			tap_action: { key: 'DPAD_UP' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
-			tap_action: { action: 'key', key: 'DPAD_DOWN' },
+			tap_action: { key: 'DPAD_DOWN' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
-			tap_action: { action: 'key', key: 'DPAD_LEFT' },
+			tap_action: { key: 'DPAD_LEFT' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
-			tap_action: { action: 'key', key: 'DPAD_RIGHT' },
+			tap_action: { key: 'DPAD_RIGHT' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -113,46 +94,37 @@ export const unfoldedCircleDefaultKeys: IElementConfig[] = [
 				'.label {\n  font-size: min(18px, 6vw);\n  translate: var(--icon-offset) calc(-1 * var(--icon-offset));\n}',
 			label: 'MENU',
 			tap_action: {
-				action: 'key',
 				key: 'HOME',
 			},
 		},
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
+
 			tap_action: {
-				action: 'key',
 				key: 'PAUSE',
 			},
 			hold_action: {
-				action: 'key',
 				key: 'PLAY',
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
-				action: 'key',
 				key: 'PREV',
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
-				action: 'key',
 				key: 'NEXT',
 			},
 		},
 		drag_action: {
-			action: 'key',
 			key: 'VOLUME_{{"UP" if clockwise else "DOWN"}}',
 		},
 		tap_action: {
-			action: 'key',
 			key: 'DPAD_MIDDLE',
 		},
 	},
@@ -160,23 +132,22 @@ export const unfoldedCircleDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'touchpad',
 		tap_action: {
-			action: 'key',
 			key: 'DPAD_MIDDLE',
 		},
 		up: {
-			tap_action: { action: 'key', key: 'DPAD_UP' },
+			tap_action: { key: 'DPAD_UP' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			tap_action: { action: 'key', key: 'DPAD_DOWN' },
+			tap_action: { key: 'DPAD_DOWN' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			tap_action: { action: 'key', key: 'DPAD_LEFT' },
+			tap_action: { key: 'DPAD_LEFT' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			tap_action: { action: 'key', key: 'DPAD_RIGHT' },
+			tap_action: { key: 'DPAD_RIGHT' },
 			hold_action: { action: 'repeat' },
 		},
 	},
@@ -184,16 +155,13 @@ export const unfoldedCircleDefaultKeys: IElementConfig[] = [
 		type: 'touchpad',
 		name: 'dragpad',
 		tap_action: {
-			action: 'key',
 			key: 'DPAD_MIDDLE',
 		},
 		drag_action: {
-			action: 'key',
 			key: 'DPAD_{{ ("RIGHT" if deltaX > 0 else "LEFT") if (deltaX | abs) > (deltaY | abs) else ("DOWN" if deltaY > 0 else "UP") }}',
 			repeat_delay: 100,
 		},
 		multi_drag_action: {
-			action: 'key',
 			key: 'DPAD_{{ ("RIGHT" if deltaX > 0 else "LEFT") if (deltaX | abs) > (deltaY | abs) else ("DOWN" if deltaY > 0 else "UP") }}',
 			repeat_delay: 50,
 		},
@@ -201,68 +169,60 @@ export const unfoldedCircleDefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
-		tap_action: { action: 'key', key: 'PAUSE' },
-		hold_action: { action: 'key', key: 'PLAY' },
-		icon: 'mdi:play-pause',
+		tap_action: { key: 'PAUSE' },
+		hold_action: { key: 'PLAY' },
 	},
 	{
 		name: 'play',
-		tap_action: { action: 'key', key: 'PLAY' },
-		icon: 'mdi:play',
+		tap_action: { key: 'PLAY' },
 	},
 	{
 		name: 'pause',
-		tap_action: { action: 'key', key: 'PAUSE' },
-		icon: 'mdi:pause',
+		tap_action: { key: 'PAUSE' },
 	},
 	{
 		name: 'previous',
-		tap_action: { action: 'key', key: 'PREV' },
-		icon: 'mdi:skip-previous',
+		tap_action: { key: 'PREV' },
 	},
 	{
 		name: 'next',
-		tap_action: { action: 'key', key: 'NEXT' },
-		icon: 'mdi:skip-next',
+		tap_action: { key: 'NEXT' },
 	},
 	{
 		name: 'channel_up',
-		tap_action: { action: 'key', key: 'CHANNEL_UP' },
-		icon: 'mdi:arrow-up-circle',
+		tap_action: { key: 'CHANNEL_UP' },
 	},
 	{
 		name: 'channel_down',
-		tap_action: { action: 'key', key: 'CHANNEL_DOWN' },
-		icon: 'mdi:arrow-down-circle',
+		tap_action: { key: 'CHANNEL_DOWN' },
 	},
 	{
 		name: 'red',
-		tap_action: { action: 'key', key: 'RED' },
-		icon: 'mdi:alpha-r-box',
+		tap_action: { key: 'RED' },
+		styles: ':host {\n  --icon-color: var(--red-color);\n}',
 	},
 	{
 		name: 'green',
-		tap_action: { action: 'key', key: 'GREEN' },
-		icon: 'mdi:alpha-g-box',
+		tap_action: { key: 'GREEN' },
+		styles: ':host {\n  --icon-color: var(--green-color);\n}',
 	},
 	{
 		name: 'yellow',
-		tap_action: { action: 'key', key: 'YELLOW' },
-		icon: 'mdi:alpha-y-box',
+		tap_action: { key: 'YELLOW' },
+		styles: ':host {\n  --icon-color: var(--yellow-color);\n}',
 	},
 	{
 		name: 'blue',
-		tap_action: { action: 'key', key: 'BLUE' },
-		icon: 'mdi:alpha-b-box',
+		tap_action: { key: 'BLUE' },
+		styles: ':host {\n  --icon-color: var(--blue-color);\n}',
 	},
 
 	{
 		name: 'voice',
-		tap_action: { action: 'key', key: 'VOICE' },
+		tap_action: { key: 'VOICE' },
 		icon: 'mdi:account-voice',
 	},
 ];
