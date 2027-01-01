@@ -540,7 +540,7 @@ export const androidTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'hdmi_1',
 		tap_action: { key: 'TV_INPUT_HDMI_1' },
-		icon: 'hdmi', // TODO fix icons like this
+		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_2',

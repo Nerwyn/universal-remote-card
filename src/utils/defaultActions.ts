@@ -155,7 +155,9 @@ export function getDefaultActions(platform: Platform) {
 }
 
 function getDefaultKeyIcon(config: IElementConfig) {
-	config.icon ||= keyIcons[config.name];
+	if (!config.icon?.includes(':')) {
+		config.icon = keyIcons[config.name] || keyIcons[config.icon as string];
+	}
 
 	if (config.type == 'circlepad') {
 		config.up ||= {};
