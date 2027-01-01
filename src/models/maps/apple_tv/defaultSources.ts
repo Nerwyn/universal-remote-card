@@ -7,7 +7,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 	{
 		name: 'acorntv',
 		tap_action: { action: 'source', source: 'Acorn TV' },
-		icon: 'acorntv',
 	},
 	{
 		name: 'allente',
@@ -15,7 +14,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Allente',
 		},
-		icon: 'allente',
 	},
 	{
 		name: 'appletv',
@@ -23,12 +21,10 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'TV',
 		},
-		icon: 'appletv',
 	},
 	{
 		name: 'britbox',
 		tap_action: { action: 'source', source: 'BritBox' },
-		icon: 'britbox',
 	},
 	{
 		name: 'crunchyroll',
@@ -36,7 +32,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Crunchyroll',
 		},
-		icon: 'crunchyroll',
 	},
 	{
 		name: 'dazn',
@@ -44,7 +39,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'DAZN',
 		},
-		icon: 'dazn',
 	},
 	{
 		name: 'discoveryplus',
@@ -52,7 +46,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'discovery+',
 		},
-		icon: 'discovery',
 	},
 	{
 		name: 'disney',
@@ -60,7 +53,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Disney+',
 		},
-		icon: 'disney',
 	},
 	{
 		name: 'dropout',
@@ -68,7 +60,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Dropout',
 		},
-		icon: 'dropout',
 	},
 	{
 		name: 'emby',
@@ -76,7 +67,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Emby',
 		},
-		icon: 'mdi:emby',
 	},
 	{
 		name: 'f1tv',
@@ -84,7 +74,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'F1 TV',
 		},
-		icon: 'f1tv',
 	},
 	{
 		name: 'foxsports',
@@ -92,7 +81,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'FOX Sports',
 		},
-		icon: 'foxsports',
 	},
 	{
 		name: 'hulu',
@@ -100,7 +88,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Hulu',
 		},
-		icon: 'mdi:hulu',
 	},
 	{
 		name: 'max',
@@ -108,7 +95,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'HBO Max',
 		},
-		icon: 'hbomax',
 	},
 	{
 		name: 'mlbtv',
@@ -116,7 +102,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'MLB',
 		},
-		icon: 'mlbtv',
 	},
 	{
 		name: 'nba',
@@ -124,7 +109,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'NBA',
 		},
-		icon: 'nba',
 	},
 	{
 		name: 'nebula',
@@ -132,7 +116,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Nebula',
 		},
-		icon: 'nebula',
 	},
 	{
 		name: 'netflix',
@@ -140,7 +123,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Netflix',
 		},
-		icon: 'mdi:netflix',
 	},
 	{
 		name: 'npostart',
@@ -148,7 +130,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'NPO',
 		},
-		icon: 'npo',
 	},
 	{
 		name: 'nrktv',
@@ -156,7 +137,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'NRK TV',
 		},
-		icon: 'nrktv',
 	},
 	{
 		name: 'pandora',
@@ -164,7 +144,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Pandora',
 		},
-		icon: 'mdi:pandora',
 	},
 	{
 		name: 'paramount',
@@ -172,12 +151,10 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Paramount+',
 		},
-		icon: 'paramount',
 	},
 	{
 		name: 'pbs',
 		tap_action: { action: 'source', source: 'PBS' },
-		icon: 'pbs',
 	},
 	{
 		name: 'peacock',
@@ -185,7 +162,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Peacock',
 		},
-		icon: 'peacock',
 	},
 	{
 		name: 'pia',
@@ -193,7 +169,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'PIA VPN',
 		},
-		icon: 'pia',
 	},
 	{
 		name: 'plex',
@@ -201,7 +176,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Plex',
 		},
-		icon: 'mdi:plex',
 	},
 	{
 		name: 'primevideo',
@@ -209,7 +183,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Prime Video',
 		},
-		icon: 'primevideo',
 	},
 	{
 		name: 'skyshowtime',
@@ -217,7 +190,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'SkyShowtime',
 		},
-		icon: 'showtime',
 	},
 	{
 		name: 'spotify',
@@ -225,7 +197,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Spotify',
 		},
-		icon: 'mdi:spotify',
 	},
 	{
 		name: 'steam',
@@ -233,7 +204,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Steam Link',
 		},
-		icon: 'mdi:steam',
 	},
 	{
 		name: 'tv2play',
@@ -241,12 +211,10 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'TV 2 Play',
 		},
-		icon: 'tv2play',
 	},
 	{
 		name: 'twitch',
 		tap_action: { action: 'source', source: 'Twitch' },
-		icon: 'mdi:twitch',
 	},
 	{
 		name: 'viaplay',
@@ -254,7 +222,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Viaplay',
 		},
-		icon: 'viaplay',
 	},
 	{
 		name: 'videoland',
@@ -262,7 +229,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Videoland',
 		},
-		icon: 'videoland',
 	},
 	{
 		name: 'vlc',
@@ -270,7 +236,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'VLC',
 		},
-		icon: 'mdi:vlc',
 	},
 	{
 		name: 'vudu',
@@ -278,7 +243,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Fandango at Home',
 		},
-		icon: 'vudu',
 	},
 	{
 		name: 'waiputv',
@@ -286,7 +250,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'waipu.tv',
 		},
-		icon: 'waiputv',
 	},
 	{
 		name: 'wow',
@@ -294,7 +257,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'WOW',
 		},
-		icon: 'wow',
 	},
 	{
 		name: 'youtube',
@@ -302,7 +264,6 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube',
 		},
-		icon: 'mdi:youtube',
 	},
 	{
 		name: 'youtubetv',
@@ -310,6 +271,5 @@ export const appleTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube TV',
 		},
-		icon: 'mdi:youtube-tv',
 	},
 ];

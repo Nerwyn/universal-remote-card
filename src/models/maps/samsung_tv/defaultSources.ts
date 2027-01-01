@@ -7,7 +7,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 	{
 		name: 'acorntv',
 		tap_action: { action: 'source', source: 'Acorn TV' },
-		icon: 'acorntv',
 	},
 	{
 		name: 'appletv',
@@ -15,12 +14,10 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Apple TV',
 		},
-		icon: 'appletv',
 	},
 	{
 		name: 'britbox',
 		tap_action: { action: 'source', source: 'BritBox' },
-		icon: 'britbox',
 	},
 	{
 		name: 'dazn',
@@ -28,7 +25,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'DAZN',
 		},
-		icon: 'dazn',
 	},
 	{
 		name: 'disney',
@@ -36,7 +32,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Disney+',
 		},
-		icon: 'disney',
 	},
 	{
 		name: 'dropout',
@@ -44,7 +39,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Dropout',
 		},
-		icon: 'dropout',
 	},
 	{
 		name: 'hulu',
@@ -52,7 +46,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Hulu',
 		},
-		icon: 'mdi:hulu',
 	},
 	{
 		name: 'max',
@@ -60,7 +53,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'HBO Max',
 		},
-		icon: 'hbomax',
 	},
 	{
 		name: 'nebula',
@@ -68,7 +60,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Nebula',
 		},
-		icon: 'nebula',
 	},
 	{
 		name: 'netflix',
@@ -76,7 +67,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Netflix',
 		},
-		icon: 'mdi:netflix',
 	},
 	{
 		name: 'nuvio',
@@ -84,7 +74,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Nuvio',
 		},
-		icon: 'nuvio',
 	},
 	{
 		name: 'paramount',
@@ -92,12 +81,10 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Paramount+',
 		},
-		icon: 'paramount',
 	},
 	{
 		name: 'pbs',
 		tap_action: { action: 'source', source: 'PBS Video' },
-		icon: 'pbs',
 	},
 	{
 		name: 'peacock',
@@ -105,7 +92,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Peacock TV',
 		},
-		icon: 'peacock',
 	},
 	{
 		name: 'primevideo',
@@ -113,12 +99,10 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Prime Video',
 		},
-		icon: 'primevideo',
 	},
 	{
 		name: 'twitch',
 		tap_action: { action: 'source', source: 'Twitch' },
-		icon: 'mdi:twitch',
 	},
 	{
 		name: 'youtube',
@@ -126,7 +110,6 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube',
 		},
-		icon: 'mdi:youtube',
 	},
 	{
 		name: 'youtubetv',
@@ -134,6 +117,5 @@ export const samsungTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube TV',
 		},
-		icon: 'mdi:youtube-tv',
 	},
 ];

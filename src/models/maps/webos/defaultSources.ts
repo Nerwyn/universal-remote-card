@@ -10,7 +10,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Apple TV+',
 		},
-		icon: 'appletv',
 	},
 	{
 		name: 'disney',
@@ -18,7 +17,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Disney+',
 		},
-		icon: 'disney',
 	},
 	{
 		name: 'dropout',
@@ -26,7 +24,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Dropout',
 		},
-		icon: 'dropout',
 	},
 	{
 		name: 'max',
@@ -34,7 +31,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'HBO Max',
 		},
-		icon: 'hbomax',
 	},
 	{
 		name: 'nebula',
@@ -42,7 +38,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Nebula',
 		},
-		icon: 'nebula',
 	},
 	{
 		name: 'netflix',
@@ -50,7 +45,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			key: 'Netflix',
 		},
-		icon: 'mdi:netflix',
 	},
 	{
 		name: 'nuvio',
@@ -58,7 +52,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Nuvio',
 		},
-		icon: 'nuvio',
 	},
 	{
 		name: 'primevideo',
@@ -66,7 +59,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'key',
 			key: 'Prime Video',
 		},
-		icon: 'primevideo',
 	},
 	{
 		name: 'rakutentv',
@@ -74,12 +66,10 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Rakuten TV',
 		},
-		icon: 'rakutentv',
 	},
 	{
 		name: 'twitch',
 		tap_action: { action: 'source', source: 'Twitch' },
-		icon: 'mdi:twitch',
 	},
 	{
 		name: 'waiputv',
@@ -87,7 +77,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'waipu.tv',
 		},
-		icon: 'waiputv',
 	},
 	{
 		name: 'wow',
@@ -95,7 +84,6 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'WOW',
 		},
-		icon: 'wow',
 	},
 	{
 		name: 'youtube',
@@ -103,6 +91,5 @@ export const webosDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube',
 		},
-		icon: 'mdi:youtube',
 	},
 ];

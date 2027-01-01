@@ -21,7 +21,7 @@ import { HomeAssistant } from './models/interfaces/HomeAssistant';
 import { Platform } from './models/interfaces/IActions';
 import { IConfig, Row } from './models/interfaces/IConfig';
 import {
-	DirectionActions,
+	Directions,
 	IButtonConfig,
 	ICirclepadConfig,
 	IElementConfig,
@@ -139,7 +139,7 @@ class UniversalRemoteCard extends LitElement {
 
 		// Update circlepad and touchpad directions
 		if (elementType == 'touchpad' || elementType == 'circlepad') {
-			for (const direction of DirectionActions) {
+			for (const direction of Directions) {
 				const directionElement = (updatedElement[direction] ??
 					{}) as IElementConfig;
 				directionElement.entity_id = updatedElement.entity_id;

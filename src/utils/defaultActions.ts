@@ -3,7 +3,10 @@ import {
 	Platform,
 	Platforms,
 } from '../models/interfaces/IActions';
-import { IElementConfig } from '../models/interfaces/IElementConfig';
+import {
+	Directions,
+	IElementConfig,
+} from '../models/interfaces/IElementConfig';
 import { androidTVDefaultKeys } from '../models/maps/android_tv/defaultKeys';
 import { androidTVDefaultSources } from '../models/maps/android_tv/defaultSources';
 import { appleTVDefaultKeys } from '../models/maps/apple_tv/defaultKeys';
@@ -34,7 +37,7 @@ import { yamahaYNCADefaultSources } from '../models/maps/yamaha_ynca/defaultSour
 
 export function getDefaultActions(platform: Platform) {
 	let defaultKeys: IElementConfig[];
-	let defaultSources: IElementConfig[];
+	let defaultSources: IElementConfig[] = [];
 	switch (platform) {
 		case 'Generic Remote': {
 			const names = new Set();
@@ -64,9 +67,6 @@ export function getDefaultActions(platform: Platform) {
 							icon: source.icon,
 							tap_action: { action: 'key', key: source.name },
 						};
-						if (source.hold_action) {
-							action.hold_action = source.hold_action;
-						}
 						defaultSources.push(action);
 					}
 				}
@@ -75,7 +75,6 @@ export function getDefaultActions(platform: Platform) {
 		}
 		case 'Generic Media Player':
 			defaultKeys = genericMediaPlayerDefaultKeys;
-			defaultSources = [];
 			break;
 		case 'Yamaha YNCA':
 			defaultKeys = yamahaYNCADefaultKeys;
@@ -83,15 +82,12 @@ export function getDefaultActions(platform: Platform) {
 			break;
 		case 'Unfolded Circle':
 			defaultKeys = unfoldedCircleDefaultKeys;
-			defaultSources = [];
 			break;
 		case 'Unified Remote':
 			defaultKeys = unifiedRemoteDefaultKeys;
-			defaultSources = [];
 			break;
 		case 'Denon AVR':
 			defaultKeys = denonAVRDefaultKeys;
-			defaultSources = [];
 			break;
 		case 'LG webOS':
 			defaultKeys = webosDefaultKeys;
@@ -103,11 +99,9 @@ export function getDefaultActions(platform: Platform) {
 			break;
 		case 'Philips TV':
 			defaultKeys = philipsTVDefaultKeys;
-			defaultSources = [];
 			break;
 		case 'Jellyfin':
 			defaultKeys = jellyfinTVDefaultKeys;
-			defaultSources = [];
 			break;
 		case 'Kodi':
 			defaultKeys = kodiDefaultKeys;
@@ -136,15 +130,31 @@ export function getDefaultActions(platform: Platform) {
 			break;
 	}
 	for (let config of defaultKeys) {
-		config = getDefaultIcons(config);
+		for (const actionType of ActionTypes) {
+			if (config[actionType]) {
+				config[actionType].action ||= 'key';
+			}
+			for (const direction of Directions) {
+				if (config[direction]?.[actionType as 'tap_action']) {
+					config[direction][actionType as 'tap_action']!.action ||= 'key';
+				}
+			}
+		}
+
+		config = getDefaultKeyIcon(config);
 	}
-	for (const config of defaultSources) {
-		config.icon ||= sourceIcons[config.name];
+	for (let config of defaultSources) {
+		if (config.tap_action) {
+			config.tap_action.action ||= 'source';
+		}
+
+		config = getDefaultSourceIcon(config);
 	}
+
 	return [defaultKeys, defaultSources];
 }
 
-function getDefaultIcons(config: IElementConfig) {
+function getDefaultKeyIcon(config: IElementConfig) {
 	config.icon ||= keyIcons[config.name];
 
 	if (config.type == 'circlepad') {
@@ -167,6 +177,17 @@ function getDefaultIcons(config: IElementConfig) {
 				config.right.icon ||= 'mdi:chevron-right';
 				break;
 		}
+	}
+
+	return config;
+}
+
+function getDefaultSourceIcon(config: IElementConfig) {
+	const icon = sourceIcons[config.name];
+	if (icon?.includes(':')) {
+		config.icon ||= icon;
+	} else {
+		config.icon ||= config.name;
 	}
 
 	return config;

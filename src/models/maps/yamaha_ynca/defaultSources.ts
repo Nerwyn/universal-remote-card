@@ -7,7 +7,6 @@ export const yamahaYNCADefaultSources: IElementConfig[] = [
 	{
 		name: 'napster',
 		tap_action: { action: 'source', source: 'napster:preset:1' },
-		icon: 'napster',
 	},
 	{
 		name: 'netradio',
@@ -17,7 +16,6 @@ export const yamahaYNCADefaultSources: IElementConfig[] = [
 	{
 		name: 'pandora',
 		tap_action: { action: 'source', source: 'pandora:preset:1' },
-		icon: 'mdi:pandora',
 	},
 	{
 		name: 'pc',
@@ -32,12 +30,11 @@ export const yamahaYNCADefaultSources: IElementConfig[] = [
 	{
 		name: 'sirius',
 		tap_action: { action: 'source', source: 'sirius:preset:1' },
-		icon: 'siriusxm',
 	},
 	{
 		name: 'siriusir',
 		tap_action: { action: 'source', source: 'siriusis:preset:1' },
-		icon: 'siriusxm',
+		icon: 'sirius',
 	},
 	{
 		name: 'tuner',

@@ -13,7 +13,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Apple TV',
 		},
-		icon: 'appletv',
 	},
 	{
 		name: 'crunchyroll',
@@ -21,7 +20,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Crunchyroll',
 		},
-		icon: 'crunchyroll',
 	},
 	{
 		name: 'dazn',
@@ -29,7 +27,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'DAZN',
 		},
-		icon: 'dazn',
 	},
 	{
 		name: 'discoveryplus',
@@ -37,7 +34,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'discovery+',
 		},
-		icon: 'discovery',
 	},
 	{
 		name: 'disney',
@@ -46,7 +42,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Disney+',
 		},
-		icon: 'disney',
 	},
 	{
 		name: 'dropout',
@@ -55,7 +50,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Dropout',
 		},
-		icon: 'dropout',
 	},
 	{
 		name: 'emby',
@@ -64,7 +58,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Emby',
 		},
-		icon: 'mdi:emby',
 	},
 	{
 		name: 'filmplus',
@@ -72,7 +65,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Filmplus',
 		},
-		icon: 'filmplus',
 	},
 	{
 		name: 'foxsports',
@@ -80,7 +72,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'FOX Sports',
 		},
-		icon: 'foxsports',
 	},
 	{
 		name: 'globoplay',
@@ -88,7 +79,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Globoplay',
 		},
-		icon: 'globoplay',
 	},
 	{
 		name: 'hulu',
@@ -96,7 +86,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Hulu',
 		},
-		icon: 'mdi:hulu',
 	},
 	{
 		name: 'jellyfin',
@@ -104,7 +93,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Jellyfin',
 		},
-		icon: 'jellyfin',
 	},
 	{
 		name: 'kijk',
@@ -112,7 +100,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'KIJK',
 		},
-		icon: 'kijk',
 	},
 	{
 		name: 'max',
@@ -120,7 +107,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'HBO Max',
 		},
-		icon: 'hbomax',
 	},
 	{
 		name: 'mlbtv',
@@ -128,7 +114,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'MLB',
 		},
-		icon: 'mlbtv',
 	},
 	{
 		name: 'nba',
@@ -136,7 +121,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'NBA',
 		},
-		icon: 'nba',
 	},
 	{
 		name: 'nebula',
@@ -144,12 +128,10 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Nebula',
 		},
-		icon: 'nebula',
 	},
 	{
 		name: 'netflix',
 		tap_action: { action: 'key', key: 'Netflix' },
-		icon: 'mdi:netflix',
 	},
 	{
 		name: 'npostart',
@@ -157,7 +139,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'NPO Start',
 		},
-		icon: 'npo',
 	},
 	{
 		name: 'nrktv',
@@ -165,7 +146,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'NRK TV',
 		},
-		icon: 'nrktv',
 	},
 	{
 		name: 'paramount',
@@ -173,7 +153,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Paramount+',
 		},
-		icon: 'paramount',
 	},
 	{
 		name: 'peacock',
@@ -181,7 +160,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Peacock',
 		},
-		icon: 'peacock',
 	},
 	{
 		name: 'pia',
@@ -189,7 +167,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Private Internet Access VPN',
 		},
-		icon: 'pia',
 	},
 	{
 		name: 'plex',
@@ -197,7 +174,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Plex',
 		},
-		icon: 'mdi:plex',
 	},
 	{
 		name: 'primevideo',
@@ -205,7 +181,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Amazon Prime Video',
 		},
-		icon: 'primevideo',
 	},
 	{
 		name: 'rakutentv',
@@ -213,7 +188,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Rakuten',
 		},
-		icon: 'rakutentv',
 	},
 	{
 		name: 'rakutenviki',
@@ -221,7 +195,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Viki',
 		},
-		icon: 'rakutenviki',
 	},
 	{
 		name: 'skyshowtime',
@@ -229,7 +202,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'SkyShowtime',
 		},
-		icon: 'showtime',
 	},
 	{
 		name: 'spotify',
@@ -237,7 +209,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Spotify',
 		},
-		icon: 'mdi:spotify',
 	},
 	{
 		name: 'starplus',
@@ -245,7 +216,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Star+',
 		},
-		icon: 'starplus',
 	},
 	{
 		name: 'stremio',
@@ -253,7 +223,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Stremio',
 		},
-		icon: 'stremio',
 	},
 	{
 		name: 'surfshark',
@@ -261,7 +230,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Surfshark',
 		},
-		icon: 'surfshark',
 	},
 	{
 		name: 'tv2play',
@@ -269,12 +237,10 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'TV2 Play', // or "TV 2 Play" ?
 		},
-		icon: 'tv2play',
 	},
 	{
 		name: 'twitch',
 		tap_action: { action: 'source', source: 'Twitch' },
-		icon: 'mdi:twitch',
 	},
 	{
 		name: 'viaplay',
@@ -282,7 +248,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Viaplay',
 		},
-		icon: 'viaplay',
 	},
 	{
 		name: 'videoland',
@@ -290,7 +255,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Videoplay',
 		},
-		icon: 'videoland',
 	},
 	{
 		name: 'vudu',
@@ -298,7 +262,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Vudu',
 		},
-		icon: 'vudu',
 	},
 	{
 		name: 'youtube',
@@ -306,7 +269,6 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube',
 		},
-		icon: 'mdi:youtube',
 	},
 	{
 		name: 'youtubetv',
@@ -314,6 +276,5 @@ export const braviaTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube TV',
 		},
-		icon: 'mdi:youtube-tv',
 	},
 ];

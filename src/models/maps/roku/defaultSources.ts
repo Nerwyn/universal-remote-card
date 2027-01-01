@@ -7,7 +7,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 	{
 		name: 'acorntv',
 		tap_action: { action: 'source', source: 'Acorn TV' },
-		icon: 'acorntv',
 	},
 	{
 		name: 'appletv',
@@ -15,12 +14,10 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Apple TV',
 		},
-		icon: 'appletv',
 	},
 	{
 		name: 'britbox',
 		tap_action: { action: 'source', source: 'BritBox' },
-		icon: 'britbox',
 	},
 	{
 		name: 'crunchyroll',
@@ -28,7 +25,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Crunchyroll',
 		},
-		icon: 'crunchyroll',
 	},
 	{
 		name: 'dazn',
@@ -36,7 +32,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'DAZN Live Sports Streaming',
 		},
-		icon: 'dazn',
 	},
 	{
 		name: 'discoveryplus',
@@ -44,7 +39,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'discovery+ | Stream TV Shows',
 		},
-		icon: 'discovery',
 	},
 	{
 		name: 'disney',
@@ -52,7 +46,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Disney Plus',
 		},
-		icon: 'disney',
 	},
 	{
 		name: 'dropout',
@@ -60,7 +53,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Dropout',
 		},
-		icon: 'dropout',
 	},
 	{
 		name: 'emby',
@@ -68,7 +60,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Emby',
 		},
-		icon: 'mdi:emby',
 	},
 	{
 		name: 'f1tv',
@@ -76,7 +67,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'F1 TV',
 		},
-		icon: 'f1tv',
 	},
 	{
 		name: 'foxsports',
@@ -84,7 +74,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'FOX Sports',
 		},
-		icon: 'foxsports',
 	},
 	{
 		name: 'hulu',
@@ -92,7 +81,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Hulu',
 		},
-		icon: 'mdi:hulu',
 	},
 	{
 		name: 'jellyfin',
@@ -100,7 +88,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Jellyfin',
 		},
-		icon: 'jellyfin',
 	},
 	{
 		name: 'max',
@@ -108,7 +95,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'HBO Max',
 		},
-		icon: 'hbomax',
 	},
 	{
 		name: 'mlbtv',
@@ -116,7 +102,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'MLB',
 		},
-		icon: 'mlbtv',
 	},
 	{
 		name: 'nba',
@@ -124,7 +109,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'NBA',
 		},
-		icon: 'nba',
 	},
 	{
 		name: 'nebula',
@@ -132,7 +116,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Nebula',
 		},
-		icon: 'nebula',
 	},
 	{
 		name: 'netflix',
@@ -140,7 +123,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Netflix',
 		},
-		icon: 'mdi:netflix',
 	},
 	{
 		name: 'pandora',
@@ -148,7 +130,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Pandora',
 		},
-		icon: 'mdi:pandora',
 	},
 	{
 		name: 'paramount',
@@ -156,12 +137,10 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Paramount Plus',
 		},
-		icon: 'paramount',
 	},
 	{
 		name: 'pbs',
 		tap_action: { action: 'source', source: 'PBS' },
-		icon: 'pbs',
 	},
 	{
 		name: 'peacock',
@@ -169,7 +148,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Peacock TV',
 		},
-		icon: 'peacock',
 	},
 	{
 		name: 'plex',
@@ -177,7 +155,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Plex - Free Movies & TV',
 		},
-		icon: 'mdi:plex',
 	},
 	{
 		name: 'primevideo',
@@ -185,7 +162,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Prime Video',
 		},
-		icon: 'primevideo',
 	},
 	{
 		name: 'spotify',
@@ -193,7 +169,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Spotify',
 		},
-		icon: 'mdi:spotify',
 	},
 	{
 		name: 'vudu',
@@ -201,7 +176,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'Fandango at Home',
 		},
-		icon: 'vudu',
 	},
 	{
 		name: 'youtube',
@@ -209,7 +183,6 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube',
 		},
-		icon: 'mdi:youtube',
 	},
 	{
 		name: 'youtubetv',
@@ -217,6 +190,5 @@ export const rokuDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'YouTube TV',
 		},
-		icon: 'mdi:youtube-tv',
 	},
 ];

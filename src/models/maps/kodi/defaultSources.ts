@@ -11,7 +11,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'plugin.video.crunchyroll',
 		},
-		icon: 'crunchyroll',
 	},
 	{
 		name: 'discoveryplus',
@@ -19,7 +18,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'plugin.video.discoveryplus',
 		},
-		icon: 'discovery',
 	},
 	{
 		name: 'disney',
@@ -27,7 +25,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'slyguy.disney.plus',
 		},
-		icon: 'disney',
 	},
 	{
 		name: 'espn',
@@ -35,7 +32,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'slyguy.espn',
 		},
-		icon: 'espn',
 	},
 	{
 		name: 'hulu',
@@ -43,7 +39,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'slyguy.hulu',
 		},
-		icon: 'mdi:hulu',
 	},
 	{
 		name: 'max',
@@ -51,7 +46,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'slyguy.max',
 		},
-		icon: 'hbomax',
 	},
 	{
 		name: 'netflix',
@@ -59,7 +53,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'plugin.video.netflix',
 		},
-		icon: 'mdi:netflix',
 	},
 	{
 		name: 'paramount',
@@ -67,7 +60,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'slyguy.paramount.plus',
 		},
-		icon: 'paramount',
 	},
 	{
 		name: 'peacock',
@@ -75,7 +67,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'plugin.video.skyott',
 		},
-		icon: 'peacock',
 	},
 	{
 		name: 'primevideo',
@@ -83,7 +74,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'plugin.video.amazon-test',
 		},
-		icon: 'primevideo',
 	},
 	{
 		name: 'twitch',
@@ -91,7 +81,6 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'plugin.video.twitch',
 		},
-		icon: 'mdi:twitch',
 	},
 	{
 		name: 'youtube',
@@ -99,6 +88,5 @@ export const kodiDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'plugin.video.youtube',
 		},
-		icon: 'mdi:youtube',
 	},
 ];

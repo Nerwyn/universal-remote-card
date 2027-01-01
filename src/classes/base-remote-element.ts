@@ -208,6 +208,7 @@ export class BaseRemoteElement extends LitElement {
 	}
 
 	key(action: IAction, actionType: ActionType) {
+		// TODO imply key/source in default maps
 		const platform = (action.platform ||
 			this.renderTemplate(this.config.card?.platform as string)) as Platform;
 		const remoteId =
@@ -505,7 +506,7 @@ export class BaseRemoteElement extends LitElement {
 		this.dispatchEvent(event);
 	}
 
-	showFailureToast(action: Action) {
+	showFailureToast(action?: Action) {
 		let suffix: string;
 		switch (action) {
 			case 'more-info':

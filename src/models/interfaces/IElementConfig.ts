@@ -53,8 +53,8 @@ export interface ISliderConfig extends IBaseElementConfig {
 	tap_action?: IAction;
 }
 
-export const DirectionActions = ['up', 'down', 'left', 'right'] as const;
-export type DirectionAction = (typeof DirectionActions)[number];
+export const Directions = ['up', 'down', 'left', 'right'] as const;
+export type Direction = (typeof Directions)[number];
 
 export interface ITouchpadConfig extends IBaseElementConfig, IActions {
 	up?: IBasicActions & IMultiActions & IDisplayConfig;

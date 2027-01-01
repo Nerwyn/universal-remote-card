@@ -8,7 +8,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 		name: 'power',
 		tap_action: { action: 'key', key: 'wakeup' },
 		hold_action: { action: 'key', key: 'suspend' },
-		icon: 'mdi:power',
 	},
 	{
 		name: 'wakeup',
@@ -16,7 +15,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'wakeup',
 		},
-		icon: 'mdi:power-on',
 	},
 	{
 		name: 'suspend',
@@ -24,7 +22,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'suspend',
 		},
-		icon: 'mdi:power-off',
 	},
 	{
 		name: 'home',
@@ -32,7 +29,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'home',
 		},
-		icon: 'mdi:home',
 	},
 	{
 		name: 'menu',
@@ -40,7 +36,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'menu',
 		},
-		icon: 'mdi:menu',
 	},
 	{
 		name: 'top_menu',
@@ -57,7 +52,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			key: 'volume_up',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-high',
 	},
 	{
 		name: 'volume_down',
@@ -66,7 +60,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			key: 'volume_down',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:volume-medium',
 	},
 	{
 		type: 'slider',
@@ -89,7 +82,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			key: 'up',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-up',
 	},
 	{
 		name: 'down',
@@ -98,7 +90,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			key: 'down',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-down',
 	},
 	{
 		name: 'left',
@@ -107,7 +98,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			key: 'left',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-left',
 	},
 	{
 		name: 'right',
@@ -116,7 +106,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			key: 'right',
 		},
 		hold_action: { action: 'repeat' },
-		icon: 'mdi:chevron-right',
 	},
 	{
 		name: 'center',
@@ -124,15 +113,12 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'select',
 		},
-		icon: 'mdi:circle',
 	},
 	{
 		name: 'navigation_buttons',
-		icon: 'mdi:gamepad',
 	},
 	{
 		name: 'dpad',
-		icon: 'mdi:gamepad',
 	},
 	{
 		type: 'circlepad',
@@ -142,22 +128,18 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			key: 'select',
 		},
 		up: {
-			icon: 'mdi:chevron-up',
 			tap_action: { action: 'key', key: 'up' },
 			hold_action: { action: 'repeat' },
 		},
 		down: {
-			icon: 'mdi:chevron-down',
 			tap_action: { action: 'key', key: 'down' },
 			hold_action: { action: 'repeat' },
 		},
 		left: {
-			icon: 'mdi:chevron-left',
 			tap_action: { action: 'key', key: 'left' },
 			hold_action: { action: 'repeat' },
 		},
 		right: {
-			icon: 'mdi:chevron-right',
 			tap_action: { action: 'key', key: 'right' },
 			hold_action: { action: 'repeat' },
 		},
@@ -179,14 +161,12 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 		down: {
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) var(--icon-offset);\n\n}',
-			icon: 'mdi:play-pause',
 			tap_action: {
 				action: 'perform-action',
 				perform_action: 'media_player.media_play_pause',
 			},
 		},
 		left: {
-			icon: 'mdi:skip-backward',
 			styles:
 				'.icon {\n  translate: calc(-1 * var(--icon-offset)) calc(-1 * var(--icon-offset));\n}',
 			tap_action: {
@@ -195,7 +175,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			},
 		},
 		right: {
-			icon: 'mdi:skip-forward',
 			styles: '.icon {\n  translate: var(--icon-offset) var(--icon-offset);\n}',
 			tap_action: {
 				action: 'key',
@@ -256,7 +235,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 		down: {},
 		left: {},
 		right: {},
-		icon: 'mdi:drag-variant',
 	},
 	{
 		name: 'play_pause',
@@ -264,7 +242,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'media_player.media_play_pause',
 		},
-		icon: 'mdi:play-pause',
 	},
 	{
 		name: 'play',
@@ -272,7 +249,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'play',
 		},
-		icon: 'mdi:play',
 	},
 	{
 		name: 'pause',
@@ -280,7 +256,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'pause',
 		},
-		icon: 'mdi:pause',
 	},
 	{
 		name: 'skip_backward',
@@ -288,7 +263,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'skip_backward',
 		},
-		icon: 'mdi:skip-backward',
 	},
 	{
 		name: 'skip_forward',
@@ -296,7 +270,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'skip_forward',
 		},
-		icon: 'mdi:skip-forward',
 	},
 	{
 		name: 'previous',
@@ -304,7 +277,6 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'previous',
 		},
-		icon: 'mdi:skip-previous',
 	},
 	{
 		name: 'next',
@@ -312,17 +284,14 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'key',
 			key: 'next',
 		},
-		icon: 'mdi:skip-next',
 	},
 	{
 		name: 'keyboard',
 		tap_action: { action: 'keyboard' },
-		icon: 'mdi:keyboard',
 	},
 	{
 		name: 'textbox',
 		tap_action: { action: 'textbox' },
-		icon: 'mdi:text-box',
 	},
 	{
 		name: 'delete',
@@ -330,6 +299,5 @@ export const appleTVDefaultKeys: IElementConfig[] = [
 			action: 'perform-action',
 			perform_action: 'apple_tv.clear_keyboard_text',
 		},
-		icon: 'mdi:backspace',
 	},
 ];

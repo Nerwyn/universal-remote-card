@@ -7,7 +7,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 	{
 		name: 'acorntv',
 		tap_action: { action: 'source', source: 'com.acorn.tv' },
-		icon: 'acorntv',
 	},
 	{
 		name: 'appletv',
@@ -15,12 +14,10 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.apple.atve.amazon.appletv',
 		},
-		icon: 'appletv',
 	},
 	{
 		name: 'britbox',
 		tap_action: { action: 'source', source: 'com.britbox.us.firetv' },
-		icon: 'britbox',
 	},
 	{
 		name: 'crunchyroll',
@@ -28,7 +25,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.crunchyroll.crunchyroid',
 		},
-		icon: 'crunchyroll',
 	},
 	{
 		name: 'dazn',
@@ -36,7 +32,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.dazn',
 		},
-		icon: 'dazn',
 	},
 	{
 		name: 'discoveryplus',
@@ -44,7 +39,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.discovery.discoveryplus.firetv',
 		},
-		icon: 'discovery',
 	},
 	{
 		name: 'disney',
@@ -52,12 +46,10 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.disney.disneyplus',
 		},
-		icon: 'disney',
 	},
 	{
 		name: 'dropout',
 		tap_action: { action: 'source', source: 'vhxdropout://' },
-		icon: 'dropout',
 	},
 	{
 		name: 'emby',
@@ -65,7 +57,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'tv.emby.embyatv',
 		},
-		icon: 'mdi:emby',
 	},
 	{
 		name: 'f1tv',
@@ -73,7 +64,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.formulaone.production',
 		},
-		icon: 'f1tv',
 	},
 	{
 		name: 'foxsports',
@@ -81,7 +71,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.foxsports.videogo',
 		},
-		icon: 'foxsports',
 	},
 	{
 		name: 'hulu',
@@ -89,7 +78,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.hulu.plus',
 		},
-		icon: 'mdi:hulu',
 	},
 	{
 		name: 'jellyfin',
@@ -97,7 +85,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'org.jellyfin.androidtv',
 		},
-		icon: 'jellyfin',
 	},
 	{
 		name: 'kodi',
@@ -105,7 +92,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'org.xbmc.kodi',
 		},
-		icon: 'mdi:kodi',
 	},
 	{
 		name: 'max',
@@ -113,7 +99,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.hbo.hbonow',
 		},
-		icon: 'hbomax',
 	},
 	{
 		name: 'mlbtv',
@@ -121,12 +106,10 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.bamnetworks.mobile.android.gameday.atbat',
 		},
-		icon: 'mlbtv',
 	},
 	{
 		name: 'nebula',
 		tap_action: { action: 'source', source: 'https://nebula.tv' },
-		icon: 'nebula',
 	},
 	{
 		name: 'netflix',
@@ -134,7 +117,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.netflix.ninja',
 		},
-		icon: 'mdi:netflix',
 	},
 
 	{
@@ -143,7 +125,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'no.nrk.tv',
 		},
-		icon: 'nrktv',
 	},
 	{
 		name: 'pandora',
@@ -151,7 +132,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.pandora.android.gtv',
 		},
-		icon: 'mdi:pandora',
 	},
 	{
 		name: 'paramount',
@@ -159,12 +139,10 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.cbs.ott',
 		},
-		icon: 'paramount',
 	},
 	{
 		name: 'pbs',
 		tap_action: { action: 'source', source: 'com.pbs.video' },
-		icon: 'pbs',
 	},
 	{
 		name: 'peacock',
@@ -172,7 +150,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.peacocktv.peacockfiretv',
 		},
-		icon: 'peacock',
 	},
 	{
 		name: 'pia',
@@ -180,7 +157,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.privateinternetaccess.android',
 		},
-		icon: 'pia',
 	},
 	{
 		name: 'plex',
@@ -188,7 +164,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.plexapp.android',
 		},
-		icon: 'mdi:plex',
 	},
 	{
 		name: 'primevideo',
@@ -196,12 +171,10 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.amazon.firebat',
 		},
-		icon: 'primevideo',
 	},
 	{
 		name: 's0undtv',
 		tap_action: { action: 'source', source: 'com.s0und.s0undtv' },
-		icon: 'mdi:twitch',
 	},
 	{
 		name: 'skyshowtime',
@@ -209,7 +182,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.skyshowtime.skyshowtime.google',
 		},
-		icon: 'showtime',
 	},
 	{
 		name: 'spotify',
@@ -217,7 +189,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.spotify.tv.android',
 		},
-		icon: 'mdi:spotify',
 	},
 	{
 		name: 'steam',
@@ -225,7 +196,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.valvesoftware.steamlink',
 		},
-		icon: 'mdi:steam',
 	},
 	{
 		name: 'stremio',
@@ -233,7 +203,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.stremio.tv',
 		},
-		icon: 'stremio',
 	},
 	{
 		name: 'surfshark',
@@ -241,12 +210,10 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.surfshark.vpnclient.android',
 		},
-		icon: 'surfshark',
 	},
 	{
 		name: 'twitch',
 		tap_action: { action: 'source', source: 'tv.twitch.android.app' },
-		icon: 'mdi:twitch',
 	},
 	{
 		name: 'viaplay',
@@ -254,7 +221,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.viaplay.android',
 		},
-		icon: 'viaplay',
 	},
 	{
 		name: 'videoland',
@@ -262,7 +228,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'nl.rtl.videoland.v2.firetv',
 		},
-		icon: 'videoland',
 	},
 	{
 		name: 'vlc',
@@ -270,7 +235,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'org.videolan.vlc',
 		},
-		icon: 'mdi:vlc',
 	},
 	{
 		name: 'vudu',
@@ -278,7 +242,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.fandango.vudu.firetv',
 		},
-		icon: 'vudu',
 	},
 	{
 		name: 'waiputv',
@@ -286,7 +249,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'de.exaring.waipu.firetv.live',
 		},
-		icon: 'waiputv',
 	},
 	{
 		name: 'wow',
@@ -294,7 +256,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'de.sky.online',
 		},
-		icon: 'wow',
 	},
 	{
 		name: 'youtube',
@@ -302,7 +263,6 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.amazon.firetv.youtube',
 		},
-		icon: 'mdi:youtube',
 	},
 	{
 		name: 'youtubetv',
@@ -310,6 +270,5 @@ export const fireTVDefaultSources: IElementConfig[] = [
 			action: 'source',
 			source: 'com.amazon.firetv.tv',
 		},
-		icon: 'mdi:youtube-tv',
 	},
 ];

@@ -34,8 +34,8 @@ import {
 } from './models/interfaces/IActions';
 import { IConfig, IIconConfig } from './models/interfaces/IConfig';
 import {
-	DirectionAction,
-	DirectionActions,
+	Direction,
+	Directions,
 	IElementConfig,
 	RemoteElementTypes,
 } from './models/interfaces/IElementConfig';
@@ -187,7 +187,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 						if (this.directionTabIndex != 2) {
 							return (
 								(entry[
-									this.DIRECTION_TABS[this.directionTabIndex] as DirectionAction
+									this.DIRECTION_TABS[this.directionTabIndex] as Direction
 								] as IElementConfig) ?? {}
 							);
 						}
@@ -453,7 +453,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 				if (this.directionTabIndex != 2) {
 					entry =
 						(entry[
-							this.DIRECTION_TABS[this.directionTabIndex] as DirectionAction
+							this.DIRECTION_TABS[this.directionTabIndex] as Direction
 						] as IElementConfig) ?? {};
 				}
 				context = this.getEntryContext(entry);
@@ -2486,7 +2486,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 						(defaultActions) => defaultActions.name == parentName,
 					),
 				) ?? ({} as IElementConfig);
-			const defaultActions = parentActions[childName as DirectionAction];
+			const defaultActions = parentActions[childName as Direction];
 			entry = {
 				...defaultActions,
 				...entry,
@@ -2515,7 +2515,7 @@ export class UniversalRemoteCardEditor extends LitElement {
 		entry = autofillActionTargets(entry);
 
 		// Copy direction actions
-		for (const direction of DirectionActions) {
+		for (const direction of Directions) {
 			if (entry[direction]) {
 				entry[direction] = this.autofillDefaultFields(
 					entry[direction] as IElementConfig,

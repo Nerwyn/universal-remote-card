@@ -13,7 +13,7 @@ import {
 } from '../models/constants';
 import { ActionType, IActions } from '../models/interfaces/IActions';
 import {
-	DirectionAction,
+	Direction,
 	ITouchpadConfig,
 } from '../models/interfaces/IElementConfig';
 import { buildStyles } from '../utils/styles';
@@ -31,7 +31,7 @@ export class RemoteTouchpad extends BaseRemoteElement {
 	hold: boolean = false;
 	holdStart: boolean = false;
 	holdMove: boolean = false;
-	direction?: DirectionAction;
+	direction?: Direction;
 	fireDragAction: boolean = true;
 
 	async onClick(e: PointerEvent) {
@@ -172,7 +172,7 @@ export class RemoteTouchpad extends BaseRemoteElement {
 					this.fireHapticEvent('light');
 					await this.sendAction(
 						`${multiPrefix}tap_action`,
-						this.getDirectionActions(),
+						this.getDirections(),
 					);
 					this.holdMove = true;
 
@@ -202,7 +202,7 @@ export class RemoteTouchpad extends BaseRemoteElement {
 		super.endAction();
 	}
 
-	getDirectionActions(): IActions {
+	getDirections(): IActions {
 		return (
 			this.direction ? this.config[this.direction] : this.config
 		) as IActions;
@@ -214,7 +214,7 @@ export class RemoteTouchpad extends BaseRemoteElement {
 
 	setHoldTimer() {
 		const holdAction = `${this.getMultiPrefix()}hold_action`;
-		const actions = this.getDirectionActions();
+		const actions = this.getDirections();
 
 		const holdTime = this.renderTemplate(
 			actions[holdAction as ActionType]?.hold_time ??
@@ -225,7 +225,7 @@ export class RemoteTouchpad extends BaseRemoteElement {
 		clearTimeout(this.holdTimer);
 		this.holdTimer = setTimeout(async () => {
 			this.hold = true;
-			const actions = this.getDirectionActions();
+			const actions = this.getDirections();
 			const multiPrefix = this.getMultiPrefix();
 
 			const repeat =
@@ -244,7 +244,7 @@ export class RemoteTouchpad extends BaseRemoteElement {
 						this.fireHapticEvent('selection');
 						await this.sendAction(
 							`${this.getMultiPrefix()}tap_action`,
-							this.getDirectionActions(),
+							this.getDirections(),
 						);
 					}, repeatDelay);
 				}

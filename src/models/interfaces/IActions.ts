@@ -93,7 +93,7 @@ export interface IBrowserMod {
 }
 
 export interface IAction {
-	action: Action;
+	action?: Action;
 
 	platform?: Platform;
 	key?: string;
