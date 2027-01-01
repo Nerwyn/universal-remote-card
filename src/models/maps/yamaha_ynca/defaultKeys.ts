@@ -340,97 +340,78 @@ export const yamahaYNCADefaultKeys: IElementConfig[] = [
 	{
 		name: 'hdmi_1',
 		tap_action: { key: 'hdmi1' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_2',
 		tap_action: { key: 'hdmi2' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_3',
 		tap_action: { key: 'hdmi3' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_4',
 		tap_action: { key: 'hdmi4' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_5',
 		tap_action: { key: 'hdmi5' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_6',
 		tap_action: { key: 'hdmi6' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_7',
 		tap_action: { key: 'hdmi7' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'av_1',
 		tap_action: { key: 'av1' },
-		icon: 'avr',
 	},
 	{
 		name: 'av_2',
 		tap_action: { key: 'av2' },
-		icon: 'avr',
 	},
 	{
 		name: 'av_3',
 		tap_action: { key: 'av3' },
-		icon: 'avr',
 	},
 	{
 		name: 'av_4',
 		tap_action: { key: 'av4' },
-		icon: 'avr',
 	},
 	{
 		name: 'av_5',
 		tap_action: { key: 'av5' },
-		icon: 'avr',
 	},
 	{
 		name: 'av_6',
 		tap_action: { key: 'av6' },
-		icon: 'avr',
 	},
 	{
 		name: 'av_7',
 		tap_action: { key: 'av7' },
-		icon: 'avr',
 	},
 	{
 		name: 'audio_1',
 		tap_action: { key: 'audio1' },
-		icon: 'aux',
 	},
 	{
 		name: 'audio_2',
 		tap_action: { key: 'audio2' },
-		icon: 'aux',
 	},
 	{
 		name: 'audio_3',
 		tap_action: { key: 'audio3' },
-		icon: 'aux',
 	},
 	{
 		name: 'audio_4',
 		tap_action: { key: 'audio4' },
-		icon: 'aux',
 	},
 	{
 		name: 'audio_5',
 		tap_action: { key: 'audio5' },
-		icon: 'aux',
 	},
 	{
 		name: 'record_player',

@@ -247,29 +247,24 @@ export const rokuDefaultKeys: IElementConfig[] = [
 		icon: 'mdi:asterisk',
 	},
 	{
-		name: 'av_1',
+		name: 'av',
 		tap_action: { key: 'input_av1' },
-		icon: 'avr',
 	},
 	{
 		name: 'hdmi_1',
 		tap_action: { key: 'input_hdmi1' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_2',
 		tap_action: { key: 'input_hdmi2' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_3',
 		tap_action: { key: 'input_hdmi3' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_4',
 		tap_action: { key: 'input_hdmi4' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'tuner',

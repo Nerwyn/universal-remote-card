@@ -408,42 +408,34 @@ export const samsungTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'component_1',
 		tap_action: { key: 'KEY_COMPONENT1' },
-		icon: 'component',
 	},
 	{
 		name: 'component_2',
 		tap_action: { key: 'KEY_COMPONENT2' },
-		icon: 'component',
 	},
 	{
 		name: 'av_1',
 		tap_action: { key: 'KEY_AV1' },
-		icon: 'avr',
 	},
 	{
 		name: 'av_2',
 		tap_action: { key: 'KEY_AV2' },
-		icon: 'avr',
 	},
 	{
 		name: 'av_3',
 		tap_action: { key: 'KEY_AV3' },
-		icon: 'avr',
 	},
 	{
 		name: 'svideo_1',
 		tap_action: { key: 'KEY_SVIDEO1' },
-		icon: 'svideo',
 	},
 	{
 		name: 'svideo_2',
 		tap_action: { key: 'KEY_SVIDEO2' },
-		icon: 'svideo',
 	},
 	{
 		name: 'svideo_3',
 		tap_action: { key: 'KEY_SVIDEO3' },
-		icon: 'svideo',
 	},
 	{
 		name: 'hdmi',

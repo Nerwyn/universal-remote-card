@@ -540,41 +540,33 @@ export const androidTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'hdmi_1',
 		tap_action: { key: 'TV_INPUT_HDMI_1' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_2',
 		tap_action: { key: 'TV_INPUT_HDMI_2' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_3',
 		tap_action: { key: 'TV_INPUT_HDMI_3' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_4',
 		tap_action: { key: 'TV_INPUT_HDMI_4' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'composite_1',
 		tap_action: { key: 'TV_INPUT_COMPOSITE_1' },
-		icon: 'component',
 	},
 	{
 		name: 'composite_2',
 		tap_action: { key: 'TV_INPUT_COMPOSITE_2' },
-		icon: 'component',
 	},
 	{
 		name: 'component_1',
 		tap_action: { key: 'TV_INPUT_COMPONENT_1' },
-		icon: 'component',
 	},
 	{
 		name: 'component_2',
 		tap_action: { key: 'TV_INPUT_COMPONENT_2' },
-		icon: 'component',
 	},
 ];

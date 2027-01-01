@@ -333,42 +333,34 @@ export const fireTVDefaultKeys: IElementConfig[] = [
 	{
 		name: 'component_1',
 		tap_action: { key: 'COMPONENT1' },
-		icon: 'component',
 	},
 	{
 		name: 'component_2',
 		tap_action: { key: 'COMPONENT2' },
-		icon: 'component',
 	},
 	{
 		name: 'composite_1',
 		tap_action: { key: 'COMPOSITE1' },
-		icon: 'component',
 	},
 	{
 		name: 'composite_2',
 		tap_action: { key: 'COMPOSITE2' },
-		icon: 'component',
 	},
 	{
 		name: 'hdmi_1',
 		tap_action: { key: 'HDMI1' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_2',
 		tap_action: { key: 'HDMI2' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_3',
 		tap_action: { key: 'HDMI3' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'hdmi_4',
 		tap_action: { key: 'HDMI4' },
-		icon: 'hdmi',
 	},
 	{
 		name: 'vga',

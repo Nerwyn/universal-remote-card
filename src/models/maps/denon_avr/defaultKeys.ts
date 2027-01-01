@@ -311,37 +311,30 @@ export const denonAVRDefaultKeys: IElementConfig[] = [
 	{
 		name: 'aux_1',
 		tap_action: { key: 'SIAUX1' },
-		icon: 'aux',
 	},
 	{
 		name: 'aux_2',
 		tap_action: { key: 'SIAUX2' },
-		icon: 'aux',
 	},
 	{
 		name: 'aux_3',
 		tap_action: { key: 'SIAUX3' },
-		icon: 'aux',
 	},
 	{
 		name: 'aux_4',
 		tap_action: { key: 'SIAUX4' },
-		icon: 'aux',
 	},
 	{
 		name: 'aux_5',
 		tap_action: { key: 'SIAUX5' },
-		icon: 'aux',
 	},
 	{
 		name: 'aux_6',
 		tap_action: { key: 'SIAUX6' },
-		icon: 'aux',
 	},
 	{
 		name: 'aux_7',
 		tap_action: { key: 'SIAUX7' },
-		icon: 'aux',
 	},
 	{
 		name: 'bluetooth',
