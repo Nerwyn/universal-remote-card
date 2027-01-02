@@ -816,7 +816,9 @@ export class BaseRemoteElement extends LitElement {
 
 	onPointerDown(e: PointerEvent) {
 		if (!this.isPointerInside(e)) {
+			e.stopImmediatePropagation();
 			this.onPointerCancel(e);
+			return;
 		}
 		this.pointers++;
 		if (!this.pressed) {
@@ -831,9 +833,6 @@ export class BaseRemoteElement extends LitElement {
 	}
 
 	onPointerUp(e: PointerEvent) {
-		if (!this.isPointerInside(e)) {
-			this.onPointerCancel(e);
-		}
 		this.pressed = false;
 		this.dispatchEvent(new window.PointerEvent('pointerup', e));
 	}
