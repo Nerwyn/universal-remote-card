@@ -193,9 +193,6 @@ export class RemoteSlider extends BaseRemoteElement {
 				@pointerdown=${this.onPointerDown}
 				@pointerup=${this.onPointerUp}
 				@pointermove=${this.onPointerMove}
-				@pointercancel=${this.onPointerCancel}
-				@pointerleave=${this.onPointerLeave}
-				@contextmenu=${this.onContextMenu}
 			/>
 		`;
 	}

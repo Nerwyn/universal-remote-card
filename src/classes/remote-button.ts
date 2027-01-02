@@ -25,6 +25,11 @@ export class RemoteButton extends BaseRemoteElement {
 		e.stopImmediatePropagation();
 		this.clickCount++;
 
+		if (!this.pointers) {
+			this.endAction();
+			return;
+		}
+
 		if (
 			this.renderTemplate(this.config.double_tap_action?.action ?? 'none') !=
 			'none'
@@ -235,9 +240,6 @@ export class RemoteButton extends BaseRemoteElement {
 				@pointerdown=${this.onPointerDown}
 				@pointerup=${this.onPointerUp}
 				@pointermove=${this.onPointerMove}
-				@pointercancel=${this.onPointerCancel}
-				@pointerleave=${this.onPointerLeave}
-				@contextmenu=${this.onContextMenu}
 			>
 				${this.buildIcon(this.icon)}
 				${this.buildLabel(this.label)}${this.buildRipple()}

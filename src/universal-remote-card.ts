@@ -674,6 +674,7 @@ class UniversalRemoteCard extends LitElement {
 						isPrimary: true,
 						clientX: 1,
 						clientY: 1,
+						pointerType: 'keyboard',
 					}),
 				);
 			}

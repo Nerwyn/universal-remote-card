@@ -39,6 +39,11 @@ export class RemoteTouchpad extends BaseRemoteElement {
 		this.clickCount++;
 		const multiPrefix = this.getMultiPrefix();
 
+		if (!this.pointers) {
+			this.endAction();
+			return;
+		}
+
 		if (
 			this.renderTemplate(this.config.double_tap_action?.action ?? 'none') !=
 				'none' ||
@@ -263,9 +268,6 @@ export class RemoteTouchpad extends BaseRemoteElement {
 				@pointerdown=${this.onPointerDown}
 				@pointerup=${this.onPointerUp}
 				@pointermove=${this.onPointerMove}
-				@pointercancel=${this.onPointerCancel}
-				@pointerleave=${this.onPointerLeave}
-				@contextmenu=${this.onContextMenu}
 			>
 				<div class="toucharea-row" part="top-row">
 					<remote-icon-label
@@ -356,6 +358,7 @@ export class RemoteTouchpad extends BaseRemoteElement {
 						isPrimary: true,
 						clientX: 64,
 						clientY: 64,
+						pointerType: 'keyboard',
 					}),
 				);
 				if (direction == 'Up') {
@@ -376,6 +379,7 @@ export class RemoteTouchpad extends BaseRemoteElement {
 								clientY:
 									64 +
 									(e.key == 'ArrowUp' ? -32 : e.key == 'ArrowDown' ? 32 : 0),
+								pointerType: 'keyboard',
 							}),
 						);
 					}

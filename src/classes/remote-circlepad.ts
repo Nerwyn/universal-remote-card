@@ -22,7 +22,7 @@ export class RemoteCirclepad extends BaseRemoteElement {
 	previousAngle: number | undefined = undefined;
 	clockwise: boolean = true;
 
-	isInsideCenter() {
+	isPointerInsideCenter() {
 		// Assumes center button is a circle
 		const x = this.currentX || 0;
 		const y = this.currentY || 0;
@@ -56,7 +56,7 @@ export class RemoteCirclepad extends BaseRemoteElement {
 
 	onPointerDown(e: PointerEvent) {
 		super.onPointerDown(e);
-		if (this.isInsideCenter()) {
+		if (this.isPointerInsideCenter()) {
 			return;
 		}
 		this.previousAngle = this.getCurrentAngle();
@@ -69,8 +69,13 @@ export class RemoteCirclepad extends BaseRemoteElement {
 
 	onPointerMove(e: PointerEvent) {
 		super.onPointerMove(e);
-		if (this.pressed && e.isPrimary && this.hasAttribute('clickwheel')) {
-			if (this.isInsideCenter()) {
+		if (
+			this.pointers &&
+			this.pressed &&
+			e.isPrimary &&
+			this.hasAttribute('clickwheel')
+		) {
+			if (this.isPointerInsideCenter()) {
 				return;
 			}
 
@@ -132,8 +137,6 @@ export class RemoteCirclepad extends BaseRemoteElement {
 				@pointerdown=${this.onPointerDown}
 				@pointerup=${this.onPointerUp}
 				@pointermove=${this.onPointerMove}
-				@pointercancel=${this.onPointerCancel}
-				@pointerleave=${this.onPointerLeave}
 			>
 				<remote-button
 					class="direction"
@@ -231,6 +234,7 @@ export class RemoteCirclepad extends BaseRemoteElement {
 						isPrimary: true,
 						clientX: 1,
 						clientY: 1,
+						pointerType: 'keyboard',
 					}),
 				);
 			}

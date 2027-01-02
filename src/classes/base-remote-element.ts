@@ -793,7 +793,31 @@ export class BaseRemoteElement extends LitElement {
 		return html`<ha-ripple part="ripple"></ha-ripple>`;
 	}
 
+	isPointerInside(e: PointerEvent) {
+		if (!this.shadowRoot) {
+			return false;
+		}
+		if (e.pointerType == 'keyboard') {
+			return true;
+		}
+
+		const rect = (
+			this.shadowRoot.querySelector(
+				'button, toucharea, .circlepad, .container',
+			) ?? this
+		).getBoundingClientRect();
+		return (
+			e.clientX >= rect.left &&
+			e.clientX <= rect.right &&
+			e.clientY >= rect.top &&
+			e.clientY <= rect.bottom
+		);
+	}
+
 	onPointerDown(e: PointerEvent) {
+		if (!this.isPointerInside(e)) {
+			this.onPointerCancel(e);
+		}
 		this.pointers++;
 		if (!this.pressed) {
 			this.pressed = true;
@@ -807,8 +831,11 @@ export class BaseRemoteElement extends LitElement {
 	}
 
 	onPointerUp(e: PointerEvent) {
+		if (!this.isPointerInside(e)) {
+			this.onPointerCancel(e);
+		}
 		this.pressed = false;
-		this.dispatchEvent(new PointerEvent('pointerup', e));
+		this.dispatchEvent(new window.PointerEvent('pointerup', e));
 	}
 
 	onPointerMove(e: PointerEvent) {
@@ -820,7 +847,7 @@ export class BaseRemoteElement extends LitElement {
 		}
 	}
 
-	onPointerCancel(_e: PointerEvent) {
+	onPointerCancel(_e?: PointerEvent) {
 		this.endAction();
 		this.resetGetValueFromHass();
 		this.swiping = true;
@@ -849,6 +876,11 @@ export class BaseRemoteElement extends LitElement {
 		e.preventDefault();
 	}
 
+	onTouchCancel(_e: TouchEvent) {
+		// Switch away from app and come back fix
+		this.onPointerCancel();
+	}
+
 	async onKey(e: KeyboardEvent) {
 		if (e.key == 'Enter' || e.key == ' ') {
 			e.preventDefault();
@@ -861,6 +893,7 @@ export class BaseRemoteElement extends LitElement {
 						isPrimary: true,
 						clientX: 1,
 						clientY: 1,
+						pointerType: 'keyboard',
 					}),
 				);
 			}
@@ -920,6 +953,10 @@ export class BaseRemoteElement extends LitElement {
 		}
 		this.addEventListener('touchmove', this.onTouchMove);
 		this.addEventListener('touchend', this.onTouchEnd);
+		this.addEventListener('touchcancel', this.onTouchCancel);
+		this.addEventListener('pointerleave', this.onPointerLeave);
+		this.addEventListener('pointercancel', this.onPointerCancel);
+		this.addEventListener('contextmenu', this.onContextMenu);
 		this.addEventListener('keydown', this.onKey);
 		this.addEventListener('keyup', this.onKey);
 	}
